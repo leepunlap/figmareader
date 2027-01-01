@@ -61,3 +61,71 @@ __pycache__/
 sw-v_*/
 /_probe_t.html
 /_weighttest.html
+
+# ── binary assets hosted on the website (not committed to git) ──────────────
+# images / design exports / thumbnails
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.ico
+*.bmp
+*.tif
+*.tiff
+
+# fonts (served from website font bundles)
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.eot
+
+# audio / video / PDF documents
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.mp4
+*.mov
+*.webm
+*.avi
+*.pdf
+
+# delivery archives (including compressed tars)
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# ── compiled build binaries (regenerable by Android/iOS/macOS builds) ───────
+*.apk
+*.aab
+*.ipa
+*.dex
+*.pcm
+*.o
+*.obj
+*.dylib
+*.so
+*.a
+*.class
+*.bin
+*.jar
+*.aar
+*.wasm
+
+# ── Android / iOS / Xcode / Swift build caches & intermediate folders ───────
+build/
+.gradle/
+.externalNativeBuild/
+.cxx/
+.build/
+.swiftpm/
+DerivedData/
+.xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+local.properties

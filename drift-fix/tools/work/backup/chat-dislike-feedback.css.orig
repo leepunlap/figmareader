@@ -1,0 +1,448 @@
+/* ============================================================================
+   v1 · Chat-點踩反饋 (chat-dislike-feedback) — screen-specific styles.
+   Measured from source/v1raw/screens/chat-dislike-feedback.png (4x export → css px = px/4).
+   ========================================================================== */
+
+.v1-chat-dislike-feedback {
+  background: #fbfdff;
+  color: #000;
+  font-family: "Noto Sans TC Latin", "Noto Sans TC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.v1-chat-dislike-feedback p,
+.v1-chat-dislike-feedback h1,
+.v1-chat-dislike-feedback h2,
+.v1-chat-dislike-feedback h3 {
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------------------------------------------------------- background */
+
+/* the gradient header; the page card below cuts it with a 45px radius */
+.v1-chat-dislike-feedback .chat__grad {
+  left: 0; top: 0;
+  width: 390px; height: 183px;
+  background: linear-gradient(180deg,
+    #fe874b 0.00%,
+    #fe854d 2.19%,
+    #fe824f 4.37%,
+    #fe8051 6.56%,
+    #fe7e53 8.74%,
+    #fe7a55 10.93%,
+    #fe7957 13.11%,
+    #fe7659 15.30%,
+    #ff745b 17.49%,
+    #fe725d 19.67%,
+    #ff6f5f 21.86%,
+    #ff6d61 24.04%,
+    #ff6a63 26.23%,
+    #ff6865 28.42%,
+    #fe6667 30.60%,
+    #f9656a 32.79%,
+    #f4656e 34.97%,
+    #f06570 37.16%,
+    #eb6474 39.34%,
+    #e76477 41.53%,
+    #e2637a 43.72%,
+    #de637d 45.90%,
+    #d96280 48.09%,
+    #d56283 50.27%,
+    #d16285 52.46%,
+    #cc6189 54.64%,
+    #c8618c 56.83%,
+    #c3608f 59.02%,
+    #be5f92 61.20%,
+    #ba5f95 63.39%,
+    #b55f98 65.57%,
+    #b05e9b 67.76%,
+    #ac5e9f 69.95%,
+    #a75da2 72.13%,
+    #a35da5 74.32%,
+    #9f5ca8 76.50%,
+    #9a5cab 78.69%,
+    #965bae 80.87%,
+    #915bb2 83.06%,
+    #8c5ab5 85.25%,
+    #895ab7 87.43%,
+    #895ab7 89.62%,
+    #895ab7 91.80%,
+    #8c5bb5 100.00%);
+  z-index: 0;
+}
+
+/* the chat sheet: a rounded rectangle that starts under the header */
+.v1-chat-dislike-feedback .chat__page {
+  left: 0; top: 138px;
+  width: 390px; height: 790px;
+  background: #fbfdff;
+  border-radius: 45px 45px 0 0;
+  z-index: 1;
+}
+
+/* ------------------------------------------------------------ status bar */
+
+.v1-chat-dislike-feedback .chat__time {
+  left: 51.5px; top: 21.5px;
+  font-family: "Poppins", "Arimo", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__status {
+  left: 280px; top: 22px;
+  width: 80px; height: 14px;
+  z-index: 3;
+}
+
+/* --------------------------------------------------------------- header */
+
+.v1-chat-dislike-feedback .chat__back {
+  left: 32.5px; top: 78.5px;
+  width: 10px; height: 15px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__pill {
+  left: 62px; top: 57px;
+  width: 158px; height: 56px;
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__jia {
+  left: 124px; top: 78px;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__tri {
+  left: 196px; top: 83.5px;
+  width: 8px; height: 5px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__mommy {
+  left: 262px; top: 69px;
+  width: 30px; height: 30px;
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__mommy-name {
+  left: 293px; top: 80.3px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__mommy-chev {
+  left: 347px; top: 82.5px;
+  width: 12px; height: 7px;
+  z-index: 3;
+}
+
+/* ------------------------------------------------------------ intro copy */
+
+.v1-chat-dislike-feedback .chat__hello {
+  left: 26px; top: 164px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 19.3px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__lucy-a {
+  left: 26px; top: 194px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  color: #fe884b;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__lucy-comma {
+  left: 135px; top: 194px;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__lucy-b {
+  left: 145px; top: 194px;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__lucy-c {
+  left: 26px; top: 211px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ------------------------------------------------------- suggestion card */
+
+.v1-chat-dislike-feedback .chat__card {
+  left: 27px; top: 244px;
+  width: 250px; height: 154px;
+  background: #fff;
+  border-radius: 14px;
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__title {
+  left: 43.5px; top: 256px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* --------------------------------------------------------------- chips */
+
+.v1-chat-dislike-feedback .chat__chip {
+  left: 44px;
+  height: 24px;
+  background: #f5f5f5;
+  border: 1px solid #cfc5ff;
+  border-radius: 12px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__chip--1 { top: 282px; width: 156px; }
+.v1-chat-dislike-feedback .chat__chip--2 { top: 314px; width: 174px; }
+.v1-chat-dislike-feedback .chat__chip--3 { top: 346px; width: 166px; }
+
+.v1-chat-dislike-feedback .chat__chip-t {
+  left: 11px; top: 5px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------- more link */
+
+.v1-chat-dislike-feedback .chat__spark {
+  left: 41px; top: 375.25px;
+  width: 17.5px; height: 17.5px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__more {
+  left: 60.5px; top: 378.75px;
+  font-size: 12.2px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ----------------------------------------------------------- side cards */
+
+.v1-chat-dislike-feedback .chat__side {
+  left: 287px;
+  width: 76px;
+  background: #fff;
+  border-radius: 14px;
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__side--1 { top: 246px; height: 66px; }
+.v1-chat-dislike-feedback .chat__side--2 { top: 324px; height: 74px; }
+
+.v1-chat-dislike-feedback .chat__megaphone {
+  left: 306px; top: 251px;
+  width: 38px; height: 38px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__target {
+  left: 306px; top: 334px;
+  width: 38px; height: 38px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__hot {
+  left: 297.5px; top: 294.5px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__talent {
+  left: 297.5px; top: 375.5px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ---------------------------------------------------------- user bubble */
+
+.v1-chat-dislike-feedback .chat__bubble {
+  left: 186.5px; top: 439px;
+  width: 183.5px; height: 34px;
+  border-radius: 17px 17px 0 17px;
+  background: linear-gradient(90deg,
+    #fe874c 2.44%,
+    #fe844e 6.78%,
+    #fe8051 13.28%,
+    #fe7b56 21.95%,
+    #fe755a 30.62%,
+    #fe735c 34.96%,
+    #ff6d61 43.63%,
+    #ff6865 52.30%,
+    #ff6666 54.47%,
+    #f4656e 58.81%,
+    #e3637a 65.31%,
+    #d26285 71.82%,
+    #c6618d 76.15%,
+    #bb5f95 80.49%,
+    #af5e9d 84.82%,
+    #a45da5 89.16%,
+    #9e5ca8 91.33%,
+    #935bb0 95.66%,
+    #8d5bb5 97.83%);
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__bubble-t {
+  /* measured: the export draws this line at 13.8 px, not 15.6 — at
+     15.6 the fullwidth ？ is pushed past the bubble's right edge. */
+  left: 12px; top: 10px;
+  font-size: 13.8px;
+  font-weight: 400;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ----------------------------------------------------------- the advisor */
+
+.v1-chat-dislike-feedback .chat__aimeee {
+  left: 54px; top: 482.5px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 1;
+  color: #8a9ab2;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__assistant {
+  left: 18px; top: 490px;
+  width: 30px; height: 31px;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__think {
+  left: 54px; top: 503.5px;
+  font-size: 12.1px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* -------------------------------------------------------------- composer */
+
+.v1-chat-dislike-feedback .chat__input {
+  left: 12px; top: 831px;
+  width: 366px; height: 64px;
+  background: #fff;
+  border-radius: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__sendph {
+  left: 32px; top: 855px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7089a8;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__homebar {
+  left: 124.5px; top: 914.5px;
+  width: 139px; height: 5.5px;
+  border-radius: 3px;
+  background: #000;
+  z-index: 5;
+}
+
+/* ------------------------------------------------- the advisor's answer */
+
+.v1-chat-dislike-feedback .chat__answer {
+  left: 50px; top: 494px;
+  width: 298px; height: 258px;
+  z-index: 2;
+}
+
+.v1-chat-dislike-feedback .chat__al {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-dislike-feedback .chat__thumb-up {
+  left: 52px; top: 744px;
+  width: 20px; height: 30px;
+  z-index: 4;
+}
+
+.v1-chat-dislike-feedback .chat__thumb-down {
+  left: 79px; top: 744px;
+  width: 21px; height: 30px;
+  z-index: 4;
+}
+
+.v1-chat-dislike-feedback .chat__send {
+  left: 310px; top: 826px;
+  width: 70px; height: 70px;
+  z-index: 3;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=402, initial-scale=1">
+<title>邀請好友</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles-v1.css">
+<link rel="stylesheet" href="assets/v1/invite-1.css">
+<link rel="stylesheet" href="assets/v1/invite-1-fonts.css">
+</head>
+<body>
+<div class="v1 v1--iv" style="width:402px;height:874px">
+
+  <div class="iv__head"></div>
+
+  <div class="iv__status iv__st">
+    <span class="iv__time">9:41</span>
+    <span class="iv__icons">
+      <svg class="iv__ic-signal" width="20" height="13" viewBox="0 0 20 13" fill="#ffffff"><rect x="0.5" y="8.5" width="3.5" height="4" rx="1.2"/><rect x="5.5" y="5.5" width="3.5" height="7" rx="1.2"/><rect x="10.5" y="3" width="3.5" height="9.5" rx="1.2"/><rect x="15.5" y="0.5" width="3.5" height="12" rx="1.2"/></svg>
+      <svg class="iv__ic-wifi" width="16" height="11" viewBox="-1.5 -2 17.5 13" fill="#ffffff"><path d="M8 11.2 5.4 8.5a3.7 3.7 0 0 1 5.2 0zM3.3 6.3 1.6 4.5a9 9 0 0 1 12.8 0l-1.7 1.8a6.7 6.7 0 0 0-9.4 0zM.3 3.1-1.6 1.3A13 13 0 0 1 16 1.3l-1.9 1.8a10.7 10.7 0 0 0-13.8 0z"/></svg>
+      <svg class="iv__ic-batt" width="25" height="12" viewBox="0 0 25 12"><rect x="0.5" y="0.5" width="21.4" height="11" rx="3.2" fill="none" stroke="#ffffff" stroke-opacity=".38" stroke-width="1"/><rect x="2.2" y="2.2" width="17.9" height="7.6" rx="2" fill="#ffffff"/><path d="M23.3 3.9v4.2a2.2 2.2 0 0 0 0-4.2z" fill="#ffffff" fill-opacity=".38"/></svg>
+    </span>
+  </div>
+
+  <div class="iv__back">
+    <svg width="9" height="15" viewBox="0 0 9 15"><path d="M7.4 1.6 1.6 7.5l5.8 5.9" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+
+  <div class="iv__history"></div>
+  <img class="iv__histicon" src="assets/v1/invite-1-hist.png" alt="">
+
+  <img class="iv__hero" src="assets/v1/invite-1-hero.png" alt="">
+
+  <h1 class="iv__title">邀請好友，輕鬆賺積分</h1>
+  <p class="iv__rules">只限邀請從未註冊過的新用戶，<br>邀請成功後雙方均可獲得積分，<br>好友再成功邀請其他新用戶亦可獲得額外積分。</p>
+
+  <article class="iv__stat iv__stat--l">
+    <p class="iv__sl">已邀請好友</p>
+    <p class="iv__sv">12<span class="iv__su">人</span></p>
+  </article>
+  <article class="iv__stat iv__stat--r">
+    <p class="iv__sl">獲得積分</p>
+    <p class="iv__sv">2,400<span class="iv__su">pts</span></p>
+  </article>
+
+  <article class="iv__task iv__task--1">
+    <img class="iv__ticon iv__ticon--1" src="assets/v1/invite-1-t1.png" alt="">
+    <p class="iv__tt">邀請 1 位好友</p>
+    <p class="iv__ts"><span class="iv__ts-a">雙方</span> <span class="iv__ts-b">+100</span> 積分</p>
+  </article>
+  <article class="iv__task iv__task--2">
+    <img class="iv__ticon iv__ticon--2" src="assets/v1/invite-1-t2.png" alt="">
+    <p class="iv__tt">好友再邀請好友</p>
+  </article>
+
+  <div class="iv__sheet"></div>
+
+  <div class="iv__codecard"></div>
+  <img class="iv__avatar" src="assets/v1/invite-1-avatar.png" alt="">
+  <p class="iv__clabel">我的邀請碼</p>
+  <p class="iv__code">COFFEE</p>
+  <span class="iv__copy">複製邀请码</span>
+  <p class="iv__cta">分享我的邀請圖片</p>
+  <div class="iv__homebar"></div>
+
+</div>
+</body>
+</html>

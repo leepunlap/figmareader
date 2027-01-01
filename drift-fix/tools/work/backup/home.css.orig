@@ -1,0 +1,405 @@
+/* ============================================================================
+   v1 · 首页 (home) — screen-specific styles.
+   Measured from source/v1raw/screens/home.png (4x export → css px = px/4).
+   ========================================================================== */
+
+.v1-home {
+  background: #fbfcfe;
+  color: #000;
+  font-family: "Noto Sans TC", "PingFang TC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.v1-home p,
+.v1-home h1,
+.v1-home h2,
+.v1-home h3,
+.v1-home ul,
+.v1-home li {
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------------------------------------------------------- background */
+
+/* the warm cream panel that covers the top of the page; its lower edge cuts
+   diagonally into the two corners where the gradient band starts */
+.v1-home .home__cream {
+  left: 0; top: 0;
+  width: 390px; height: 391px;
+  background: linear-gradient(90deg, #fbfdff 0%, #fbfaff 55%, #fffaf8 100%);
+  clip-path: polygon(0 0, 390px 0, 390px 373px, 387px 379px, 384px 384px,
+    380px 388px, 377px 391px, 13px 391px, 8px 388px, 4px 382px, 0 371px);
+  z-index: 0;
+}
+
+/* the page gradient that starts under the header */
+.v1-home .home__band {
+  left: 0; top: 371px;
+  width: 390px; height: 473px;
+  background: linear-gradient(180deg,
+    #fbfeff 0.00%,
+    #fbffff 1.06%,
+    #ff725d 2.11%,
+    #fe725b 3.17%,
+    #fe745b 4.23%,
+    #fe755a 5.29%,
+    #ff765a 6.34%,
+    #fe7659 7.40%,
+    #fe7758 8.46%,
+    #fe7857 9.51%,
+    #fe7957 10.57%,
+    #fe7a56 11.63%,
+    #fe7a55 12.68%,
+    #fe7c55 13.74%,
+    #fe7c54 14.80%,
+    #fe7d53 15.86%,
+    #fe7e52 16.91%,
+    #fe7f52 17.97%,
+    #fe8051 19.03%,
+    #fe8150 20.08%,
+    #fe824f 21.14%,
+    #fe834f 22.20%,
+    #fe834e 23.26%,
+    #fe844e 24.31%,
+    #fe854c 25.37%,
+    #fe864c 26.43%,
+    #fe874b 27.48%,
+    #fe884a 28.54%,
+    #fd874a 29.60%,
+    #fd874b 30.66%,
+    #fc884b 31.71%,
+    #fc874b 32.77%,
+    #fc874b 33.83%,
+    #fb864c 34.88%,
+    #fa864c 35.94%,
+    #fa864c 37.00%,
+    #f9854d 38.05%,
+    #f8854e 39.11%,
+    #f7854f 40.17%,
+    #f58451 41.23%,
+    #f58353 42.28%,
+    #f28354 43.34%,
+    #f28255 44.40%,
+    #ef8157 45.45%,
+    #ed8059 46.51%,
+    #eb805c 47.57%,
+    #e8805e 48.63%,
+    #e67e60 49.68%,
+    #e37d62 50.74%,
+    #e17d64 51.80%,
+    #dd7b68 52.85%,
+    #d97a6c 53.91%,
+    #d4776f 54.97%,
+    #d07674 56.03%,
+    #cb7478 57.08%,
+    #c7737c 58.14%,
+    #c17081 59.20%,
+    #bc6e86 60.25%,
+    #b66c8b 61.31%,
+    #b16a90 62.37%,
+    #ac6896 63.42%,
+    #a6659c 64.48%,
+    #a063a1 65.54%,
+    #9a61a7 66.60%,
+    #935ead 67.65%,
+    #8d5cb3 68.71%,
+    #895ab7 69.77%,
+    #895ab7 70.82%,
+    #895ab7 71.88%,
+    #895ab7 72.94%,
+    #895ab7 74.00%,
+    #895ab7 75.05%,
+    #895ab7 76.11%,
+    #895ab7 77.17%,
+    #895ab7 78.22%,
+    #895ab7 79.28%,
+    #895ab7 80.34%,
+    #895ab7 81.40%,
+    #895ab7 82.45%,
+    #895ab7 100%);
+  z-index: 0;
+}
+
+/* ------------------------------------------------------------ status bar */
+
+.v1-home .home__time {
+  left: 52.5px; top: 13px;
+  font-family: "Poppins", "Arimo", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  color: #000;
+}
+
+.v1-home .home__status-icons {
+  left: 280px; top: 13px;
+  width: 80px; height: 16px;
+}
+
+/* --------------------------------------------------------------- avatars */
+
+.v1-home .home__av1 { left: 17px; top: 43px; width: 64px; height: 64px; }
+.v1-home .home__av2 { left: 89px; top: 54px; width: 48px; height: 47px; }
+
+/* ----------------------------------------------------------- search pill */
+
+.v1-home .home__search {
+  left: 182px; top: 58px;
+  width: 188px; height: 36px;
+  border: 1px solid #748ba7;
+  border-radius: 18px;
+  z-index: 3;
+}
+
+.v1-home .home__search-icon {
+  left: 195px; top: 68px;
+  width: 17px; height: 17px;
+}
+
+.v1-home .home__search-text {
+  left: 219px; top: 68.5px;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #6c85a2;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------- greeting */
+
+.v1-home .home__hello {
+  left: 20px; top: 107px;
+  font-family: "Poppins", "Arimo", sans-serif;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__hello-arrow {
+  left: 141.5px; top: 121.25px;
+  width: 4.25px; height: 7.25px;
+}
+
+.v1-home .home__sub {
+  left: 19.5px; top: 138px;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7089a8;
+  white-space: nowrap;
+}
+
+.v1-home .home__sub-arrow {
+  left: 169px; top: 141px;
+  width: 14px; height: 12px;
+}
+
+/* ------------------------------------------------------------- icon grid */
+
+.v1-home .home__icons1 { left: 30px; top: 176px; width: 330px; height: 42px; }
+.v1-home .home__icons2 { left: 30px; top: 239px; width: 330px; height: 40px; }
+
+.v1-home .home__ic {
+  top: 224px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7089a8;
+  white-space: nowrap;
+  text-align: center;
+}
+.v1-home .home__ic--r2 { top: 287px; }
+
+/* -------------------------------------------------------------- VIP card */
+
+.v1-home .home__vip { left: 18px; top: 331px; width: 354px; height: 138px; }
+
+.v1-home .home__vip-t1 {
+  left: 34px; top: 349.5px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__vip-t2 {
+  left: 34px; top: 372px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__vip-sub {
+  left: 33.5px; top: 404px;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7089a8;
+  white-space: nowrap;
+}
+
+.v1-home .home__vip-btn {
+  left: 50px; top: 431px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.v1-home .home__vip-prev {
+  left: 7.5px; top: 389.5px;
+  width: 22px; height: 22px;
+}
+.v1-home .home__vip-next {
+  left: 360px; top: 389.5px;
+  width: 22px; height: 22px;
+}
+
+/* --------------------------------------------------------- section title */
+
+.v1-home .home__sectitle {
+  left: 19.5px; top: 495px;
+  font-size: 20.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.v1-home .home__newtask {
+  left: 306px; top: 497px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.v1-home .home__plus {
+  left: 352.5px; top: 493px;
+  width: 22px; height: 22px;
+}
+
+/* ------------------------------------------------------------ task cards */
+
+.v1-home .home__tc {
+  top: 531.5px;
+  width: 106px; height: 138.5px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.v1-home .home__tc--1 { left: 19px; }
+.v1-home .home__tc--2 { left: 131px; }
+.v1-home .home__tc--3 { left: 243px; }
+.v1-home .home__tc--4 { left: 355px; }
+
+.v1-home .home__tc-head {
+  left: 0; top: 0;
+  width: 106px; height: 25px;
+  border-radius: 15px 15px 0 0;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 25px;
+  text-align: center;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__tc-body {
+  left: 0; top: 24.5px;
+  width: 106px; height: 114px;
+  border-radius: 15px;
+  background: #fff;
+}
+
+.v1-home .home__tc-title {
+  left: 0; width: 106px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__tc-ill { }
+
+.v1-home .home__tc-link {
+  left: 10px; top: 118px;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7089a4;
+  white-space: nowrap;
+}
+
+.v1-home .home__tc-link-arrow {
+  left: 51px; top: 120px;
+  width: 7px; height: 11px;
+}
+
+.v1-home .home__tc-check {
+  left: 81px; top: 114px;
+  width: 24px; height: 24px;
+}
+
+/* ------------------------------------------------------------ bottom bar */
+
+.v1-home .home__tabbar {
+  left: 0; top: 766px;
+  width: 390px; height: 78px;
+  background: #fff;
+  z-index: 1;
+}
+
+.v1-home .home__bottom { left: 12px; top: 678px; width: 366px; height: 166px; z-index: 2; }
+
+.v1-home .home__week {
+  z-index: 3;
+  left: 33.5px; top: 698px;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1;
+  color: #7089a8;
+  white-space: nowrap;
+}
+
+.v1-home .home__day {
+  z-index: 3;
+  left: 34.5px; top: 715.5px;
+  font-family: "Poppins", "Arimo", sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__ai {
+  z-index: 3;
+  left: 237px; top: 717.5px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+}
+
+.v1-home .home__tab {
+  top: 802px;
+  z-index: 3;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1;
+  color: #6982a0;
+  white-space: nowrap;
+}

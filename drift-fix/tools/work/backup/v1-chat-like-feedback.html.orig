@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>Chat-點贊反饋</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles-v1.css">
+<link rel="stylesheet" href="assets/v1/noto-latin.css">
+<link rel="stylesheet" href="assets/v1/chat-like-feedback.css">
+<link rel="stylesheet" href="assets/v1/v1-chat-like-feedback-fonts.css">
+</head>
+<body>
+<div class="v1 v1-chat-like-feedback" style="width:390px;height:928px">
+
+  <div class="chat__grad"></div>
+  <div class="chat__page"></div>
+
+  <span class="chat__time">9:41</span>
+  <img class="chat__status" src="assets/v1/chat-like-feedback-status.png" alt="">
+
+  <svg class="chat__back" viewBox="0 0 10 15" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.6 1.4 2.2 7.5 8.6 13.6"></path>
+  </svg>
+
+  <img class="chat__pill" src="assets/v1/chat-like-feedback-pill.png" alt="">
+  <p class="chat__jia">家教顧問</p>
+  <svg class="chat__tri" viewBox="0 0 8 5" fill="#000000">
+    <path d="M0 0h8L4 5z"></path>
+  </svg>
+
+  <img class="chat__mommy" src="assets/v1/chat-like-feedback-mommy.png" alt="">
+  <p class="chat__mommy-name">Mommy</p>
+  <svg class="chat__mommy-chev" viewBox="0 0 12 7" fill="none" stroke="#813b4d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.2 1.2 6 5.4 10.8 1.2"></path>
+  </svg>
+
+  <p class="chat__hello">Hello, Hoiyi</p>
+  <p class="chat__lucy-a">Lucy 5歲3個月啦</p>
+  <p class="chat__lucy-comma">，</p>
+  <p class="chat__lucy-b">可以多陪她做</p>
+  <p class="chat__lucy-c">遊戲長見識哦！</p>
+
+  <div class="chat__card"></div>
+  <p class="chat__title">可能想問哦</p>
+
+  <div class="chat__chip chat__chip--1"><p class="chat__chip-t">BB 成日發脾氣，點安撫？</p></div>
+  <div class="chat__chip chat__chip--2"><p class="chat__chip-t">有咩簡單遊戲可以訓練手眼？</p></div>
+  <div class="chat__chip chat__chip--3"><p class="chat__chip-t">有冇適合兩歲聽嘅繪本推介？</p></div>
+
+  <svg class="chat__spark" viewBox="0 0 100 100">
+    <defs>
+      <linearGradient id="ctSpark" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffa06b"></stop>
+        <stop offset="0.55" stop-color="#f97a8c"></stop>
+        <stop offset="1" stop-color="#9c5ac0"></stop>
+      </linearGradient>
+    </defs>
+    <path fill="url(#ctSpark)" d="M50 0C52 28 72 48 100 50 72 52 52 72 50 100 48 72 28 52 0 50 28 48 48 28 50 0Z"></path>
+  </svg>
+  <p class="chat__more">睇更多</p>
+
+  <div class="chat__side chat__side--1"></div>
+  <img class="chat__megaphone" src="assets/v1/chat-like-feedback-megaphone.png" alt="">
+  <p class="chat__hot">熱門資源</p>
+
+  <div class="chat__side chat__side--2"></div>
+  <img class="chat__target" src="assets/v1/chat-like-feedback-target.png" alt="">
+  <p class="chat__talent">天賦測試</p>
+
+  <div class="chat__bubble"><p class="chat__bubble-t">BB 成日發脾氣，點安撫？</p></div>
+
+  <p class="chat__aimeee">Aimeee 家教顧問</p>
+  <img class="chat__assistant" src="assets/v1/chat-like-feedback-assistant.png" alt="">
+
+  <img class="chat__answer" src="assets/v1/chat-like-feedback-answer.png" alt="">
+  <p class="chat__al" style="left:73.0px;top:515.5px">BB發脾氣多為表達需求或感到挫折，安</p>
+  <p class="chat__al" style="left:73.0px;top:533.5px">撫核心為「先處理情緒，再處理事情」。</p>
+  <p class="chat__al" style="left:73.0px;top:551.5px">家長應保持冷靜，透過細心觀察需求、描</p>
+  <p class="chat__al" style="left:73.0px;top:569.5px">述當下感受（如「你生氣了」）、擁抱陪</p>
+  <p class="chat__al" style="left:73.0px;top:587.5px">伴，並以堅定溫柔的語氣建立界線。同時</p>
+  <p class="chat__al" style="left:73.0px;top:605.5px">可運用輕搖、播放音樂或轉移注意力等方</p>
+  <p class="chat__al" style="left:73.0px;top:623.5px">法減輕焦慮。</p>
+  <p class="chat__al" style="left:73.0px;top:659.5px">以下是針對BB發脾氣的具體安撫指南：</p>
+  <p class="chat__al" style="left:73.5px;top:677.5px">即時安撫技巧（先處理情緒）</p>
+  <p class="chat__al" style="left:78.5px;top:695.5px">1. 保持冷靜：大人愈冷靜，BB才愈快平</p>
+  <p class="chat__al" style="left:94.5px;top:713.5px">靜。不要以暴易暴。</p>
+  <img class="chat__thumb-up" src="assets/v1/chat-like-feedback-thumb-up.png" alt="">
+  <img class="chat__thumb-down" src="assets/v1/chat-like-feedback-thumb-down.png" alt="">
+  <img class="chat__send" src="assets/v1/chat-like-feedback-send.png" alt="">
+
+  <div class="chat__input"></div>
+  <p class="chat__sendph">發送訊息</p>
+  <div class="chat__homebar"></div>
+
+</div>
+</body>
+</html>

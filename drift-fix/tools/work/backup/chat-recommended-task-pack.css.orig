@@ -1,0 +1,523 @@
+/* ============================================================================
+   v1 · Chat-推薦任務包 (chat-recommended-task-pack) — screen styles.
+   Measured from source/v1raw/screens/chat-recommended-task-pack.png
+   (4x export → css px = px/4).
+   ========================================================================== */
+
+.v1-chat-recommended-task-pack {
+  background: #fbfdff;
+  color: #000;
+  font-family: "Noto Sans TC Latin", "Noto Sans TC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.v1-chat-recommended-task-pack p,
+.v1-chat-recommended-task-pack h1,
+.v1-chat-recommended-task-pack h2,
+.v1-chat-recommended-task-pack h3 {
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------------------------------------------------------- background */
+
+.v1-chat-recommended-task-pack .chat__grad {
+  left: 0; top: 0;
+  width: 390px; height: 183px;
+  background: linear-gradient(180deg,
+    #fd874b 0.00%,
+    #fe834e 4.37%,
+    #fe8050 8.74%,
+    #fe7d54 13.11%,
+    #ff7957 17.49%,
+    #fe7559 21.86%,
+    #ff725d 26.23%,
+    #ff6e60 30.60%,
+    #fe6a62 34.97%,
+    #fe6765 39.34%,
+    #f96569 43.72%,
+    #f3656e 48.09%,
+    #ec6473 52.46%,
+    #e56378 56.83%,
+    #df637d 61.20%,
+    #d86381 65.57%,
+    #d06185 69.95%,
+    #ca618a 74.32%,
+    #c3608e 78.69%,
+    #bd5f94 83.06%,
+    #b65f98 87.43%,
+    #af5e9d 91.80%,
+    #fbfeff 96.17%,
+    #fbfeff 100.00%);
+  z-index: 0;
+}
+
+.v1-chat-recommended-task-pack .chat__page {
+  left: 0; top: 138px;
+  width: 390px; height: 1105px;
+  background: #fbfdff;
+  border-radius: 45px 45px 0 0;
+  z-index: 1;
+}
+
+/* ------------------------------------------------------------ status bar */
+
+.v1-chat-recommended-task-pack .chat__time {
+  left: 51.5px; top: 21.5px;
+  font-family: "Poppins", "Arimo", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__status {
+  left: 280px; top: 22px;
+  width: 80px; height: 14px;
+  z-index: 3;
+}
+
+/* --------------------------------------------------------------- header */
+
+.v1-chat-recommended-task-pack .chat__back {
+  left: 32.5px; top: 78.5px;
+  width: 10px; height: 15px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__pill {
+  left: 62px; top: 57px;
+  width: 158px; height: 56px;
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .chat__jia {
+  left: 124px; top: 78px;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__tri {
+  left: 196px; top: 83.5px;
+  width: 8px; height: 5px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__mommy {
+  left: 262px; top: 69px;
+  width: 30px; height: 30px;
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .chat__mommy-name {
+  left: 293px; top: 80.3px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__mommy-chev {
+  left: 347px; top: 82.5px;
+  width: 12px; height: 7px;
+  z-index: 3;
+}
+
+/* ------------------------------------------------------------ intro copy */
+
+.v1-chat-recommended-task-pack .chat__hello {
+  left: 26px; top: 164px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 19.3px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__lucy-a {
+  left: 26px; top: 195.5px;
+  font-family: "Arimo", "Noto Sans TC", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  color: #fe884b;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__lucy-comma {
+  left: 135px; top: 195.5px;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__lucy-b {
+  left: 145px; top: 195.5px;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__lucy-c {
+  left: 26px; top: 211px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7189a5;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ------------------------------------------------- quick-question card */
+
+.v1-chat-recommended-task-pack .q__card {
+  left: 27px; top: 246px;
+  width: 250px; height: 152px;
+  background: #fff;
+  border-radius: 16px;
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .q__title {
+  left: 43px; top: 256px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .q__chip {
+  left: 43px;
+  height: 24px;
+  background: #f5f5f5;
+  border: 1px solid #cfc5ff;
+  border-radius: 12px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .q__chip--1 { top: 282px; width: 158px; }
+.v1-chat-recommended-task-pack .q__chip--2 { top: 314px; width: 175px; }
+.v1-chat-recommended-task-pack .q__chip--3 { top: 346px; width: 175px; }
+
+.v1-chat-recommended-task-pack .q__chip-t {
+  left: 13px; top: 5.5px;
+  font-size: 11.6px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000;
+  white-space: nowrap;
+  z-index: 4;
+}
+
+.v1-chat-recommended-task-pack .q__sparkle {
+  left: 42px; top: 377px;
+  width: 16px; height: 14px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .q__more {
+  left: 62px; top: 379px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ----------------------------------------------------------- side cards */
+
+.v1-chat-recommended-task-pack .chat__side {
+  left: 287px;
+  width: 76px;
+  background: #fff;
+  border-radius: 14px;
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .chat__side--1 { top: 246px; height: 71px; }
+.v1-chat-recommended-task-pack .chat__side--2 { top: 326px; height: 75px; }
+
+.v1-chat-recommended-task-pack .chat__megaphone {
+  left: 306px; top: 251px;
+  width: 38px; height: 38px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__target {
+  left: 306px; top: 334px;
+  width: 38px; height: 38px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__hot {
+  left: 297.5px; top: 296px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__talent {
+  left: 297.5px; top: 377px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ---------------------------------------------------------- user bubble */
+
+.v1-chat-recommended-task-pack .chat__bubble {
+  left: 186.5px; top: 439px;
+  width: 183.5px; height: 34px;
+  border-radius: 17px 17px 0 17px;
+  background: linear-gradient(90deg,
+    #fe874c 2.44%,
+    #fe844e 6.78%,
+    #fe8051 13.28%,
+    #fe7b56 21.95%,
+    #fe755a 30.62%,
+    #fe735c 34.96%,
+    #ff6d61 43.63%,
+    #ff6865 52.30%,
+    #ff6666 54.47%,
+    #f4656e 58.81%,
+    #e3637a 65.31%,
+    #d26285 71.82%,
+    #c6618d 76.15%,
+    #bb5f95 80.49%,
+    #af5e9d 84.82%,
+    #a45da5 89.16%,
+    #9e5ca8 91.33%,
+    #935bb0 95.66%,
+    #8d5bb5 97.83%);
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .chat__bubble-t {
+  left: 11.5px; top: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+/* ----------------------------------------------------------- advisor */
+
+.v1-chat-recommended-task-pack .chat__assistant {
+  left: 18px; top: 490px;
+  width: 30px; height: 31px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .msg__card {
+  left: 53px; top: 497px;
+  width: 292px; height: 438px;
+  border-radius: 4px 18px 18px 18px;
+  /* the export draws a 1px white keyline inside the bubble's edge */
+  box-shadow: inset 0 0 0 1px #fff;
+  background: linear-gradient(180deg,
+    #ffede4 0.00%,
+    #ffefe7 16.50%,
+    #fff0e8 22.00%,
+    #fff1ea 27.50%,
+    #fff2eb 33.00%,
+    #fff3ed 38.50%,
+    #fff5ef 44.00%,
+    #fff6f1 49.50%,
+    #fff7f2 55.00%,
+    #fff8f4 60.60%,
+    #fff9f5 66.10%,
+    #fffaf7 71.60%,
+    #fffbf8 77.10%,
+    #fffcfa 82.60%,
+    #fffdfc 88.10%,
+    #fffefe 93.60%,
+    #f7fbfb 99.10%);
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .msg__p,
+.v1-chat-recommended-task-pack .msg__li {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #000;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .msg__p--1 { left: 16.5px; top: 16.5px; }
+.v1-chat-recommended-task-pack .msg__p--2 { left: 16.5px; top: 96.5px; }
+.v1-chat-recommended-task-pack .msg__p--3 { left: 16.5px; top: 344.5px; }
+
+.v1-chat-recommended-task-pack .msg__li {
+  padding-left: 15px;
+  text-indent: -15px;
+}
+
+.v1-chat-recommended-task-pack .msg__li--1 { left: 22.5px; top: 140.5px; }
+.v1-chat-recommended-task-pack .msg__li--2 { left: 22.5px; top: 220.5px; }
+.v1-chat-recommended-task-pack .msg__li--3 { left: 22.5px; top: 282.5px; }
+
+/* ------------------------------------------------------ task pack cards */
+
+.v1-chat-recommended-task-pack .task__card {
+  height: 130px;
+  border-radius: 16px;
+  background: linear-gradient(90deg, #ffe4d8 0%, #ffdfdc 100%);
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .task__card--1 {
+  left: 55px; top: 942px;
+  width: 289px;
+}
+
+.v1-chat-recommended-task-pack .task__card--2 {
+  left: 356px; top: 942px;
+  width: 289px;
+}
+
+.v1-chat-recommended-task-pack .task__title {
+  left: 17px; top: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 26px;
+  color: #000;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .task__meta {
+  left: 17px; top: 74px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  line-height: 1;
+  color: #888;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .task__flame {
+  left: 20px; top: 96px;
+  width: 13px; height: 14px;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .task__count {
+  left: 40px; top: 99px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .task__level {
+  left: 73px; top: 99px;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .task__art {
+  left: 200px; top: 956px;
+  width: 140px; height: 100px;
+  z-index: 3;
+}
+
+/* ------------------------------------------------------------ feedback */
+
+.v1-chat-recommended-task-pack .task__thumb {
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .task__thumb--up {
+  left: 55px; top: 1083px;
+  width: 17px; height: 19px;
+}
+
+.v1-chat-recommended-task-pack .task__thumb--down {
+  left: 83px; top: 1083px;
+  width: 17px; height: 18px;
+}
+
+/* -------------------------------------------------------------- composer */
+
+.v1-chat-recommended-task-pack .chat__input {
+  left: 12px; top: 1150px;
+  width: 366px; height: 64px;
+  background: #fff;
+  border-radius: 32px;
+  z-index: 2;
+}
+
+.v1-chat-recommended-task-pack .chat__sendph {
+  left: 33px; top: 1174px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  color: #7089a8;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__send {
+  left: 320px; top: 1156px;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(180deg,
+    #fe904f 0.00%,
+    #fe7b52 21.15%,
+    #ff7465 38.46%,
+    #da6280 55.77%,
+    #c35f8f 73.08%,
+    #ad5c9f 90.38%,
+    #8d5bb5 100.00%);
+  z-index: 3;
+}
+
+.v1-chat-recommended-task-pack .chat__send-arrow {
+  left: 338px; top: 1172px;
+  width: 15px; height: 19px;
+  z-index: 4;
+}
+
+.v1-chat-recommended-task-pack .chat__homebar {
+  left: 125px; top: 1230px;
+  width: 138px; height: 5px;
+  border-radius: 3px;
+  background: #000;
+  z-index: 5;
+}

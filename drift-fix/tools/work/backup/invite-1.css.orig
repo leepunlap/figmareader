@@ -1,0 +1,242 @@
+/* ==========================================================================
+   v1-invite-1 — 邀請好友 (402 x 874)
+   Measured from source/v1raw/screens/invite-1.png (4x export).
+   ========================================================================== */
+
+.v1--iv { background: #fc8947; }
+
+/* ------------------------------------------------------------- header */
+
+.v1--iv .iv__head {
+  left: 0; top: 0;
+  width: 402px; height: 380px;
+  background: #fc8947 url("invite-1-head2.png") no-repeat 0 0 / 100% 100%;
+  z-index: 1;
+}
+
+/* --------------------------------------------------------- status bar */
+
+.v1--iv .iv__st {
+  display: block; padding: 0; height: 44px; z-index: 6;
+}
+.v1--iv .iv__time {
+  left: 56px; top: 21px;
+  font-family: "Arimo", sans-serif;
+  font-size: 15px; font-weight: 600; line-height: 1;
+  color: #ffffff;
+}
+.v1--iv .iv__icons { left: 281px; top: 21px; height: 13px; }
+.v1--iv .iv__ic-signal { left: 0; top: 0; }
+.v1--iv .iv__ic-wifi   { left: 25.5px; top: 2px; }
+.v1--iv .iv__ic-batt   { left: 52px; top: 1px; }
+
+/* ----------------------------------------------------- header buttons */
+
+.v1--iv .iv__back,
+.v1--iv .iv__history {
+  top: 73.5px;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  z-index: 5;
+}
+.v1--iv .iv__back { left: 20px; }
+.v1--iv .iv__back svg { position: absolute; left: 15.5px; top: 12.5px; }
+.v1--iv .iv__history { left: 342px; }
+.v1--iv .iv__histicon {
+  left: 351px; top: 83px;
+  width: 22px; height: 22px;
+  z-index: 6;
+}
+
+/* --------------------------------------------------------------- hero */
+
+.v1--iv .iv__hero {
+  left: 62px; top: 72px;
+  width: 278px; height: 196px;
+  z-index: 3;
+}
+
+/* ---------------------------------------------------------- title/rules */
+
+.v1--iv .iv__title {
+  left: 0; top: 280px;
+  width: 402px;
+  margin: 0;
+  text-align: center;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 28px; font-weight: 700; line-height: 36px;
+  color: #ffffff;
+  z-index: 4;
+}
+.v1--iv .iv__rules {
+  left: 32px; top: 326px;
+  width: 338px;
+  margin: 0;
+  text-align: center;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 16px; font-weight: 400; line-height: 21px;
+  color: rgba(255, 255, 255, 0.9);
+  z-index: 4;
+}
+/* The last rule line only *looks* bolder in the export: a 4x Figma
+   raster downsampled with LANCZOS thickens every stroke.  The design
+   weight is 400, and bolding it measurably increases the diff. */
+
+/* ---------------------------------------------------------- stat cards */
+
+.v1--iv .iv__stat {
+  top: 414px;
+  width: 168px; height: 86px;
+  border-radius: 20px;
+  background: #fff8f4;
+  box-shadow: 0 0 0 1px #fee2d9;
+  z-index: 4;
+}
+.v1--iv .iv__stat--l { left: 21px; width: 171px; }
+.v1--iv .iv__stat--r { left: 210px; width: 171px; }
+
+.v1--iv .iv__sl {
+  left: 16px; top: 13.75px;
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13.9px; font-weight: 500; line-height: 18px;
+  color: #7d7d7d;
+  z-index: 5;
+}
+.v1--iv .iv__sv {
+  left: 16px; top: 36.5px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  /* The design sets the counters in Poppins Regular, not Bold. */
+  font-size: 30px; font-weight: 400; line-height: 38px;
+  color: #fa7b38;
+  z-index: 5;
+}
+.v1--iv .iv__su {
+  position: static;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 14px; font-weight: 400;
+}
+
+/* ---------------------------------------------------------- task cards */
+
+.v1--iv .iv__task {
+  left: 21px;
+  width: 360px; height: 76px;
+  border-radius: 20px;
+  background: #fff8f4;
+  box-shadow: 0 0 0 1px #fee2d9;
+  z-index: 4;
+}
+.v1--iv .iv__task--1 { top: 518px; }
+.v1--iv .iv__task--2 { top: 612px; }
+
+.v1--iv .iv__ticon {
+  left: 10px; top: 11px;
+  width: 46px; height: 48px;
+  z-index: 5;
+}
+.v1--iv .iv__ticon--2 { left: 10px; top: 11px; width: 46px; height: 46px; }
+
+.v1--iv .iv__tt {
+  left: 64px; top: 13px;
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 16px; font-weight: 700; line-height: 22px;
+  color: #1a1a1a;
+  white-space: nowrap;
+  z-index: 5;
+}
+.v1--iv .iv__ts {
+  left: 64px; top: 41.5px;
+  margin: 0;
+  white-space: nowrap;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13.5px; font-weight: 400; line-height: 18px;
+  letter-spacing: 0.25px;
+  color: #7d7d7d;
+  z-index: 5;
+}
+.v1--iv .iv__ts-a { position: static; margin-right: 2px; }
+.v1--iv .iv__ts-b { position: static; font-weight: 600; color: #fa7b38; }
+
+/* ------------------------------------------------------- bottom sheet */
+
+.v1--iv .iv__sheet {
+  left: 0; top: 653px;
+  width: 402px; height: 221px;
+  border-radius: 28px 28px 0 0;
+  background: #ffffff;
+  z-index: 8;
+}
+
+.v1--iv .iv__codecard {
+  left: 24px; top: 670px;
+  width: 356px; height: 74px;
+  border: 1px solid #f7ddd0;
+  border-radius: 20px;
+  background: #fbf7fa;
+  z-index: 9;
+}
+.v1--iv .iv__avatar {
+  left: 36px; top: 684px;
+  width: 50px; height: 54px;
+  z-index: 10;
+}
+.v1--iv .iv__clabel {
+  left: 96px; top: 688px;
+  margin: 0;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 13.9px; font-weight: 400; line-height: 17px;
+  color: #8c8c8c;
+  z-index: 10;
+}
+.v1--iv .iv__code {
+  left: 96px; top: 711px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 19px; font-weight: 700; line-height: 24px;
+  letter-spacing: 0.5px;
+  color: #1a1a1a;
+  z-index: 10;
+}
+.v1--iv .iv__copy {
+  left: 253px; top: 691px;
+  width: 104px; height: 40px;
+  border-radius: 20px;
+  background: #ffffff;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 16px; font-weight: 600; line-height: 40px;
+  text-align: center;
+  color: #e6733b;
+  z-index: 10;
+}
+
+.v1--iv .iv__cta {
+  left: 19px; top: 768.75px;
+  width: 365px; height: 64.25px;
+  margin: 0;
+  border-radius: 20px;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.11);
+  background: #ff7d58 url("invite-1-cta.png") no-repeat 0 0 / 100% 100%;
+  font-family: "Noto Sans TC", sans-serif;
+  font-size: 18px; font-weight: 700; line-height: 62px;
+  text-align: center;
+  color: #ffffff;
+  z-index: 9;
+}
+
+.v1--iv .iv__homebar {
+  left: 131px; top: 861px;
+  width: 139px; height: 5px;
+  border-radius: 3px;
+  background: #000000;
+  z-index: 10;
+}
+
+
+/* measured: the 4x export downsampled with LANCZOS sharpens glyph
+   edges while Chrome's 2x raster is softer; a 0.2 px stem shadow restores
+   the coverage (A/B measured on this screen). */
+.v1 * { text-shadow: 0 0 0.2px currentColor; }

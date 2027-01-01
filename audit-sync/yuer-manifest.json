@@ -1,0 +1,565 @@
+{
+ "exported": "2026-12-29",
+ "scale": 1,
+ "top_level": [
+  {
+   "file": "02｜互動狀態元件 · 非獨立頁面.png",
+   "name": "02｜互動狀態元件 · 非獨立頁面",
+   "pt": [
+    1584,
+    32768
+   ],
+   "kind": "section"
+  },
+  {
+   "file": "03｜素材及QA參考.png",
+   "name": "03｜素材及QA參考",
+   "pt": [
+    2500,
+    2820
+   ],
+   "kind": "section"
+  },
+  {
+   "file": "04｜生BB之後 · BB＋媽媽.png",
+   "name": "04｜生BB之後 · BB＋媽媽",
+   "pt": [
+    1820,
+    4200
+   ],
+   "kind": "section"
+  },
+  {
+   "file": "Aimeee · original supplied SVG-1.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "Aimeee · original supplied SVG-2.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "Aimeee · original supplied SVG-3.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "Aimeee · original supplied SVG-4.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "Aimeee · original supplied SVG-5.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "Aimeee · original supplied SVG-6.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "Aimeee · original supplied SVG.png",
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動-1.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動-2.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動-3.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動-4.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動-5.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動-6.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "中間內容 · 可垂直捲動.png",
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例-1.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例-2.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例-3.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例-4.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例-5.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例-6.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App Footer · 元件實例.png",
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header-1.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header-2.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header-3.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header-4.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header-5.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header-6.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "原 App 漸層 Header.png",
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component"
+  },
+  {
+   "file": "孕吐記錄 · 唯一頁面實例.png",
+   "name": "孕吐記錄 · 唯一頁面實例",
+   "pt": [
+    390,
+    900
+   ],
+   "kind": "screen"
+  },
+  {
+   "file": "育嬰首頁 · 成長與個人記錄.png",
+   "name": "育嬰首頁 · 成長與個人記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "kind": "screen"
+  },
+  {
+   "file": "里程碑 · 唯一頁面實例.png",
+   "name": "里程碑 · 唯一頁面實例",
+   "pt": [
+    390,
+    1210
+   ],
+   "kind": "screen"
+  }
+ ],
+ "screens": [
+  {
+   "name": "P01 出生資料",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P01.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P02 BB首頁",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P02.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P03 飲奶記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P03.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P04 泵奶記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P04.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P05 媽媽產後記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P05.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P06 惡露記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P06.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P07 母乳庫存",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P07.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P08 BB日曆",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P08.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P09 預約與疫苗",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P09.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P10 成長地圖",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P10.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P11 第一次記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P11.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P12 每週一相",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P12.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P13 身體成長",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P13.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P14 健康記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P14.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "name": "P15 加固記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "file": "section04/P15.png",
+   "in": "04｜生BB之後 · BB＋媽媽",
+   "kind": "screen"
+  },
+  {
+   "file": "孕吐記錄 · 唯一頁面實例.png",
+   "name": "孕吐記錄 · 唯一頁面實例",
+   "pt": [
+    390,
+    900
+   ],
+   "kind": "screen"
+  },
+  {
+   "file": "育嬰首頁 · 成長與個人記錄.png",
+   "name": "育嬰首頁 · 成長與個人記錄",
+   "pt": [
+    390,
+    900
+   ],
+   "kind": "screen"
+  },
+  {
+   "file": "里程碑 · 唯一頁面實例.png",
+   "name": "里程碑 · 唯一頁面實例",
+   "pt": [
+    390,
+    1210
+   ],
+   "kind": "screen"
+  }
+ ],
+ "components": [
+  {
+   "name": "Aimeee · original supplied SVG",
+   "pt": [
+    64,
+    54
+   ],
+   "kind": "component",
+   "count": 7,
+   "file": "Aimeee · original supplied SVG-1.png"
+  },
+  {
+   "name": "中間內容 · 可垂直捲動",
+   "pt": [
+    390,
+    702
+   ],
+   "kind": "component",
+   "count": 7,
+   "file": "中間內容 · 可垂直捲動-1.png"
+  },
+  {
+   "name": "原 App Footer · 元件實例",
+   "pt": [
+    398,
+    106
+   ],
+   "kind": "component",
+   "count": 7,
+   "file": "原 App Footer · 元件實例-1.png"
+  },
+  {
+   "name": "原 App 漸層 Header",
+   "pt": [
+    390,
+    140
+   ],
+   "kind": "component",
+   "count": 7,
+   "file": "原 App 漸層 Header-1.png"
+  }
+ ],
+ "sections": [
+  {
+   "file": "02｜互動狀態元件 · 非獨立頁面.png",
+   "name": "02｜互動狀態元件 · 非獨立頁面",
+   "pt": [
+    1584,
+    32768
+   ],
+   "kind": "section"
+  },
+  {
+   "file": "03｜素材及QA參考.png",
+   "name": "03｜素材及QA參考",
+   "pt": [
+    2500,
+    2820
+   ],
+   "kind": "section"
+  },
+  {
+   "file": "04｜生BB之後 · BB＋媽媽.png",
+   "name": "04｜生BB之後 · BB＋媽媽",
+   "pt": [
+    1820,
+    4200
+   ],
+   "kind": "section"
+  }
+ ],
+ "not_exported": [
+  "Aimeee / 胎動記錄 / 日常感覺"
+ ]
+}

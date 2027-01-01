@@ -1,0 +1,90 @@
+/* Shared design system for the tools-20261230 batch (獎勵 / 小銀行 screens).
+   Rebuilt from the 4x Figma exports; css px = source px / 4. */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Noto Sans TC', 'PingF TC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #fff;
+}
+
+.tools {
+  position: relative;
+  width: 390px;
+  overflow: hidden;
+  background: #FFF9F5;
+}
+.tools * { position: absolute; }
+.tools .bgbot { left: 0; width: 390px; display: block; }
+
+/* ── header ─────────────────────────────────────────────────────── */
+.hd {
+  left: 0; top: 0; width: 390px; height: 72px;
+  border-radius: 0 0 18px 18px;
+  background: linear-gradient(90deg,
+    #FE884B 0%, #FE7D53 16%, #FF6D60 40%, #FF6865 48%,
+    #E1637B 63%, #BD5F93 79%, #985BAC 94%, #8F5BB3 100%);
+}
+.hd__back {
+  left: 16px; top: 14px; width: 44px; height: 44px;
+  border-radius: 22px; background: #fff;
+}
+.hd__back svg { position: static; display: block; margin: 13px auto 0; }
+.hd__title {
+  left: 71px; top: 21px;
+  font-size: 21px; font-weight: 700; color: #fff;
+  letter-spacing: 0.5px;
+}
+
+/* ── child tab card ─────────────────────────────────────────────── */
+.tabs {
+  left: 16px; top: 92px; width: 358px; height: 45px;
+  border-radius: 22px; background: #fff;
+}
+.tabs__item { top: 13px; font-size: 14px; color: #9B9B9B; }
+.tabs__item--on { left: 70px; top: 11px; font-size: 19px; font-weight: 700; color: #141414; }
+.tabs__meta { right: 17px; top: 15px; font-size: 12.5px; color: #B9B9B9; }
+
+/* ── form card ──────────────────────────────────────────────────── */
+.card {
+  left: 16px; width: 358px;
+  border-radius: 20px; background: #fff;
+}
+.card__label { font-size: 13.5px; color: #8C837C; }
+
+/* input / field */
+.field {
+  height: 42px; border-radius: 12px; background: #FFEDDD;
+  font-size: 16px; font-weight: 600; color: #33261B;
+  padding: 10px 0 0 9px;
+}
+
+/* chips */
+.chip {
+  height: 36px; border-radius: 18px; background: #FBF0E3;
+  font-size: 13.5px; font-weight: 500; color: #6E5B49;
+  text-align: center; padding-top: 8px;
+}
+.chip--on { background: #FFE3D0; color: #99380F; font-weight: 700; }
+
+/* stepper */
+.stepper {
+  height: 46px; border-radius: 23px; background: #FFEDDD;
+}
+.stepper__btn {
+  width: 38px; height: 38px; border-radius: 19px; background: #fff;
+  font-size: 20px; font-weight: 500; color: #33261B; text-align: center;
+  padding-top: 5px;
+}
+.stepper__val { font-size: 15px; color: #33261B; }
+.stepper__val b { font-size: 17px; font-weight: 700; }
+
+/* ── CTA ────────────────────────────────────────────────────────── */
+.cta {
+  left: 16px; top: 462px; width: 358px; height: 48px;
+  border-radius: 24px;
+  background: linear-gradient(90deg, #FF864B 0%, #FE7758 50%, #FF6765 100%);
+  font-size: 16px; font-weight: 600; color: #fff;
+  text-align: center; padding-top: 13px; letter-spacing: 1px;
+}

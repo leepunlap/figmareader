@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>聖保羅堂幼稚園 · 學校詳情</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles-v1.css">
+<link rel="stylesheet" href="assets/v1/school-detail.css">
+<link rel="stylesheet" href="assets/v1/school-detail-fonts.css">
+</head>
+<body>
+<div class="v1 v1--sd" style="width:390px;height:2413px">
+
+  <img class="sd__hero" src="assets/v1/school-detail-hero.png" alt="">
+  <div class="sd__banner"></div>
+  <div class="sd__panel"></div>
+
+  <div class="v1__status sd__status">
+    <span class="sd__time">9:41</span>
+    <span class="v1__status-icons sd__icons">
+      <svg width="15.8" height="10.1" viewBox="0 0 19.25 12.25" fill="#000"><rect x="0" y="7.5" width="3.5" height="4.75" rx="1.1"/><rect x="5.25" y="5.25" width="3.5" height="7" rx="1.1"/><rect x="10.5" y="2.5" width="3.5" height="9.75" rx="1.1"/><rect x="15.75" y="0" width="3.5" height="12.25" rx="1.1"/></svg>
+      <svg width="13.9" height="10.5" viewBox="-1.6 -2.1 17.6 13.3" fill="#000"><path d="M8 11.2 5.4 8.5a3.7 3.7 0 0 1 5.2 0zM3.3 6.3 1.6 4.5a9 9 0 0 1 12.8 0l-1.7 1.8a6.7 6.7 0 0 0-9.4 0zM.3 3.1-1.6 1.3A13 13 0 0 1 16 1.3l-1.9 1.8a10.7 10.7 0 0 0-13.8 0z"/></svg>
+      <svg width="22.6" height="10.3" viewBox="0 0 27.5 12.5"><rect x="0.6" y="0.6" width="23.4" height="11.3" rx="3.4" fill="none" stroke="#000" stroke-opacity=".38" stroke-width="1.2"/><rect x="2.4" y="2.4" width="19.4" height="7.7" rx="2.1" fill="#000"/><path d="M25.4 3.8v4.9a2.45 2.45 0 0 0 0-4.9z" fill="#000" fill-opacity=".38"/></svg>
+    </span>
+  </div>
+
+  <div class="sd__fb sd__fb--back">
+    <svg width="9" height="15" viewBox="0 0 9 15"><path d="M7.4 1.8 1.9 7.5l5.5 5.7" fill="none" stroke="#1b1b1b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="sd__fb sd__fb--star">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1b1b1b" stroke-width="2.1" stroke-linejoin="round"><path d="M12 3 14.23 8.92 20.56 9.22 15.61 13.17 17.29 19.28 12 15.8 6.71 19.28 8.39 13.17 3.44 9.22 9.77 8.92Z"/></svg>
+  </div>
+  <div class="sd__fb sd__fb--share">
+    <svg width="18" height="24" viewBox="0 0 24 32" fill="none" stroke="#1b1b1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 28V6"/><path d="M5 13 12 6l7 7"/><path d="M4 17v9a2.5 2.5 0 0 0 2.5 2.5h11A2.5 2.5 0 0 0 20 26v-9"/></svg>
+  </div>
+
+  <p class="sd__title">聖保羅堂幼稚園</p>
+  <div class="sd__badge">
+    <span class="sd__badgeicon">
+      <svg width="11" height="11" viewBox="0 0 24 24" fill="#fff"><path d="M9.4 4.4V3.6a2.6 2.6 0 0 1 2.6-2.6 2.6 2.6 0 0 1 2.6 2.6v.8z"/><path d="M5.2 6.4h13.6a3 3 0 0 1 3 3v9.2a3 3 0 0 1-3 3H5.2a3 3 0 0 1-3-3V9.4a3 3 0 0 1 3-3zm7 6.2H8.4a1.8 1.8 0 0 0-1.8 1.8v4.4a1.8 1.8 0 0 0 1.8 1.8h6.6a1.8 1.8 0 0 0 1.8-1.8v-4.4a1.8 1.8 0 0 0-1.8-1.8z"/></svg>
+    </span>
+    <span class="sd__badgetext">小學TOP1</span>
+  </div>
+
+  <svg class="sd__clock" width="20.3" height="20.3" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9.4"/><path d="M12 6.6V12l3.8 2.4"/></svg>
+  <p class="sd__web">http://www.stpaulchurchkg.edu.hk</p>
+
+  <svg class="sd__pin" width="15" height="21" viewBox="0 0 24 32" fill="none" stroke="#fff" stroke-width="1.9" stroke-linejoin="round"><path d="M12 30S2.6 20.4 2.6 13.6a9.4 9.4 0 0 1 18.8 0C21.4 20.4 12 30 12 30z"/><circle cx="12" cy="13.4" r="3.4"/></svg>
+  <p class="sd__addr">香港薄扶林道 102 號</p>
+  <p class="sd__dist">North Point，距地鐵站步行約8分鐘</p>
+
+  <img class="sd__map" src="assets/v1/school-detail-map.png" alt="">
+
+  <p class="sd__tab sd__tab--1">學校</p>
+  <p class="sd__tab sd__tab--2 sd__tab--on">班級課程</p>
+  <p class="sd__tab sd__tab--3">課外活動</p>
+  <p class="sd__tab sd__tab--4">設施</p>
+  <p class="sd__tab sd__tab--5">校隊</p>
+  <p class="sd__tab sd__tab--6">學費</p>
+  <div class="sd__tabline"></div>
+  <div class="sd__tabrule"></div>
+
+  <!-- ---------------------------------------------------------- card 1 -->
+  <div class="sd__card sd__card--1"></div>
+  <p class="sd__ctitle sd__ctitle--1">學校</p>
+
+  <div class="sd__box sd__box--r1c1"></div>
+  <div class="sd__box sd__box--r1c2"></div>
+  <div class="sd__box sd__box--r2c1"></div>
+  <div class="sd__box sd__box--r2c2"></div>
+  <div class="sd__box sd__box--r3c1"></div>
+  <div class="sd__box sd__box--r3c2"></div>
+
+  <p class="sd__glabel sd__glabel--r1c1">類型</p>
+  <p class="sd__glabel sd__glabel--r1c2">階段</p>
+  <p class="sd__glabel sd__glabel--r2c1">宗教背景</p>
+  <p class="sd__glabel sd__glabel--r2c2">男女學校</p>
+  <p class="sd__glabel sd__glabel--r3c1">課程制度</p>
+  <p class="sd__glabel sd__glabel--r3c2">教學語言</p>
+
+  <p class="sd__gvalue sd__gvalue--r1c1">官立學校</p>
+  <p class="sd__gvalue sd__gvalue--r1c2">小學、中學</p>
+  <p class="sd__gvalue sd__gvalue--r2c1">基督教</p>
+  <p class="sd__gvalue sd__gvalue--r2c2">男女校</p>
+  <p class="sd__gvalue sd__gvalue--r3c1">DSE（香港）</p>
+  <p class="sd__gvalue sd__gvalue--r3c2">英文</p>
+
+  <p class="sd__h sd__h--1">辦學宗旨</p>
+  <p class="sd__body sd__body--1">透過有意義的教學與多元化的活動，使學生在靈、<br>德、智、體、群、美六育上得到均衡發展，培養學<br>生具有完美的人格，並致力推行全人教育，啟發學<br>生潛能，期望他們將來為社會作出貢獻。</p>
+
+  <p class="sd__h sd__h--2">學習和教學策略</p>
+  <p class="sd__li sd__li--1"><span class="sd__n">1.</span>進行跨學科主題學習、STEAM主題活動，發展<br>共通能力。</p>
+  <p class="sd__li sd__li--2"><span class="sd__n">2.</span>照顧學習多樣性，按學生學習能力進行分組教學<br>及提供分層學習材料及教學策略。</p>
+  <p class="sd__li sd__li--3"><span class="sd__n">3.</span>發展多元化的課外活動及學科活動。</p>
+
+  <img class="sd__photo sd__photo--1" src="assets/v1/school-detail-photo1.png" alt="">
+  <img class="sd__photo sd__photo--2" src="assets/v1/school-detail-photo2.png" alt="">
+  <img class="sd__photo sd__photo--3" src="assets/v1/school-detail-photo3.png" alt="">
+
+  <!-- ---------------------------------------------------------- card 2 -->
+  <div class="sd__card sd__card--2"></div>
+  <p class="sd__ctitle sd__ctitle--2">班級課程</p>
+  <p class="sd__h sd__h--3">學習和教學策略</p>
+  <p class="sd__li sd__li--4"><span class="sd__n">1.</span>進行跨學科主題學習、STEAM主題活動，發展<br>共通能力。</p>
+  <p class="sd__li sd__li--5"><span class="sd__n">2.</span>照顧學習多樣性，按學生學習能力進行分組教學<br>及提供分層學習材料及教學策略。</p>
+  <p class="sd__h sd__h--4">全校參與模式融合教育</p>
+  <p class="sd__li sd__li--6"><span class="sd__n">1.</span>個別及小組支援訓練。</p>
+  <p class="sd__li sd__li--7"><span class="sd__n">2.</span>「及早識別和輔導有學習困難的小一學生」計<br>劃，安排小一及小二中英數強化小組。</p>
+
+  <!-- ---------------------------------------------------------- card 3 -->
+  <div class="sd__card sd__card--3"></div>
+  <p class="sd__ctitle sd__ctitle--3">課外活動</p>
+  <p class="sd__h sd__h--5">學習和教學策略</p>
+  <p class="sd__li sd__li--8"><span class="sd__n">1.</span>進行跨學科主題學習、STEAM主題活動，發展<br>共通能力。</p>
+  <p class="sd__li sd__li--9"><span class="sd__n">2.</span>照顧學習多樣性，按學生學習能力進行分組教學<br>及提供分層學習材料及教學策略。</p>
+  <p class="sd__h sd__h--6">全校參與模式融合教育</p>
+  <p class="sd__li sd__li--10"><span class="sd__n">1.</span>個別及小組支援訓練。</p>
+  <p class="sd__li sd__li--11"><span class="sd__n">2.</span>「及早識別和輔導有學習困難的小一學生」計<br>劃，安排小一及小二中英數強化小組。</p>
+
+  <!-- ---------------------------------------------------------- card 4 -->
+  <div class="sd__card sd__card--4"></div>
+  <p class="sd__ctitle sd__ctitle--4">設施</p>
+  <p class="sd__h sd__h--7">校舍與空間類</p>
+  <span class="sd__tag sd__tag--1a">主教學大樓</span>
+  <span class="sd__tag sd__tag--1b">分校舍</span>
+  <span class="sd__tag sd__tag--1c">禮堂</span>
+  <p class="sd__h sd__h--8">圖書與自修室</p>
+  <span class="sd__tag sd__tag--2a">主教學大樓</span>
+  <span class="sd__tag sd__tag--2b">禮堂</span>
+
+  <!-- ---------------------------------------------------------- card 5 -->
+  <div class="sd__card sd__card--5"></div>
+  <p class="sd__ctitle sd__ctitle--5">校隊</p>
+  <p class="sd__h sd__h--9">體育</p>
+  <span class="sd__tag sd__tag--3a">主教學大樓</span>
+  <span class="sd__tag sd__tag--3b">分校舍</span>
+  <span class="sd__tag sd__tag--3c">禮堂</span>
+  <p class="sd__h sd__h--10">音樂與表演</p>
+  <span class="sd__tag sd__tag--4a">主教學大樓</span>
+  <span class="sd__tag sd__tag--4b">禮堂</span>
+
+  <!-- ---------------------------------------------------------- card 6 -->
+  <div class="sd__card sd__card--6"></div>
+  <p class="sd__ctitle sd__ctitle--6">收費</p>
+  <p class="sd__h sd__h--11">學費設置</p>
+  <p class="sd__fee sd__fee--1"><span class="sd__feel">學前班（1-3歲）</span><span class="sd__feev">HK$8,800/人/學期</span></p>
+  <p class="sd__fee sd__fee--2"><span class="sd__feel">小班（3-5歲）</span><span class="sd__feev">HK$8,800/人/學期</span></p>
+  <p class="sd__fee sd__fee--3"><span class="sd__feel">中班（4-6歲）</span><span class="sd__feev">HK$8,800/人/學期</span></p>
+  <p class="sd__fee sd__fee--4"><span class="sd__feel">大班（5-6歲）</span><span class="sd__feev">HK$8,800/人/學期</span></p>
+  <p class="sd__h sd__h--12">學費說明</p>
+  <p class="sd__li sd__li--12"><span class="sd__n">1.</span>個別及小組支援訓練。</p>
+  <p class="sd__li sd__li--13"><span class="sd__n">2.</span>「及早識別和輔導有學習困難的小一學生」計<br>劃，安排小一及小二中英數強化小組。</p>
+
+  <!-- ---------------------------------------------------------- footer -->
+  <div class="sd__fade"></div>
+  <svg class="sd__globe" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.5"><circle cx="12" cy="12" r="10.75"/><path d="M12 1.25v21.5"/><path d="M12 1.25C8.5 4.6 6.5 8.1 6.5 12s2 7.4 5.5 10.75"/><path d="M12 1.25c3.5 3.35 5.5 6.85 5.5 10.75s-2 7.4-5.5 10.75"/><path d="M1.6 7.6h20.8M1.6 16.4h20.8"/></svg>
+  <p class="sd__weblink">官網</p>
+  <div class="sd__cta"></div>
+  <p class="sd__ctalabel">致電</p>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,265 @@
+/* ==========================================================================
+   v1-competition-detail-open — 「比賽」詳情 (報名中)  (402 x 2796)
+   --------------------------------------------------------------------------
+   Measured from source/v1raw/screens/competition-detail-open.png (4x export).
+   css px = source px / 4.
+
+   Structure (top -> bottom)
+     0 .. 256   hero photo (status-bar clock inpainted, redrawn as text)
+     228.. 394  gradient header with the four meta rows
+     397 .. 465 tab strip
+     466..1195  card 1  比賽介紹
+     1212..1611 card 2  獎項設置
+     1628..1883 card 3  收費
+     1900..2155 card 4  日程表
+     2172..2391 card 5  參加須知
+     2408..2621 card 6  主辦方
+     2638..2795 card 7  嘉賓
+     2688..2795 fixed bottom bar (致電 / WhatsApp / 報名)
+
+   The cards carry a 1 px #ffe6d8 hairline, drawn with an inset box-shadow so
+   that the absolutely positioned children are measured against the card's
+   border box (no +1 px border compensation needed).
+   ========================================================================== */
+
+.v1--cdo {
+  background: #fff8f4;
+}
+
+/* --------------------------------------------------------------- text base */
+
+.v1--cdo .cdo__t {
+  margin: 0;
+  font-family: "Noto Sans TC Latin", "Noto Sans TC", sans-serif;
+  line-height: 1;
+  white-space: nowrap;
+  z-index: 4;
+}
+.v1--cdo .cdo__p { font-family: "Poppins", sans-serif; }
+
+/* ------------------------------------------------------------------- hero */
+
+.v1--cdo .cdo__hero {
+  left: 0;
+  top: 0;
+  width: 402px;
+  height: 256px;
+  overflow: hidden;
+  z-index: 1;
+}
+.v1--cdo .cdo__hero img {
+  display: block;
+  width: 402px;
+  height: 256px;
+}
+
+.v1--cdo .cdo__statusicons {
+  left: 289px;
+  top: 21px;
+  width: 77px;
+  height: 16px;
+  z-index: 3;
+}
+
+/* the three floating round buttons */
+.v1--cdo .cdo__round {
+  width: 42px;
+  height: 42px;
+  z-index: 3;
+}
+.v1--cdo .cdo__round--back  { left: 19px;  top: 65px; }
+.v1--cdo .cdo__round--star  { left: 293px; top: 65px; }
+.v1--cdo .cdo__round--share { left: 341px; top: 65px; }
+
+/* ------------------------------------------------------- gradient header */
+
+.v1--cdo .cdo__grad {
+  left: 0;
+  top: 228px;
+  width: 402px;
+  height: 166px;
+  border-radius: 28px 28px 0 0;
+  background-image: url("competition-detail-open-headgrad.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  z-index: 2;
+}
+
+.v1--cdo .cdo__clock {
+  left: 20.75px;
+  width: 18.5px;
+  height: 18.5px;
+  z-index: 4;
+}
+.v1--cdo .cdo__clock--1 { top: 282.75px; }
+.v1--cdo .cdo__clock--2 { top: 310.75px; }
+
+.v1--cdo .cdo__pin {
+  left: 22px;
+  top: 338.75px;
+  width: 16.5px;
+  height: 18.5px;
+  z-index: 4;
+}
+
+.v1--cdo .cdo__map {
+  left: 340px;
+  top: 338px;
+  width: 44px;
+  height: 40px;
+  z-index: 4;
+}
+
+.v1--cdo .cdo__tabunderline {
+  left: 196px;
+  top: 448px;
+  width: 48px;
+  height: 2px;
+  background: #ff884a;
+  z-index: 4;
+}
+
+/* the hairline under the tab strip, measured at y=450 in the export */
+.v1--cdo .cdo__divider {
+  left: 20px;
+  top: 450px;
+  width: 361.75px;
+  height: 1px;
+  background: #f1f2f4;
+  z-index: 4;
+}
+
+/* ------------------------------------------------------------------ cards */
+
+.v1--cdo .cdo__card {
+  left: 20px;
+  width: 361.75px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px #ffe6d8;
+  overflow: hidden;
+  z-index: 1;
+}
+.v1--cdo .cdo__card--1 { top: 466px;  height: 730px; }
+.v1--cdo .cdo__card--2 { top: 1212px; height: 400px; }
+.v1--cdo .cdo__card--3 { top: 1628px; height: 256px; }
+.v1--cdo .cdo__card--4 { top: 1900px; height: 256px; }
+.v1--cdo .cdo__card--5 { top: 2172px; height: 220px; }
+.v1--cdo .cdo__card--6 { top: 2408px; height: 214px; }
+.v1--cdo .cdo__card--7 { top: 2638px; height: 158px; }
+
+.v1--cdo .cdo__card .cdo__t { z-index: 3; }
+
+/* card 1 – the poster */
+.v1--cdo .cdo__poster {
+  left: 20px;
+  top: 276px;
+  width: 322px;
+  height: 434px;
+  z-index: 2;
+}
+.v1--cdo .cdo__poster img {
+  display: block;
+  width: 322px;
+  height: 434px;
+}
+
+/* card 1 – the five tag pills */
+.v1--cdo .cdo__pill {
+  height: 25px;
+  border-radius: 12.5px;
+  background: #fff0e8;
+  z-index: 2;
+}
+.v1--cdo .cdo__pill--1 { left: 20px;  top: 243px; width: 52px; }
+.v1--cdo .cdo__pill--2 { left: 76px;  top: 243px; width: 72px; }
+.v1--cdo .cdo__pill--3 { left: 152px; top: 243px; width: 44px; }
+.v1--cdo .cdo__pill--4 { left: 200px; top: 243px; width: 44px; }
+.v1--cdo .cdo__pill--5 { left: 248px; top: 243px; width: 44px; }
+
+/* card 2 – the 提供獎金 badge */
+.v1--cdo .cdo__badge {
+  left: 20px;
+  top: 54px;
+  width: 72px;
+  height: 25.75px;
+  border-radius: 12.875px;
+  background: #fff0e8;
+  z-index: 2;
+}
+
+/* card 6 – organiser avatars and social icons */
+.v1--cdo .cdo__org {
+  width: 64px;
+  height: 64px;
+  border-radius: 13.5px;
+  overflow: hidden;
+  z-index: 2;
+}
+.v1--cdo .cdo__org img { display: block; width: 100%; height: 100%; }
+.v1--cdo .cdo__org--1 { left: 20px; top: 54px; }
+.v1--cdo .cdo__org--2 { left: 20px; top: 130px; }
+
+.v1--cdo .cdo__soc { z-index: 3; }
+.v1--cdo .cdo__soc svg { display: block; }
+.v1--cdo .cdo__soc--fb1 { left: 96px;  top: 96px; }
+.v1--cdo .cdo__soc--ig1 { left: 128px; top: 96px; }
+.v1--cdo .cdo__soc--gl1 { left: 160.75px; top: 96.25px; }
+.v1--cdo .cdo__soc--fb2 { left: 96px;  top: 172px; }
+.v1--cdo .cdo__soc--ig2 { left: 128px; top: 172px; }
+.v1--cdo .cdo__soc--gl2 { left: 160.75px; top: 172.25px; }
+
+/* card 7 – the guest avatars are baked into the bottom-bar image, which is
+   opaque, so they need no element of their own */
+
+.v1--cdo .cdo__chev {
+  left: 325px;
+  top: 23.5px;
+  width: 12px;
+  height: 12px;
+  z-index: 3;
+}
+
+/* ------------------------------------------------------------- bottom bar */
+
+.v1--cdo .cdo__bottom {
+  left: 0;
+  top: 2688px;
+  width: 402px;
+  height: 108px;
+  z-index: 20;
+}
+
+.v1--cdo .cdo__homebar {
+  left: 131px;
+  top: 2783px;
+  width: 139px;
+  height: 5px;
+  border-radius: 2.5px;
+  background: #000;
+  z-index: 21;
+}
+
+/* the three labels sit on top of the bottom artwork */
+.v1--cdo .cdo__t--dian,
+.v1--cdo .cdo__t--wa,
+.v1--cdo .cdo__t--cta { z-index: 21; }
+
+/* ------------------------------------------------------------- image fit */
+
+.v1--cdo .cdo__hero img,
+.v1--cdo .cdo__statusicons img,
+.v1--cdo .cdo__round img,
+.v1--cdo .cdo__map img,
+.v1--cdo .cdo__bottom img { display: block; }
+.v1--cdo .cdo__hero img { width: 402px; height: 256px; }
+.v1--cdo .cdo__statusicons img { width: 77px; height: 16px; }
+.v1--cdo .cdo__round img { width: 42px; height: 42px; }
+.v1--cdo .cdo__map img { width: 44px; height: 40px; }
+.v1--cdo .cdo__bottom img { width: 402px; height: 108px; }
+
+/* the two clock outlines and the pin of the gradient header */
+.v1--cdo .cdo__clock path,
+.v1--cdo .cdo__clock circle,
+.v1--cdo .cdo__pin path,
+.v1--cdo .cdo__pin circle { fill: none; stroke: #fff; }

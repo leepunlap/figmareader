@@ -1,0 +1,291 @@
+/* ============================================================================
+   Aimeee 2026 OCT — 育兒模組 → 工具 design system
+   ----------------------------------------------------------------------------
+   Shared stylesheet for the 22 screens of the 育兒模組 "工具" page of the
+   Figma file.  This family has its own visual language (gradient header,
+   cream page, hairline cards) and does NOT reuse styles-v1.css.
+
+   Every screen is one fixed-size artboard (.yuer) with absolutely positioned
+   children, exactly like the Figma frames.
+
+   This file owns the *shared* parts only: the artboard, the design tokens,
+   the gradient header, the cards, the icon discs, the pills and the buttons.
+   Per-screen CSS lives next to its page in assets/yuer/<slug>.css and may
+   override anything here.
+
+   Measured tokens (from the 4x Figma export, see scripts/font_identify.py
+   and the token probe in the build notes):
+     page background   #fff9f5   warm cream
+     card              #ffffff
+     hairline          #ede1da   1 px
+     ink               #222222
+     ink soft          #666666
+     green             #1d6d42   money in
+     orange            #e6532f   money out / accent text
+     yellow card       #ffd147
+     header gradient   #fe884a 0% -> #fe6666 50% -> #895ab7 100%  (90deg)
+     button gradient   #fe884a 0% -> #fe6666 100%                (90deg)
+     button soft       #ffe9da
+     icon disc green   #e6f6ea
+     icon disc orange  #ffecde
+     icon disc red     #ffebec
+     header height     79 px, bottom radius 20 px
+     back disc         44 px at (16, 17)
+     artboard radius   24 px
+     card radius       24 px
+     screen padding    16 px, card width 358 px
+   ========================================================================== */
+
+:root {
+  --bg:          #fff9f5;
+  --card:        #ffffff;
+  --hair:        #ede1da;
+  --ink:         #222222;
+  --ink-soft:    #666666;
+  --green:       #1d6d42;
+  --orange:      #e6532f;
+  --yellow:      #ffd147;
+  --head-a:      #fe884a;
+  --head-b:      #fe6666;
+  --head-c:      #895ab7;
+  --btn-a:       #fe884a;
+  --btn-b:       #fe6666;
+  --btn-soft:    #ffe9da;
+  --disc-green:  #e6f6ea;
+  --disc-orange: #ffecde;
+  --disc-red:    #ffebec;
+  --radius:      24px;
+  --radius-head: 20px;
+  --radius-art:  24px;
+  --pad:         16px;
+  --card-w:      358px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+}
+
+body {
+  /* Assistant carries the Latin/digits (identified with
+     scripts/font_identify.py); Noto Sans TC carries the CJK.  Assistant has no
+     CJK glyphs, so the browser falls through per character. */
+  font-family: "Assistant", "Noto Sans TC", "PingFang TC", "Hiragino Sans GB", sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* The exports are laid out in PingFang SC, where every fullwidth
+     punctuation mark keeps its full 1 em advance.  Chrome's default
+     text-spacing-trim ("normal") halves the advance of a closing bracket
+     that sits next to another fullwidth mark, which makes every glyph after
+     it drift sideways relative to the export.  space-all restores the 1 em
+     box the source was drawn with. */
+  text-spacing-trim: space-all;
+}
+
+body.render { background: #000; }
+body.render .yuer { margin: 0; }
+
+/* ---------------------------------------------------------------- artboard */
+
+.yuer {
+  position: relative;
+  width: 390px;              /* overridden per screen */
+  height: 900px;             /* overridden per screen */
+  overflow: hidden;
+  background: var(--bg);
+  border-radius: var(--radius-art);
+  margin: 0 auto;
+}
+
+.yuer * { position: absolute; box-sizing: border-box; }
+
+/* Inline runs inside a text block must stay in the text flow.  The global
+   rule above would otherwise pull them out of it. */
+.yuer p > b, .yuer p > i, .yuer p > em, .yuer p > strong, .yuer p > span,
+.yuer h1 > b, .yuer h1 > i, .yuer h1 > em, .yuer h1 > strong, .yuer h1 > span,
+.yuer h2 > b, .yuer h2 > i, .yuer h2 > em, .yuer h2 > strong, .yuer h2 > span,
+.yuer h3 > b, .yuer h3 > i, .yuer h3 > em, .yuer h3 > strong, .yuer h3 > span,
+.yuer div > b, .yuer div > i, .yuer div > em, .yuer div > strong,
+.yuer div > span {
+  position: static;
+}
+
+/* ------------------------------------------------------------------ header */
+
+.yuer__head {
+  left: 0;
+  top: 0;
+  width: 390px;
+  height: 79px;
+  background: linear-gradient(90deg,
+              var(--head-a) 0%, var(--head-b) 50%, var(--head-c) 100%);
+  border-radius: 0 0 var(--radius-head) var(--radius-head);
+}
+
+.yuer__back {
+  left: 16px;
+  top: 17px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.yuer__back svg {
+  left: 17px;
+  top: 14px;
+  position: absolute;
+}
+
+.yuer__title {
+  left: 73px;
+  top: 26px;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* the pill in the header ("示範資料" on the 模擬小銀行 screens) */
+.yuer__pill {
+  right: 16px;
+  top: 22px;
+  height: 28px;
+  padding: 0 14px;
+  border-radius: 14px;
+  background: var(--btn-soft);
+  color: var(--orange);
+  font-size: 13px;
+  line-height: 28px;
+  font-weight: 500;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* ------------------------------------------------------------------- cards */
+
+.yuer__card {
+  left: var(--pad);
+  width: var(--card-w);
+  background: var(--card);
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+}
+
+.yuer__card--flat { border: 0; }
+
+/* --------------------------------------------------------- icon discs */
+
+.yuer__disc {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--disc-green);
+}
+
+.yuer__disc--orange { background: var(--disc-orange); }
+.yuer__disc--red    { background: var(--disc-red); }
+
+.yuer__disc svg {
+  left: 15px;
+  top: 15px;
+  position: absolute;
+}
+
+/* ----------------------------------------------------------------- buttons */
+
+.yuer__btn {
+  left: var(--pad);
+  width: var(--card-w);
+  height: 48px;
+  border-radius: 24px;
+  background: linear-gradient(90deg, var(--btn-a) 0%, var(--btn-b) 100%);
+  color: #fff;
+  font-size: 16px;
+  line-height: 48px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__btn--soft {
+  background: var(--btn-soft);
+  color: var(--orange);
+}
+
+/* -------------------------------------------------------------------- type */
+
+.yuer__h1 {
+  left: var(--pad);
+  font-size: 23px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__h2 {
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__label {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__sub {
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__note {
+  left: var(--pad);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__money {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--green);
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.yuer__money--out { color: var(--orange); }
+
+/* The role-card name is a brush script (Caveat Brush, identified with
+   scripts/font_identify.py).  Only the card screens use it. */
+.yuer__script {
+  font-family: "Caveat Brush", "Assistant", sans-serif;
+  font-weight: 400;
+  color: var(--ink);
+  white-space: nowrap;
+  z-index: 2;
+}

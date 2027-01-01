@@ -1,0 +1,156 @@
+[
+ {
+  "slug": "sis-week-01",
+  "file": "sis-week-01.png",
+  "title": "姐姐日程 · 01 每週日程",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-week-03-joined",
+  "file": "sis-week-03-joined.png",
+  "title": "姐姐日程 · 03 已加入",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-week-prev",
+  "file": "sis-week-prev.png",
+  "title": "姐姐日程 · 上一週",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-week-next",
+  "file": "sis-week-next.png",
+  "title": "姐姐日程 · 下一週",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-child-records",
+  "file": "sis-child-records.png",
+  "title": "姐姐日程 · 小朋友紀錄",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-joined-prev",
+  "file": "sis-joined-prev.png",
+  "title": "姐姐日程 · 已加入 · 上一週",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-joined-next",
+  "file": "sis-joined-next.png",
+  "title": "姐姐日程 · 已加入 · 下一週",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "sis-holiday",
+  "file": "sis-holiday.png",
+  "title": "姐姐日程 · 放假",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 4,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "feedback-list-editable",
+  "file": "feedback-list-editable.png",
+  "title": "改善意見 · 大家的意見 · Editable v1",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 3,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "feedback-list-improve",
+  "file": "feedback-list-improve.png",
+  "title": "改善意見 · 大家的意見 · 改善現有功能",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 3,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "feedback-list-add",
+  "file": "feedback-list-add.png",
+  "title": "改善意見 · 大家的意見 · 新增功能",
+  "css": [
+   390,
+   900
+  ],
+  "scale": 3,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "feedback-submit-editable",
+  "file": "feedback-submit-editable.png",
+  "title": "改善意見 · 提意見 · Editable v1",
+  "css": [
+   390,
+   1125
+  ],
+  "scale": 3,
+  "dir": "source/v1new-20261231"
+ },
+ {
+  "slug": "task-c01-day1-done",
+  "file": "task-c01-day1-done.png",
+  "title": "C01 Day 1 · 每日完成",
+  "css": [
+   390,
+   883
+  ],
+  "scale": 4,
+  "dir": "source/tasks-20261231"
+ },
+ {
+  "slug": "task-03-day1-face",
+  "file": "task-03-day1-face.png",
+  "title": "03 Day 1 · 摸摸我的小臉",
+  "css": [
+   390,
+   2951.61
+  ],
+  "scale": 4,
+  "dir": "source/tasks-20261231"
+ }
+]

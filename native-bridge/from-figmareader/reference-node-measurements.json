@@ -1,0 +1,3576 @@
+{
+  "generatedAt": "2027-01-01T00:48:12Z",
+  "purpose": "Measured node facts and exact local capture hashes answering native messages 006, 007, 008 (and documenting non-existence for 009/011 role/privacy searches). No Figma API or new exports used (LISTEN-001).",
+  "playDetailRequestedSubtrees_7_8289_and_7_8303": {
+    "found": true,
+    "sourceType": "figma-node-json exact boxes (coordinates, sizes, fills, radii, font sizes/weights/lineHeights where present)",
+    "fileKey": "FFzLxT8zpIpbfoKH6flB7v",
+    "nodeIdFileKeyNote": "7:8286 / 7:8289 / 7:8303 belong to fileKey FFzLxT8zpIpbfoKH6flB7v (Aimeee Design Reference v1), NOT Rjj — keep this fileKey in your native ledger.",
+    "parentFrame": {
+      "nodeId": "7:8286",
+      "name": "玩樂活動詳情",
+      "widthPt": 402.0,
+      "heightPt": 2165.0,
+      "specJsonPath": "/Users/blee/src/aimeee/apps/prototype/spec/frames/play-detail.json",
+      "specJsonSha256": "a8266fe71fddb7bd549cda8b4466317f2e99c49e03c8e3b534f2d69341468a20",
+      "tokensFromSpec": {
+        "colors": {
+          "#000000": 39,
+          "#FFFFFF": 23,
+          "#6F87A4": 16,
+          "#FF884A": 7,
+          "#FFF0E8": 5,
+          "#888888": 4,
+          "#FFF8F4": 2,
+          "#FFE6D8": 1,
+          "#E3EBF4": 1,
+          "#3AC34C": 1
+        },
+        "fontSizes": {
+          "14/18": 23,
+          "16/20": 10,
+          "18/22": 6,
+          "13.5821/17.4627": 4,
+          "12/16": 4,
+          "22/26": 1,
+          "10.6716/12.6119": 1,
+          "11/13": 1,
+          "17/22": 1
+        },
+        "radii": {
+          "999.0": 11,
+          "24.0": 10,
+          "8.0": 5,
+          "20.0": 2,
+          "16.0": 2,
+          "100.0": 1,
+          "4.300000190734863": 1,
+          "2.5": 1
+        },
+        "fontFamilies": {
+          "42dot Sans 600": 35,
+          "ABeeZee 400": 15,
+          "SF Pro 590": 1
+        },
+        "shadows": {
+          "0px 0px 16px 0px #FF884A52": 1
+        }
+      }
+    },
+    "topLevelStructure": [
+      {
+        "path": "/0",
+        "id": "7:8287",
+        "name": "Frame 427321669",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": 0.0,
+        "w": 402.0,
+        "h": 260.0,
+        "fill": [
+          "image:79ade5e34f48a8039e49d7c2a09dbaa67a268461",
+          "image:ec6bf327f35741f83c2a1f6983b6f74c9e75843e"
+        ],
+        "clip": true
+      },
+      {
+        "path": "/1",
+        "id": "7:8288",
+        "name": "Frame 427321714",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": 228.0,
+        "w": 402.0,
+        "h": 1837.27,
+        "radius": [
+          32.0,
+          32.0,
+          0.0,
+          0.0
+        ],
+        "layout": "vertical",
+        "gap": -32.0,
+        "pad": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "align_items": "CENTER"
+      },
+      {
+        "path": "/2",
+        "id": "7:8430",
+        "name": "Home Indicator",
+        "type": "INSTANCE",
+        "x": 0.0,
+        "y": 2144.0,
+        "w": 402.0,
+        "h": 21.0,
+        "fill": "#FFFFFF"
+      },
+      {
+        "path": "/3",
+        "id": "7:8431",
+        "name": "Frame 427321595",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": 54.0,
+        "w": 402.0,
+        "h": 64.0,
+        "layout": "horizontal",
+        "gap": 8.0,
+        "pad": [
+          8.0,
+          20.0,
+          8.0,
+          20.0
+        ],
+        "justify": "SPACE_BETWEEN",
+        "align_items": "CENTER"
+      },
+      {
+        "path": "/4",
+        "id": "7:8443",
+        "name": "Frame 427321867",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": 2064.0,
+        "w": 402.0,
+        "h": 80.0,
+        "rb": [
+          0.0,
+          2056.0,
+          402.0,
+          96.0
+        ],
+        "fill": "gradient_linear(#FFFFFF00 0%, #FFFFFF 50%)",
+        "layout": "horizontal",
+        "gap": 24.0,
+        "pad": [
+          0,
+          16.0,
+          0,
+          16.0
+        ],
+        "align_items": "CENTER"
+      },
+      {
+        "path": "/5",
+        "id": "7:8456",
+        "name": "Status Bar - iPhone",
+        "type": "INSTANCE",
+        "x": 0.0,
+        "y": 0.0,
+        "w": 402.0,
+        "h": 54.0
+      }
+    ],
+    "topLevelNotes": {
+      "/0 (7:8287)": "photo hero header background frame 402×260 with image fills",
+      "/1 (7:8288)": "body wrapper 402×1837.27 at y=228 with top corner radius [32,32,0,0]",
+      "/1/0 (7:8289)": "overlapping title/meta band 402×169.4 at y=228, top radius 32, image fill; holds title text (22px white 圣诞主题手捏/拉坯陶瓷体验 at x=20 y=248 — bind server title, do not hardcode) + sub-row (7:8292) + action/chip row (7:8295) at y=309.4 h=40",
+      "/1/1 (7:8303)": "main cream content sheet #FFF8F4 top-rounded [32,32,0,0] at y=365.4 w=402 h=1699.87 (overlaps previous band by ~32pt: 228+169.4=397.4 vs 365.4 -> 32pt overlap); contains horizontal tab chip row at y=385.4 (h36, x starts 20,108,164,252,324 with widths 80/48/80/64/48 -> ~8pt gaps) and 5 white section cards at x=20 w=362 with 16pt-ish vertical gaps",
+      "/4 (7:8443)": "bottom action footer container at y=2064 h=80, background vertical fade gradient #FFFFFF00 0% -> #FFFFFF 50%; left action cluster 7:8444 at x=16 w=98.57 h=80; primary CTA button 7:8454 at x=138.57 y=2072 w=247.43 h=64 radius=24 fill gradient #FF6666 0% -> #FF884A 60% (drawn — apply PO-001 AA gradient policy for white text per live Capacitor if AA rule governs)"
+    },
+    "subtreeBoxesComplete": {
+      "7:8289": {
+        "path": "/1/0",
+        "boxes": [
+          {
+            "path": "/1/0",
+            "id": "7:8289",
+            "name": "Frame 427321682",
+            "type": "FRAME",
+            "x": 0.0,
+            "y": 228.0,
+            "w": 402.0,
+            "h": 169.4,
+            "radius": [
+              32.0,
+              32.0,
+              0.0,
+              0.0
+            ],
+            "fill": "image:c8c55339f098e72ce0872722955792c748f80c2e",
+            "layout": "vertical",
+            "gap": 16.0,
+            "pad": [
+              20.0,
+              20.0,
+              48.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/0/0",
+            "id": "7:8290",
+            "name": "Frame 427321732",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 248.0,
+            "w": 362.0,
+            "h": 101.4,
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/0/0/0",
+            "id": "7:8291",
+            "name": "圣诞主题手捏/拉坯陶瓷体验",
+            "type": "TEXT",
+            "x": 20.0,
+            "y": 248.0,
+            "w": 362.0,
+            "h": 26.0,
+            "rb": [
+              20.59,
+              250.06,
+              271.03,
+              21.27
+            ],
+            "fill": "#FFFFFF",
+            "text": "圣诞主题手捏/拉坯陶瓷体验",
+            "fs": 22.0,
+            "lh": 26.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/0/0/1",
+            "id": "7:8292",
+            "name": "Frame 427321677",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 282.0,
+            "w": 177.28,
+            "h": 19.4,
+            "layout": "horizontal",
+            "gap": 3.8805971145629883,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/0/0/1/0",
+            "id": "7:8293",
+            "name": "icon_time",
+            "type": "INSTANCE",
+            "x": 20.0,
+            "y": 282.0,
+            "w": 19.4,
+            "h": 19.4,
+            "clip": true
+          },
+          {
+            "path": "/1/0/0/1/0/0",
+            "id": "I7:8293;2486:2260",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 20.81,
+            "y": 282.81,
+            "w": 17.79,
+            "h": 17.79,
+            "fill": "#FFFFFF"
+          },
+          {
+            "path": "/1/0/0/1/1",
+            "id": "7:8294",
+            "name": "週一至週五 09:00-22:00",
+            "type": "TEXT",
+            "x": 43.28,
+            "y": 282.7,
+            "w": 154.0,
+            "h": 18.0,
+            "rb": [
+              43.75,
+              284.6,
+              152.15,
+              12.07
+            ],
+            "fill": "#FFFFFF",
+            "text": "週一至週五 09:00-22:00",
+            "fs": 13.582090377807617,
+            "lh": 17.46268653869629,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/0/0/2",
+            "id": "7:8295",
+            "name": "Frame 427321675",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 309.4,
+            "w": 362.0,
+            "h": 40.0,
+            "layout": "horizontal",
+            "gap": 24.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/0/0/2/0",
+            "id": "7:8296",
+            "name": "Frame 427321735",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 309.4,
+            "w": 298.0,
+            "h": 40.0,
+            "layout": "horizontal",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/0/0/2/0/0",
+            "id": "7:8297",
+            "name": "icon_locate",
+            "type": "INSTANCE",
+            "x": 20.0,
+            "y": 309.4,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/0/0/2/0/0/0",
+            "id": "I7:8297;2486:2264",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 21.86,
+            "y": 310.23,
+            "w": 16.67,
+            "h": 18.33,
+            "fill": "#FFFFFF"
+          },
+          {
+            "path": "/1/0/0/2/0/1",
+            "id": "7:8298",
+            "name": "Frame 427321734",
+            "type": "FRAME",
+            "x": 44.0,
+            "y": 309.4,
+            "w": 274.0,
+            "h": 40.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "CENTER"
+          },
+          {
+            "path": "/1/0/0/2/0/1/0",
+            "id": "7:8299",
+            "name": "香港薄扶林道 102 號",
+            "type": "TEXT",
+            "x": 44.0,
+            "y": 309.4,
+            "w": 274.0,
+            "h": 18.0,
+            "rb": [
+              44.52,
+              311.63,
+              130.68,
+              12.96
+            ],
+            "fill": "#FFFFFF",
+            "text": "香港薄扶林道 102 號",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/0/0/2/0/1/1",
+            "id": "7:8300",
+            "name": "North Point，步行約8分鐘",
+            "type": "TEXT",
+            "x": 44.0,
+            "y": 331.4,
+            "w": 169.0,
+            "h": 18.0,
+            "rb": [
+              45.26,
+              333.63,
+              166.37,
+              13.27
+            ],
+            "fill": "#FFFFFF",
+            "text": "North Point，步行約8分鐘",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/0/0/2/1",
+            "id": "7:8301",
+            "name": "Frame",
+            "type": "FRAME",
+            "x": 342.0,
+            "y": 309.4,
+            "w": 40.0,
+            "h": 40.0,
+            "clip": true
+          },
+          {
+            "path": "/1/0/0/2/1/0",
+            "id": "7:8302",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 342.04,
+            "y": 310.98,
+            "w": 39.9,
+            "h": 36.82,
+            "fill": "#FFE6D8"
+          }
+        ]
+      },
+      "7:8303": {
+        "path": "/1/1",
+        "boxes": [
+          {
+            "path": "/1/1",
+            "id": "7:8303",
+            "name": "Frame 427321710",
+            "type": "FRAME",
+            "x": 0.0,
+            "y": 365.4,
+            "w": 402.0,
+            "h": 1699.87,
+            "radius": [
+              32.0,
+              32.0,
+              0.0,
+              0.0
+            ],
+            "fill": "#FFF8F4",
+            "layout": "vertical",
+            "gap": 16.0,
+            "pad": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/0",
+            "id": "7:8304",
+            "name": "Frame 427321862",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 385.4,
+            "w": 362.0,
+            "h": 36.0,
+            "rb": [
+              20.0,
+              385.4,
+              362.0,
+              36.5
+            ],
+            "stroke": "#E3EBF4",
+            "strokeW": 1.0,
+            "layout": "horizontal",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/0/0",
+            "id": "7:8305",
+            "name": "Frame 427321838",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 385.4,
+            "w": 80.0,
+            "h": 36.0,
+            "radius": 999.0,
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              12.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/0/0/0",
+            "id": "7:8306",
+            "name": "玩樂介紹",
+            "type": "TEXT",
+            "x": 28.0,
+            "y": 389.4,
+            "w": 64.0,
+            "h": 20.0,
+            "rb": [
+              28.3,
+              391.77,
+              62.85,
+              15.07
+            ],
+            "fill": "#6F87A4",
+            "text": "玩樂介紹",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/0/1",
+            "id": "7:8307",
+            "name": "Frame 427321836",
+            "type": "FRAME",
+            "x": 108.0,
+            "y": 385.4,
+            "w": 48.0,
+            "h": 36.0,
+            "stroke": "#FF884A",
+            "strokeW": 1.0,
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              12.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/0/1/0",
+            "id": "7:8308",
+            "name": "收費",
+            "type": "TEXT",
+            "x": 116.0,
+            "y": 389.4,
+            "w": 32.0,
+            "h": 20.0,
+            "rb": [
+              116.37,
+              391.8,
+              30.94,
+              15.09
+            ],
+            "fill": "#FF884A",
+            "text": "收費",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/0/2",
+            "id": "7:8309",
+            "name": "Frame 427321837",
+            "type": "FRAME",
+            "x": 164.0,
+            "y": 385.4,
+            "w": 80.0,
+            "h": 36.0,
+            "radius": 999.0,
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              12.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/0/2/0",
+            "id": "7:8310",
+            "name": "參加須知",
+            "type": "TEXT",
+            "x": 172.0,
+            "y": 389.4,
+            "w": 64.0,
+            "h": 20.0,
+            "rb": [
+              172.37,
+              391.74,
+              62.34,
+              15.12
+            ],
+            "fill": "#6F87A4",
+            "text": "參加須知",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/0/3",
+            "id": "7:8311",
+            "name": "Frame 427321839",
+            "type": "FRAME",
+            "x": 252.0,
+            "y": 385.4,
+            "w": 64.0,
+            "h": 36.0,
+            "radius": 999.0,
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              12.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/0/3/0",
+            "id": "7:8312",
+            "name": "主辦方",
+            "type": "TEXT",
+            "x": 260.0,
+            "y": 389.4,
+            "w": 48.0,
+            "h": 20.0,
+            "rb": [
+              260.83,
+              391.74,
+              46.43,
+              15.22
+            ],
+            "fill": "#6F87A4",
+            "text": "主辦方",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/0/4",
+            "id": "7:8313",
+            "name": "Frame 427321840",
+            "type": "FRAME",
+            "x": 324.0,
+            "y": 385.4,
+            "w": 48.0,
+            "h": 36.0,
+            "radius": 999.0,
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              12.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/0/4/0",
+            "id": "7:8314",
+            "name": "嘉賓",
+            "type": "TEXT",
+            "x": 332.0,
+            "y": 389.4,
+            "w": 32.0,
+            "h": 20.0,
+            "rb": [
+              332.46,
+              391.8,
+              30.7,
+              15.06
+            ],
+            "fill": "#6F87A4",
+            "text": "嘉賓",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1",
+            "id": "7:8315",
+            "name": "Frame 427321708",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 437.4,
+            "w": 362.0,
+            "h": 738.23,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "stroke": "gradient_linear(#FFE6D8 0%, #FFD8E0 100%)",
+            "strokeW": 1.0,
+            "layout": "vertical",
+            "gap": 12.0,
+            "pad": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/1/0",
+            "id": "7:8316",
+            "name": "Frame 427321691",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 457.4,
+            "w": 322.0,
+            "h": 22.0,
+            "layout": "horizontal",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/0/0",
+            "id": "7:8317",
+            "name": "玩樂介紹",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 457.4,
+            "w": 72.0,
+            "h": 22.0,
+            "rb": [
+              40.34,
+              459.07,
+              70.7,
+              16.96
+            ],
+            "fill": "#000000",
+            "text": "玩樂介紹",
+            "fs": 18.0,
+            "lh": 22.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/0/1",
+            "id": "7:8318",
+            "name": "Frame 427321690",
+            "type": "FRAME",
+            "x": 294.0,
+            "y": 458.4,
+            "w": 68.0,
+            "h": 20.0,
+            "opacity": 0.0,
+            "layout": "horizontal",
+            "gap": null,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/0/1/0",
+            "id": "7:8319",
+            "name": "睇更多",
+            "type": "TEXT",
+            "x": 294.0,
+            "y": 458.4,
+            "w": 48.0,
+            "h": 20.0,
+            "fill": "#6F87A4",
+            "text": "睇更多",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/0/1/1",
+            "id": "7:8320",
+            "name": "Keyboard arrow right",
+            "type": "INSTANCE",
+            "x": 342.0,
+            "y": 458.4,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/1/0/1/1/0",
+            "id": "I7:8320;2223:683",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 349.02,
+            "y": 463.76,
+            "w": 5.46,
+            "h": 9.29,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/1/1",
+            "id": "7:8321",
+            "name": "Frame 427321776",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 491.4,
+            "w": 322.0,
+            "h": 184.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/1/1/0",
+            "id": "7:8322",
+            "name": "活動內容",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 491.4,
+            "w": 322.0,
+            "h": 18.0,
+            "rb": [
+              40.49,
+              493.5,
+              55.16,
+              13.26
+            ],
+            "fill": "#000000",
+            "text": "活動內容",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/1/1",
+            "id": "7:8323",
+            "name": "手捏創作班（1.5小時）：使用泥版、手揑、黏貼的技巧造出不同造型的作品。初學者一般可造出動物或卡通造型的水杯、飯碗、小碟等。  釉下彩繪班（1.5小時）：使用釉下彩在已成形的作品上繪圖、設計上色。 拉坯班 （1.5小時）： 適合 9 歲或以上兒童，學習手腳並用地使用拉坯機製作出圓形、工製的陶藝品。 修坯課（1.5小時）：適合 9 歲或以上兒童，學習在拉坯機上為陶器修整底部的足圈、外型。",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 513.4,
+            "w": 322.0,
+            "h": 162.0,
+            "rb": [
+              40.25,
+              515.42,
+              321.22,
+              157.15
+            ],
+            "fill": "#000000",
+            "text": "手捏創作班（1.5小時）：使用泥版、手揑、黏貼的技巧造出不同造型的作品。初學者一般可造出動物或卡通造型的水杯、飯碗、小碟等。 \n釉下彩繪班（1.5小時）：使用釉下彩在已成形的作品上繪圖、設計上色。\n拉坯班 （1.5小時）： 適合 9 歲或以上兒童，學習手腳並用地使用拉坯機製作出圓形、工製的陶藝品。\n修坯課（1.5小時）：適合 9 歲或以上兒童，學習在拉坯機上為陶器修整底部的足圈、外型。",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/2",
+            "id": "7:8324",
+            "name": "Frame 427321800",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 687.4,
+            "w": 322.0,
+            "h": 26.0,
+            "layout": "horizontal",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/1/2/0",
+            "id": "7:8325",
+            "name": "Frame 427321679",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 687.4,
+            "w": 52.0,
+            "h": 26.0,
+            "radius": 8.0,
+            "fill": "#FFF0E8",
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              4.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/2/0/0",
+            "id": "7:8326",
+            "name": "0-1歲",
+            "type": "TEXT",
+            "x": 48.0,
+            "y": 691.4,
+            "w": 36.0,
+            "h": 18.0,
+            "rb": [
+              48.63,
+              693.5,
+              34.62,
+              13.22
+            ],
+            "fill": "#FF884A",
+            "text": "0-1歲",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/2/1",
+            "id": "7:8327",
+            "name": "Frame 427321696",
+            "type": "FRAME",
+            "x": 96.0,
+            "y": 687.4,
+            "w": 72.0,
+            "h": 26.0,
+            "radius": 8.0,
+            "fill": "#FFF0E8",
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              4.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/2/1/0",
+            "id": "7:8328",
+            "name": "農曆新年",
+            "type": "TEXT",
+            "x": 104.0,
+            "y": 691.4,
+            "w": 56.0,
+            "h": 18.0,
+            "rb": [
+              104.46,
+              693.45,
+              54.98,
+              13.24
+            ],
+            "fill": "#FF884A",
+            "text": "農曆新年",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/2/2",
+            "id": "7:8329",
+            "name": "Frame 427321695",
+            "type": "FRAME",
+            "x": 172.0,
+            "y": 687.4,
+            "w": 44.0,
+            "h": 26.0,
+            "radius": 8.0,
+            "fill": "#FFF0E8",
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              4.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/2/2/0",
+            "id": "7:8330",
+            "name": "美術",
+            "type": "TEXT",
+            "x": 180.0,
+            "y": 691.4,
+            "w": 28.0,
+            "h": 18.0,
+            "rb": [
+              180.38,
+              693.46,
+              27.2,
+              13.22
+            ],
+            "fill": "#FF884A",
+            "text": "美術",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/2/3",
+            "id": "7:8331",
+            "name": "Frame 427321693",
+            "type": "FRAME",
+            "x": 220.0,
+            "y": 687.4,
+            "w": 44.0,
+            "h": 26.0,
+            "radius": 8.0,
+            "fill": "#FFF0E8",
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              4.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/2/3/0",
+            "id": "7:8332",
+            "name": "油畫",
+            "type": "TEXT",
+            "x": 228.0,
+            "y": 691.4,
+            "w": 28.0,
+            "h": 18.0,
+            "rb": [
+              228.49,
+              693.49,
+              26.94,
+              13.09
+            ],
+            "fill": "#FF884A",
+            "text": "油畫",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/2/4",
+            "id": "7:8333",
+            "name": "Frame 427321694",
+            "type": "FRAME",
+            "x": 268.0,
+            "y": 687.4,
+            "w": 44.0,
+            "h": 26.0,
+            "radius": 8.0,
+            "fill": "#FFF0E8",
+            "layout": "horizontal",
+            "gap": 10.0,
+            "pad": [
+              4.0,
+              8.0,
+              4.0,
+              8.0
+            ],
+            "justify": "CENTER",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/1/2/4/0",
+            "id": "7:8334",
+            "name": "書法",
+            "type": "TEXT",
+            "x": 276.0,
+            "y": 691.4,
+            "w": 28.0,
+            "h": 18.0,
+            "rb": [
+              276.67,
+              693.46,
+              27.08,
+              13.24
+            ],
+            "fill": "#FF884A",
+            "text": "書法",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/1/3",
+            "id": "7:8335",
+            "name": "image 23",
+            "type": "RECTANGLE",
+            "x": 40.0,
+            "y": 725.4,
+            "w": 322.0,
+            "h": 430.23,
+            "fill": "image:bb5afe3b4477db99fc83e41f9c42c381ac8429e2"
+          },
+          {
+            "path": "/1/1/2",
+            "id": "7:8336",
+            "name": "Frame 427321863",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 1191.63,
+            "w": 362.0,
+            "h": 187.64,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "stroke": "gradient_linear(#FFE6D8 0%, #FFD8E0 100%)",
+            "strokeW": 1.0,
+            "layout": "vertical",
+            "gap": 12.0,
+            "pad": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/2/0",
+            "id": "7:8337",
+            "name": "Frame 427321691",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1211.63,
+            "w": 322.0,
+            "h": 22.0,
+            "layout": "horizontal",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/2/0/0",
+            "id": "7:8338",
+            "name": "收費",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1211.63,
+            "w": 36.0,
+            "h": 22.0,
+            "rb": [
+              40.41,
+              1213.33,
+              34.81,
+              16.97
+            ],
+            "fill": "#000000",
+            "text": "收費",
+            "fs": 18.0,
+            "lh": 22.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/0/1",
+            "id": "7:8339",
+            "name": "Frame 427321690",
+            "type": "FRAME",
+            "x": 294.0,
+            "y": 1212.63,
+            "w": 68.0,
+            "h": 20.0,
+            "opacity": 0.0,
+            "layout": "horizontal",
+            "gap": null,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/2/0/1/0",
+            "id": "7:8340",
+            "name": "睇更多",
+            "type": "TEXT",
+            "x": 294.0,
+            "y": 1212.63,
+            "w": 48.0,
+            "h": 20.0,
+            "fill": "#6F87A4",
+            "text": "睇更多",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/0/1/1",
+            "id": "7:8341",
+            "name": "Keyboard arrow right",
+            "type": "INSTANCE",
+            "x": 342.0,
+            "y": 1212.63,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/2/0/1/1/0",
+            "id": "I7:8341;2223:683",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 349.02,
+            "y": 1217.98,
+            "w": 5.46,
+            "h": 9.29,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/2/1",
+            "id": "7:8342",
+            "name": "Frame 427321778",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1245.63,
+            "w": 322.0,
+            "h": 61.76,
+            "layout": "vertical",
+            "gap": 3.8805971145629883,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/2/1/0",
+            "id": "7:8343",
+            "name": "收費設置",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1245.63,
+            "w": 322.0,
+            "h": 18.0,
+            "rb": [
+              40.31,
+              1248.09,
+              53.49,
+              12.81
+            ],
+            "fill": "#000000",
+            "text": "收費設置",
+            "fs": 13.582090377807617,
+            "lh": 17.46268653869629,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/1/1",
+            "id": "7:8344",
+            "name": "Frame 1618870119",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1267.51,
+            "w": 322.0,
+            "h": 18.0,
+            "layout": "horizontal",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN"
+          },
+          {
+            "path": "/1/1/2/1/1/0",
+            "id": "7:8345",
+            "name": "陶瓷花瓶製作",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1267.51,
+            "w": 84.0,
+            "h": 18.0,
+            "rb": [
+              41.16,
+              1269.75,
+              82.31,
+              12.95
+            ],
+            "fill": "#000000",
+            "text": "陶瓷花瓶製作",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/1/1/1",
+            "id": "7:8346",
+            "name": "HK$300/人",
+            "type": "TEXT",
+            "x": 289.0,
+            "y": 1267.51,
+            "w": 73.0,
+            "h": 18.0,
+            "rb": [
+              290.26,
+              1270.19,
+              70.66,
+              12.66
+            ],
+            "fill": "#000000",
+            "text": "HK$300/人",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/1/2",
+            "id": "7:8347",
+            "name": "Frame 1618870123",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1289.39,
+            "w": 322.0,
+            "h": 18.0,
+            "layout": "horizontal",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN"
+          },
+          {
+            "path": "/1/1/2/1/2/0",
+            "id": "7:8348",
+            "name": "陶瓷花製作",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1289.39,
+            "w": 70.0,
+            "h": 18.0,
+            "rb": [
+              41.16,
+              1291.63,
+              68.31,
+              12.91
+            ],
+            "fill": "#000000",
+            "text": "陶瓷花製作",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/1/2/1",
+            "id": "7:8349",
+            "name": "HK$300/人",
+            "type": "TEXT",
+            "x": 289.0,
+            "y": 1289.39,
+            "w": 73.0,
+            "h": 18.0,
+            "rb": [
+              290.26,
+              1292.07,
+              70.66,
+              12.66
+            ],
+            "fill": "#000000",
+            "text": "HK$300/人",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/2",
+            "id": "7:8350",
+            "name": "Frame 427321779",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1319.39,
+            "w": 322.0,
+            "h": 39.88,
+            "layout": "vertical",
+            "gap": 3.8805971145629883,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/2/2/0",
+            "id": "7:8351",
+            "name": "收費說明",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1319.39,
+            "w": 322.0,
+            "h": 18.0,
+            "rb": [
+              40.31,
+              1321.85,
+              53.23,
+              12.86
+            ],
+            "fill": "#000000",
+            "text": "收費說明",
+            "fs": 13.582090377807617,
+            "lh": 17.46268653869629,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/2/2/1",
+            "id": "7:8352",
+            "name": "收費包含所有用料和工具。",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1341.27,
+            "w": 322.0,
+            "h": 18.0,
+            "rb": [
+              40.48,
+              1342.8,
+              153.64,
+              12.63
+            ],
+            "fill": "#000000",
+            "text": "收費包含所有用料和工具。",
+            "fs": 13.582090377807617,
+            "lh": 17.46268653869629,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/4",
+            "id": "7:8369",
+            "name": "Frame 427321864",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 1395.27,
+            "w": 362.0,
+            "h": 220.0,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "stroke": "gradient_linear(#FFE6D8 0%, #FFD8E0 100%)",
+            "strokeW": 1.0,
+            "layout": "vertical",
+            "gap": 12.0,
+            "pad": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/4/0",
+            "id": "7:8370",
+            "name": "Frame 427321691",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1415.27,
+            "w": 322.0,
+            "h": 22.0,
+            "layout": "horizontal",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/4/0/0",
+            "id": "7:8371",
+            "name": "參加須知",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1415.27,
+            "w": 72.0,
+            "h": 22.0,
+            "rb": [
+              40.41,
+              1416.9,
+              70.13,
+              17.01
+            ],
+            "fill": "#000000",
+            "text": "參加須知",
+            "fs": 18.0,
+            "lh": 22.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/4/0/1",
+            "id": "7:8372",
+            "name": "Frame 427321690",
+            "type": "FRAME",
+            "x": 294.0,
+            "y": 1416.27,
+            "w": 68.0,
+            "h": 20.0,
+            "opacity": 0.0,
+            "layout": "horizontal",
+            "gap": null,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/4/0/1/0",
+            "id": "7:8373",
+            "name": "睇更多",
+            "type": "TEXT",
+            "x": 294.0,
+            "y": 1416.27,
+            "w": 48.0,
+            "h": 20.0,
+            "fill": "#6F87A4",
+            "text": "睇更多",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/4/0/1/1",
+            "id": "7:8374",
+            "name": "Keyboard arrow right",
+            "type": "INSTANCE",
+            "x": 342.0,
+            "y": 1416.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/4/0/1/1/0",
+            "id": "I7:8374;2223:683",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 349.02,
+            "y": 1421.63,
+            "w": 5.46,
+            "h": 9.29,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/4/1",
+            "id": "7:8375",
+            "name": "Frame 427321776",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1449.27,
+            "w": 322.0,
+            "h": 76.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/4/1/0",
+            "id": "7:8376",
+            "name": "时段选择",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1449.27,
+            "w": 322.0,
+            "h": 18.0,
+            "rb": [
+              40.92,
+              1451.39,
+              54.89,
+              13.29
+            ],
+            "fill": "#000000",
+            "text": "时段选择",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/4/1/1",
+            "id": "7:8377",
+            "name": "星期一至日 09：30－22：00 内自选时段 (预约制，一人成班) (本工作坊的预约时间并非确实日期，确实日期及时间会在预约后由主办单位亲自联络)",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1471.27,
+            "w": 322.0,
+            "h": 54.0,
+            "rb": [
+              40.38,
+              1473.48,
+              310.83,
+              49.51
+            ],
+            "fill": "#000000",
+            "text": "星期一至日 09：30－22：00 内自选时段  (预约制，一人成班) (本工作坊的预约时间并非确实日期，确实日期及时间会在预约后由主办单位亲自联络)",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/4/2",
+            "id": "7:8378",
+            "name": "Frame 427321777",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1537.27,
+            "w": 322.0,
+            "h": 58.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/4/2/0",
+            "id": "7:8379",
+            "name": "地址",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1537.27,
+            "w": 322.0,
+            "h": 18.0,
+            "rb": [
+              40.29,
+              1539.37,
+              27.31,
+              12.88
+            ],
+            "fill": "#000000",
+            "text": "地址",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/4/2/1",
+            "id": "7:8380",
+            "name": "九龙太子太子道西141号长荣大厦6楼E室 (近太子站C1出口，约1分钟步程)",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1559.27,
+            "w": 322.0,
+            "h": 36.0,
+            "rb": [
+              40.48,
+              1561.5,
+              314.7,
+              31.5
+            ],
+            "fill": "#000000",
+            "text": "九龙太子太子道西141号长荣大厦6楼E室 (近太子站C1出口，约1分钟步程) ",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/5",
+            "id": "7:8381",
+            "name": "Frame 427321866",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 1631.27,
+            "w": 362.0,
+            "h": 214.0,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "stroke": "gradient_linear(#FFE6D8 0%, #FFD8E0 100%)",
+            "strokeW": 1.0,
+            "layout": "vertical",
+            "gap": 12.0,
+            "pad": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/0",
+            "id": "7:8382",
+            "name": "Frame 427321691",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1651.27,
+            "w": 322.0,
+            "h": 22.0,
+            "layout": "horizontal",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/5/0/0",
+            "id": "7:8383",
+            "name": "主辦方",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1651.27,
+            "w": 54.0,
+            "h": 22.0,
+            "rb": [
+              40.94,
+              1652.9,
+              52.24,
+              17.12
+            ],
+            "fill": "#000000",
+            "text": "主辦方",
+            "fs": 18.0,
+            "lh": 22.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/5/0/1",
+            "id": "7:8384",
+            "name": "Frame 427321690",
+            "type": "FRAME",
+            "x": 294.0,
+            "y": 1652.27,
+            "w": 68.0,
+            "h": 20.0,
+            "opacity": 0.0,
+            "layout": "horizontal",
+            "gap": null,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/5/0/1/0",
+            "id": "7:8385",
+            "name": "睇更多",
+            "type": "TEXT",
+            "x": 294.0,
+            "y": 1652.27,
+            "w": 48.0,
+            "h": 20.0,
+            "fill": "#6F87A4",
+            "text": "睇更多",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/5/0/1/1",
+            "id": "7:8386",
+            "name": "Keyboard arrow right",
+            "type": "INSTANCE",
+            "x": 342.0,
+            "y": 1652.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/0/1/1/0",
+            "id": "I7:8386;2223:683",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 349.02,
+            "y": 1657.63,
+            "w": 5.46,
+            "h": 9.29,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/5/1",
+            "id": "7:8387",
+            "name": "Frame 427321695",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1685.27,
+            "w": 322.0,
+            "h": 64.0,
+            "radius": 20.0,
+            "layout": "horizontal",
+            "gap": 12.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "CENTER"
+          },
+          {
+            "path": "/1/1/5/1/0",
+            "id": "7:8388",
+            "name": "Frame 427321669",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1685.27,
+            "w": 64.0,
+            "h": 64.0,
+            "radius": 16.0,
+            "fill": [
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c",
+              "image:41b7f48891ccfeb9b7a8da2cc723dc903974728e",
+              "image:0d9c6306a47a1f8f316071111afbbccb577db6df",
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c"
+            ],
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/1/1",
+            "id": "7:8389",
+            "name": "Frame 427321672",
+            "type": "FRAME",
+            "x": 116.0,
+            "y": 1685.27,
+            "w": 246.0,
+            "h": 64.0,
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN"
+          },
+          {
+            "path": "/1/1/5/1/1/0",
+            "id": "7:8390",
+            "name": "主辦方1",
+            "type": "TEXT",
+            "x": 116.0,
+            "y": 1685.27,
+            "w": 246.0,
+            "h": 18.0,
+            "rb": [
+              116.73,
+              1687.32,
+              45.85,
+              13.31
+            ],
+            "fill": "#000000",
+            "text": "主辦方1",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/5/1/1/1",
+            "id": "7:8391",
+            "name": "Frame 427321803",
+            "type": "FRAME",
+            "x": 116.0,
+            "y": 1729.27,
+            "w": 84.0,
+            "h": 20.0,
+            "layout": "horizontal",
+            "gap": 12.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/5/1/1/1/0",
+            "id": "7:8392",
+            "name": "facebook",
+            "type": "INSTANCE",
+            "x": 116.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0",
+            "id": "I7:8392;3818:15601",
+            "name": "g17",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1725.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1729.27,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0",
+            "id": "I7:8392;3818:15602",
+            "name": "g19",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1725.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1729.27,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0/0",
+            "id": "I7:8392;3818:15610",
+            "name": "Clip path group",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1725.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1729.27,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0/0/0",
+            "id": "I7:8392;3818:15608",
+            "name": "clipPath25",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1725.27,
+            "w": 28.0,
+            "h": 28.0
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0/0/0/0",
+            "id": "I7:8392;3818:15609",
+            "name": "path23",
+            "type": "VECTOR",
+            "x": 112.0,
+            "y": 1725.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1729.27,
+              20.0,
+              20.0
+            ],
+            "fill": "#000000"
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0/0/1",
+            "id": "I7:8392;3818:15603",
+            "name": "g21",
+            "type": "GROUP",
+            "x": 116.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0/0/1/0",
+            "id": "I7:8392;3818:15604",
+            "name": "g27",
+            "type": "GROUP",
+            "x": 116.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 19.93
+          },
+          {
+            "path": "/1/1/5/1/1/1/0/0/0/0/1/1",
+            "id": "I7:8392;3818:15606",
+            "name": "g31",
+            "type": "GROUP",
+            "x": 121.52,
+            "y": 1732.97,
+            "w": 9.12,
+            "h": 16.3
+          },
+          {
+            "path": "/1/1/5/1/1/1/1",
+            "id": "7:8393",
+            "name": "Instagram",
+            "type": "INSTANCE",
+            "x": 148.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/1/1/1/1/0",
+            "id": "I7:8393;3818:15612",
+            "name": "Group",
+            "type": "GROUP",
+            "x": 148.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0
+          },
+          {
+            "path": "/1/1/5/1/1/1/1/0/0",
+            "id": "I7:8393;3818:15613",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#FF005F 0%, #FC01D8 100%)"
+          },
+          {
+            "path": "/1/1/5/1/1/1/1/0/1",
+            "id": "I7:8393;3818:15614",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#FFCC00 0%, #FFCC00 12%, #FE4A05 57%, #FF0F3F 69%, #FE065700 100%)"
+          },
+          {
+            "path": "/1/1/5/1/1/1/1/0/2",
+            "id": "I7:8393;3818:15615",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#FFCC00 0%, #FFCC0000 100%)"
+          },
+          {
+            "path": "/1/1/5/1/1/1/1/0/3",
+            "id": "I7:8393;3818:15616",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#780CFF 0%, #820BFF00 100%)"
+          },
+          {
+            "path": "/1/1/5/1/1/1/1/0/4",
+            "id": "I7:8393;3818:15617",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 150.57,
+            "y": 1731.84,
+            "w": 14.87,
+            "h": 14.86,
+            "fill": "#FFFFFF"
+          },
+          {
+            "path": "/1/1/5/1/1/1/2",
+            "id": "7:8394",
+            "name": "web",
+            "type": "INSTANCE",
+            "x": 180.0,
+            "y": 1729.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/1/1/1/2/0",
+            "id": "I7:8394;3667:3321",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 180.83,
+            "y": 1730.11,
+            "w": 18.33,
+            "h": 18.33,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/5/2",
+            "id": "7:8395",
+            "name": "Frame 427321696",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1761.27,
+            "w": 322.0,
+            "h": 64.0,
+            "radius": 20.0,
+            "layout": "horizontal",
+            "gap": 12.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "CENTER"
+          },
+          {
+            "path": "/1/1/5/2/0",
+            "id": "7:8396",
+            "name": "Frame 427321669",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1761.27,
+            "w": 64.0,
+            "h": 64.0,
+            "radius": 16.0,
+            "fill": [
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c",
+              "image:41b7f48891ccfeb9b7a8da2cc723dc903974728e",
+              "image:0d9c6306a47a1f8f316071111afbbccb577db6df",
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c"
+            ],
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/2/1",
+            "id": "7:8397",
+            "name": "Frame 427321672",
+            "type": "FRAME",
+            "x": 116.0,
+            "y": 1761.27,
+            "w": 246.0,
+            "h": 64.0,
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN"
+          },
+          {
+            "path": "/1/1/5/2/1/0",
+            "id": "7:8398",
+            "name": "主辦方1",
+            "type": "TEXT",
+            "x": 116.0,
+            "y": 1761.27,
+            "w": 246.0,
+            "h": 18.0,
+            "rb": [
+              116.73,
+              1763.32,
+              45.85,
+              13.31
+            ],
+            "fill": "#000000",
+            "text": "主辦方1",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/5/2/1/1",
+            "id": "7:8399",
+            "name": "Frame 427321803",
+            "type": "FRAME",
+            "x": 116.0,
+            "y": 1805.27,
+            "w": 84.0,
+            "h": 20.0,
+            "layout": "horizontal",
+            "gap": 12.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "path": "/1/1/5/2/1/1/0",
+            "id": "7:8400",
+            "name": "facebook",
+            "type": "INSTANCE",
+            "x": 116.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0",
+            "id": "I7:8400;3818:15601",
+            "name": "g17",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1801.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1805.27,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0",
+            "id": "I7:8400;3818:15602",
+            "name": "g19",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1801.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1805.27,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0/0",
+            "id": "I7:8400;3818:15610",
+            "name": "Clip path group",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1801.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1805.27,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0/0/0",
+            "id": "I7:8400;3818:15608",
+            "name": "clipPath25",
+            "type": "GROUP",
+            "x": 112.0,
+            "y": 1801.27,
+            "w": 28.0,
+            "h": 28.0
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0/0/0/0",
+            "id": "I7:8400;3818:15609",
+            "name": "path23",
+            "type": "VECTOR",
+            "x": 112.0,
+            "y": 1801.27,
+            "w": 28.0,
+            "h": 28.0,
+            "rb": [
+              116.0,
+              1805.27,
+              20.0,
+              20.0
+            ],
+            "fill": "#000000"
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0/0/1",
+            "id": "I7:8400;3818:15603",
+            "name": "g21",
+            "type": "GROUP",
+            "x": 116.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0/0/1/0",
+            "id": "I7:8400;3818:15604",
+            "name": "g27",
+            "type": "GROUP",
+            "x": 116.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 19.93
+          },
+          {
+            "path": "/1/1/5/2/1/1/0/0/0/0/1/1",
+            "id": "I7:8400;3818:15606",
+            "name": "g31",
+            "type": "GROUP",
+            "x": 121.52,
+            "y": 1808.97,
+            "w": 9.12,
+            "h": 16.3
+          },
+          {
+            "path": "/1/1/5/2/1/1/1",
+            "id": "7:8401",
+            "name": "Instagram",
+            "type": "INSTANCE",
+            "x": 148.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/2/1/1/1/0",
+            "id": "I7:8401;3818:15612",
+            "name": "Group",
+            "type": "GROUP",
+            "x": 148.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0
+          },
+          {
+            "path": "/1/1/5/2/1/1/1/0/0",
+            "id": "I7:8401;3818:15613",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#FF005F 0%, #FC01D8 100%)"
+          },
+          {
+            "path": "/1/1/5/2/1/1/1/0/1",
+            "id": "I7:8401;3818:15614",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#FFCC00 0%, #FFCC00 12%, #FE4A05 57%, #FF0F3F 69%, #FE065700 100%)"
+          },
+          {
+            "path": "/1/1/5/2/1/1/1/0/2",
+            "id": "I7:8401;3818:15615",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#FFCC00 0%, #FFCC0000 100%)"
+          },
+          {
+            "path": "/1/1/5/2/1/1/1/0/3",
+            "id": "I7:8401;3818:15616",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 148.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "fill": "gradient_radial(#780CFF 0%, #820BFF00 100%)"
+          },
+          {
+            "path": "/1/1/5/2/1/1/1/0/4",
+            "id": "I7:8401;3818:15617",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 150.57,
+            "y": 1807.84,
+            "w": 14.87,
+            "h": 14.86,
+            "fill": "#FFFFFF"
+          },
+          {
+            "path": "/1/1/5/2/1/1/2",
+            "id": "7:8402",
+            "name": "web",
+            "type": "INSTANCE",
+            "x": 180.0,
+            "y": 1805.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/5/2/1/1/2/0",
+            "id": "I7:8402;3667:3321",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 180.83,
+            "y": 1806.11,
+            "w": 18.33,
+            "h": 18.33,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/6",
+            "id": "7:8403",
+            "name": "Frame 427321865",
+            "type": "FRAME",
+            "x": 20.0,
+            "y": 1861.27,
+            "w": 362.0,
+            "h": 184.0,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "stroke": "gradient_linear(#FFE6D8 0%, #FFD8E0 100%)",
+            "strokeW": 1.0,
+            "clip": true,
+            "layout": "vertical",
+            "gap": 12.0,
+            "pad": [
+              20.0,
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          {
+            "path": "/1/1/6/0",
+            "id": "7:8404",
+            "name": "Frame 427321691",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1881.27,
+            "w": 322.0,
+            "h": 22.0,
+            "layout": "horizontal",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "justify": "SPACE_BETWEEN",
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/0/0",
+            "id": "7:8405",
+            "name": "嘉賓",
+            "type": "TEXT",
+            "x": 40.0,
+            "y": 1881.27,
+            "w": 36.0,
+            "h": 22.0,
+            "rb": [
+              40.52,
+              1882.97,
+              34.54,
+              16.94
+            ],
+            "fill": "#000000",
+            "text": "嘉賓",
+            "fs": 18.0,
+            "lh": 22.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/0/1",
+            "id": "7:8406",
+            "name": "Frame 427321690",
+            "type": "FRAME",
+            "x": 294.0,
+            "y": 1882.27,
+            "w": 68.0,
+            "h": 20.0,
+            "layout": "horizontal",
+            "gap": null,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/0/1/0",
+            "id": "7:8407",
+            "name": "睇更多",
+            "type": "TEXT",
+            "x": 294.0,
+            "y": 1882.27,
+            "w": 48.0,
+            "h": 20.0,
+            "rb": [
+              294.99,
+              1884.62,
+              46.08,
+              15.1
+            ],
+            "fill": "#6F87A4",
+            "text": "睇更多",
+            "fs": 16.0,
+            "lh": 20.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/0/1/1",
+            "id": "7:8408",
+            "name": "Keyboard arrow right",
+            "type": "INSTANCE",
+            "x": 342.0,
+            "y": 1882.27,
+            "w": 20.0,
+            "h": 20.0,
+            "clip": true
+          },
+          {
+            "path": "/1/1/6/0/1/1/0",
+            "id": "I7:8408;2223:683",
+            "name": "Vector",
+            "type": "VECTOR",
+            "x": 349.02,
+            "y": 1887.63,
+            "w": 5.46,
+            "h": 9.29,
+            "fill": "#6F87A4"
+          },
+          {
+            "path": "/1/1/6/1",
+            "id": "7:8409",
+            "name": "Frame 427321726",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1915.27,
+            "w": 356.0,
+            "h": 110.0,
+            "rb": [
+              40.0,
+              1915.27,
+              342.0,
+              110.0
+            ],
+            "layout": "horizontal",
+            "gap": 12.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/0",
+            "id": "7:8410",
+            "name": "Frame 427321671",
+            "type": "FRAME",
+            "x": 40.0,
+            "y": 1915.27,
+            "w": 80.0,
+            "h": 110.0,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/0/0",
+            "id": "7:8411",
+            "name": "Frame 427321669",
+            "type": "FRAME",
+            "x": 48.0,
+            "y": 1915.27,
+            "w": 64.0,
+            "h": 64.0,
+            "radius": 999.0,
+            "fill": [
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c",
+              "image:02c01374bbcbfccb56075b24c2be07cbb8fc3ab0",
+              "image:bcf42e5f9a7b8a6a00203bebc7ada4c29d4dcb22"
+            ],
+            "clip": true
+          },
+          {
+            "path": "/1/1/6/1/0/1",
+            "id": "7:8412",
+            "name": "Frame 427321702",
+            "type": "FRAME",
+            "x": 59.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 38.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/0/1/0",
+            "id": "7:8413",
+            "name": "王仁曼",
+            "type": "TEXT",
+            "x": 59.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 18.0,
+            "rb": [
+              59.64,
+              1989.43,
+              40.8,
+              13.09
+            ],
+            "fill": "#000000",
+            "text": "王仁曼",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/0/1/1",
+            "id": "7:8414",
+            "name": "校長",
+            "type": "TEXT",
+            "x": 68.0,
+            "y": 2009.27,
+            "w": 24.0,
+            "h": 16.0,
+            "rb": [
+              68.38,
+              2011.19,
+              23.18,
+              11.08
+            ],
+            "fill": "#888888",
+            "text": "校長",
+            "fs": 12.0,
+            "lh": 16.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/1",
+            "id": "7:8415",
+            "name": "Frame 427321674",
+            "type": "FRAME",
+            "x": 132.0,
+            "y": 1915.27,
+            "w": 80.0,
+            "h": 110.0,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/1/0",
+            "id": "7:8416",
+            "name": "Frame 427321669",
+            "type": "FRAME",
+            "x": 140.0,
+            "y": 1915.27,
+            "w": 64.0,
+            "h": 64.0,
+            "radius": 999.0,
+            "fill": [
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c",
+              "image:02c01374bbcbfccb56075b24c2be07cbb8fc3ab0",
+              "image:bcf42e5f9a7b8a6a00203bebc7ada4c29d4dcb22"
+            ],
+            "clip": true
+          },
+          {
+            "path": "/1/1/6/1/1/1",
+            "id": "7:8417",
+            "name": "Frame 427321702",
+            "type": "FRAME",
+            "x": 151.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 38.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/1/1/0",
+            "id": "7:8418",
+            "name": "王仁曼",
+            "type": "TEXT",
+            "x": 151.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 18.0,
+            "rb": [
+              151.64,
+              1989.43,
+              40.8,
+              13.09
+            ],
+            "fill": "#000000",
+            "text": "王仁曼",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/1/1/1",
+            "id": "7:8419",
+            "name": "校長",
+            "type": "TEXT",
+            "x": 160.0,
+            "y": 2009.27,
+            "w": 24.0,
+            "h": 16.0,
+            "rb": [
+              160.38,
+              2011.19,
+              23.18,
+              11.08
+            ],
+            "fill": "#888888",
+            "text": "校長",
+            "fs": 12.0,
+            "lh": 16.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/2",
+            "id": "7:8420",
+            "name": "Frame 427321675",
+            "type": "FRAME",
+            "x": 224.0,
+            "y": 1915.27,
+            "w": 80.0,
+            "h": 110.0,
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/2/0",
+            "id": "7:8421",
+            "name": "Frame 427321669",
+            "type": "FRAME",
+            "x": 232.0,
+            "y": 1915.27,
+            "w": 64.0,
+            "h": 64.0,
+            "radius": 999.0,
+            "fill": [
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c",
+              "image:02c01374bbcbfccb56075b24c2be07cbb8fc3ab0",
+              "image:bcf42e5f9a7b8a6a00203bebc7ada4c29d4dcb22"
+            ],
+            "clip": true
+          },
+          {
+            "path": "/1/1/6/1/2/1",
+            "id": "7:8422",
+            "name": "Frame 427321702",
+            "type": "FRAME",
+            "x": 243.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 38.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/2/1/0",
+            "id": "7:8423",
+            "name": "王仁曼",
+            "type": "TEXT",
+            "x": 243.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 18.0,
+            "rb": [
+              243.64,
+              1989.43,
+              40.8,
+              13.09
+            ],
+            "fill": "#000000",
+            "text": "王仁曼",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/2/1/1",
+            "id": "7:8424",
+            "name": "校長",
+            "type": "TEXT",
+            "x": 252.0,
+            "y": 2009.27,
+            "w": 24.0,
+            "h": 16.0,
+            "rb": [
+              252.38,
+              2011.19,
+              23.18,
+              11.08
+            ],
+            "fill": "#888888",
+            "text": "校長",
+            "fs": 12.0,
+            "lh": 16.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/3",
+            "id": "7:8425",
+            "name": "Frame 427321676",
+            "type": "FRAME",
+            "x": 316.0,
+            "y": 1915.27,
+            "w": 80.0,
+            "h": 110.0,
+            "rb": [
+              316.0,
+              1915.27,
+              66.0,
+              110.0
+            ],
+            "radius": 24.0,
+            "fill": "#FFFFFF",
+            "layout": "vertical",
+            "gap": 8.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/3/0",
+            "id": "7:8426",
+            "name": "Frame 427321669",
+            "type": "FRAME",
+            "x": 324.0,
+            "y": 1915.27,
+            "w": 64.0,
+            "h": 64.0,
+            "rb": [
+              324.0,
+              1915.27,
+              58.0,
+              64.0
+            ],
+            "radius": 999.0,
+            "fill": [
+              "image:04c6009720a03f64ad9f50568d871215c8abff4c",
+              "image:02c01374bbcbfccb56075b24c2be07cbb8fc3ab0",
+              "image:bcf42e5f9a7b8a6a00203bebc7ada4c29d4dcb22"
+            ],
+            "clip": true
+          },
+          {
+            "path": "/1/1/6/1/3/1",
+            "id": "7:8427",
+            "name": "Frame 427321702",
+            "type": "FRAME",
+            "x": 335.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 38.0,
+            "layout": "vertical",
+            "gap": 4.0,
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "align_items": "CENTER"
+          },
+          {
+            "path": "/1/1/6/1/3/1/0",
+            "id": "7:8428",
+            "name": "王仁曼",
+            "type": "TEXT",
+            "x": 335.0,
+            "y": 1987.27,
+            "w": 42.0,
+            "h": 18.0,
+            "rb": [
+              335.64,
+              1989.43,
+              40.8,
+              13.09
+            ],
+            "fill": "#000000",
+            "text": "王仁曼",
+            "fs": 14.0,
+            "lh": 18.0,
+            "fw": 600,
+            "font": "42dot Sans",
+            "align": "LEFT"
+          },
+          {
+            "path": "/1/1/6/1/3/1/1",
+            "id": "7:8429",
+            "name": "校長",
+            "type": "TEXT",
+            "x": 344.0,
+            "y": 2009.27,
+            "w": 24.0,
+            "h": 16.0,
+            "rb": [
+              344.38,
+              2011.19,
+              23.18,
+              11.08
+            ],
+            "fill": "#888888",
+            "text": "校長",
+            "fs": 12.0,
+            "lh": 16.0,
+            "fw": 400,
+            "font": "ABeeZee",
+            "align": "LEFT"
+          }
+        ]
+      }
+    },
+    "correspondingLocalHighScalePng": {
+      "slug": "v1-play-activity-detail",
+      "frameTitle": "玩樂-活動詳情 · Aimeee 2026 OCT",
+      "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/play-activity-detail.png",
+      "sha256": "ba553f478dc42f4ec440089901ced075387876267d7615d65e1fc5f84b4b8a5f",
+      "pngPixelSize": [
+        1608,
+        8660
+      ],
+      "cssSizePt": [
+        402.0,
+        2165.0
+      ],
+      "scale": 4.0,
+      "ownNodeId": null,
+      "ownNodeIdSource": "not-persisted-desktop-export",
+      "relationNote": "Local Rjj PNG has the EXACT same css size 402×2165 as FFzLxT 7:8286 spec, and pixel scan confirms white content cards align at x≈20–21 with width ≈360–362 matching spec cards x=20 w=362. Strong dimension+geometry match for cross-measuring, though nodeId of this Rjj PNG itself was not persisted by desktop export. Pixel scan bottom CTA band found h≈64 saturated button runs near y≈2072 (spec exact button 247.43×64 at x=138.57 splits on text/glyphs in colour-only scan).",
+      "pixelScanMeasuredOnLocalPng": {
+        "whiteCardXSpansSampledPt": [
+          {
+            "atYPt": 541.2,
+            "minX": 21.0,
+            "maxX": 381.0,
+            "span": 360.0
+          },
+          {
+            "atYPt": 974.2,
+            "minX": 21.0,
+            "maxX": 381.0,
+            "span": 360.0
+          },
+          {
+            "atYPt": 1407.2,
+            "minX": 24.5,
+            "maxX": 377.5,
+            "span": 353.0
+          }
+        ],
+        "bottomCtaHeightPtApprox": 64.0,
+        "bottomCtaTopYPtApprox": 2072.0
+      }
+    },
+    "fontFamilyNoiseWarning": "Spec tokens fontFamilies for play-detail are {\"42dot Sans 600\":35, \"ABeeZee 400\":15, \"SF Pro 590\":1} — 42dot Sans and ABeeZee are non-brand/accidental fonts (do NOT bundle them in native). Also text string 圣诞... in Figma text layer is Simplified 圣 -> use server string / Traditional 聖 via i18n."
+  },
+  "playListSpec7_7799": {
+    "sourceType": "figma-node-json",
+    "fileKey": "FFzLxT8zpIpbfoKH6flB7v",
+    "nodeId": "7:7799",
+    "name": "玩樂",
+    "widthPt": 402.0,
+    "heightPt": 874.0,
+    "specJsonPath": "/Users/blee/src/aimeee/apps/prototype/spec/frames/play.json",
+    "specJsonSha256": "4d4a5febac7e2df0ce355a3ff08c6c8bde594404db99502f8eb6a96a42c32680",
+    "tokensFromSpec": {
+      "colors": {
+        "#000000": 21,
+        "#888888": 10,
+        "#FFFFFF": 9,
+        "#6F87A4": 6,
+        "#FF884A": 4,
+        "#FFF8F4": 1,
+        "#FFC7AC": 1
+      },
+      "fontSizes": {
+        "12/16": 10,
+        "13.5821/17.4627": 5,
+        "22/26": 4,
+        "16/20": 3,
+        "14/18": 3,
+        "18/22": 3,
+        "11/13.123": 1,
+        "17/22": 1
+      },
+      "radii": {
+        "969.1791381835938": 5,
+        "999.0": 5,
+        "20.0": 3,
+        "16.0": 3,
+        "100.0": 1,
+        "4.0": 1,
+        "4.300000190734863": 1,
+        "2.5": 1
+      },
+      "fontFamilies": {
+        "ABeeZee 400": 16,
+        "42dot Sans 600": 13,
+        "SF Pro 590": 1
+      },
+      "shadows": {
+        "background_blur(3.8806px)": 5
+      }
+    },
+    "topLevelBoxes": [
+      {
+        "path": "/0",
+        "id": "7:7800",
+        "name": "primary_bg",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": -83.0,
+        "w": 402.0,
+        "h": 402.0,
+        "rb": [
+          0.0,
+          0.0,
+          402.0,
+          319.0
+        ],
+        "fill": "image:c8c55339f098e72ce0872722955792c748f80c2e",
+        "clip": true
+      },
+      {
+        "path": "/1",
+        "id": "7:7801",
+        "name": "Frame 427321841",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": 118.0,
+        "w": 402.0,
+        "h": 756.0,
+        "radius": [
+          32.0,
+          32.0,
+          0.0,
+          0.0
+        ],
+        "fill": "#FFF8F4",
+        "layout": "vertical",
+        "gap": 16.0,
+        "pad": [
+          16.0,
+          20.0,
+          16.0,
+          20.0
+        ],
+        "align_items": "CENTER"
+      },
+      {
+        "path": "/2",
+        "id": "7:7871",
+        "name": "Home Indicator",
+        "type": "INSTANCE",
+        "x": 0.0,
+        "y": 853.0,
+        "w": 402.0,
+        "h": 21.0
+      },
+      {
+        "path": "/3",
+        "id": "7:7872",
+        "name": "Frame 427321595",
+        "type": "FRAME",
+        "x": 0.0,
+        "y": 54.0,
+        "w": 430.0,
+        "h": 64.0,
+        "rb": [
+          0.0,
+          54.0,
+          402.0,
+          64.0
+        ],
+        "layout": "horizontal",
+        "gap": 16.0,
+        "pad": [
+          8.0,
+          20.0,
+          8.0,
+          20.0
+        ],
+        "align_items": "CENTER"
+      },
+      {
+        "path": "/4",
+        "id": "7:7888",
+        "name": "Status Bar - iPhone",
+        "type": "INSTANCE",
+        "x": 0.0,
+        "y": 0.0,
+        "w": 402.0,
+        "h": 54.0
+      }
+    ],
+    "policyCaveat": "PO-040: standalone 玩樂 list retired by Agnes 20 Dec (/proto/play redirects to /proto/play/activities); reference for card geometry only, not for a separate 玩樂 destination.",
+    "correspondingLocalPng": {
+      "slug": "v1-play",
+      "frameTitle": "玩樂 · Aimeee 2026 OCT",
+      "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/play.png",
+      "sha256": "e72f81f863da7370d86bf0d1593b3a795d229f75eac7ffc263bc5d122ac4950e",
+      "pngPixelSize": [
+        1608,
+        3496
+      ],
+      "cssSizePt": [
+        402.0,
+        874.0
+      ],
+      "scale": 4.0,
+      "ownNodeId": null,
+      "ownNodeIdSource": "not-persisted-desktop-export"
+    }
+  },
+  "requestedNodesWithoutLocalNodeJson": [
+    {
+      "requestedNodeId": "1:1583",
+      "label": "課程詳情 (course detail, cited in live course/[id]/page.tsx comment)",
+      "localNodeJsonFound": false,
+      "localStandalonePngFound": false,
+      "why": "Not among the 59 spec/frames JSONs (those are 59 FFzLxT nodes listed in master-tokens), and Rjj desktop PNG exports did not persist nodeIds and contain no standalone course-detail phone frame (only section board 课程机构.png 3763×8623 on macmini /Users/blee/src/figma/source/v1-20261229/课程机构.png, which is a multi-artboard section, not a single screen).",
+      "verifiedLiveCodeSpecInstead": {
+        "source": "/Users/blee/src/aimeee/apps/prototype/src/app/proto/courses/course/[id]/page.tsx header comment",
+        "summary": "Hero prints PRICE not title: HK$999/10節 at 22/600 white, HK$99/節 pill and struck-through list price above course name, then 高級教師授課 tagline. Section tabs: 課程 · 課表 · 機構. Data from GET /api/catalogue/courses/{id} (price/per-lesson, sessions for 課表, 報名項目, notes, refund policy, institution + verification). Empty slots say so when server has no data (never invent numbers). 立即預約 enters real 3-step catalogue enrol flow (quote/order/pay)."
+      }
+    },
+    {
+      "requestedNodeId": "1:256",
+      "label": "比賽 list (cited in live matches/page.tsx comment as list 1:256)",
+      "localNodeJsonFound": false,
+      "localStandalonePngFound": false,
+      "existingLocalCapturesForThisScreen": [
+        {
+          "slug": "v1-competition",
+          "frameTitle": "活動 · 比賽",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/competition.png",
+          "sha256": "79ea8f024d3801af749aecfe2d66e333c134c434b9b537e582a5ce148b685f0d",
+          "pngPixelSize": [
+            1608,
+            3496
+          ],
+          "cssSizePt": [
+            402.0,
+            874.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export"
+        },
+        {
+          "slug": "v1-competition-1",
+          "frameTitle": "活動 · 比賽 · 1",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/competition-1.png",
+          "sha256": "52bd1f38f8e7595abe3d3044904a94a30ab8f21645cfea62f37733dd9c1c0035",
+          "pngPixelSize": [
+            1608,
+            3496
+          ],
+          "cssSizePt": [
+            402.0,
+            874.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export"
+        },
+        {
+          "slug": "v1-competition-empty-state",
+          "frameTitle": "活動 · 比賽 · 空狀態",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/competition-empty-state.png",
+          "sha256": "f551d782d4abd59a5ca00f8f3769743fba2bc8f7ef245d361fc8bbad6cc1c6f5",
+          "pngPixelSize": [
+            1608,
+            3496
+          ],
+          "cssSizePt": [
+            402.0,
+            874.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export"
+        }
+      ],
+      "pixelMeasuredOnLocalCaptures": {
+        "whiteCardLeftRightSpanPt": "white card interiors x≈21..381 (360pt inner span; card outer ~x=20..382 w≈362 on 402pt viewport -> ~20pt side gutters)",
+        "note": "Use these Rjj local 4x PNGs + live TSX layout tokens for geometry; 1:256 itself is not node-ID-bound to a local file without Figma metadata."
+      }
+    },
+    {
+      "requestedNodeId": "3:3948",
+      "label": "活動 list (cited in live play/activities/page.tsx comment as 活動 3:3948)",
+      "localNodeJsonFound": false,
+      "localStandalonePngFound": false,
+      "existingLocalCaptures": [
+        {
+          "slug": "lion-01",
+          "frameTitle": "活動 · Aimeee 2026 OCT",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/lion/lion-01-activity-feed.png",
+          "sha256": "f1c7014ef82cc69be675306ea139bf0625c690ceca0de71f144705a29b403fd3",
+          "pngPixelSize": [
+            1560,
+            3496
+          ],
+          "cssSizePt": [
+            390.0,
+            874.0
+          ],
+          "scale": 4,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export",
+          "caveat": "lion-01 is from page Lion + Sun (390×874 local 4x PNG), NOT proven to be node 3:3948 — white card spans measured x≈25..365 (340pt span on 390pt canvas)"
+        }
+      ],
+      "otherCaptureNote": "29 Dec export has 活动.png [5162×3075] kind=section on macmini /Users/blee/src/figma/source/v1-20261229/活动.png — a multi-artboard section board, not a single phone screen, so not used as screen master. Rely on live play/activities TSX tokens (which native already used) + shared tokens."
+    },
+    {
+      "requestedNodeId": "3:4103",
+      "label": "玩樂活動詳情 registerable variant (live play/[id] comment)",
+      "localNodeJsonFound": false,
+      "localStandalonePngFound": false,
+      "existingLocalCaptures": [
+        {
+          "slug": "v1-play-activity-detail",
+          "frameTitle": "玩樂-活動詳情 · Aimeee 2026 OCT",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/play-activity-detail.png",
+          "sha256": "ba553f478dc42f4ec440089901ced075387876267d7615d65e1fc5f84b4b8a5f",
+          "pngPixelSize": [
+            1608,
+            8660
+          ],
+          "cssSizePt": [
+            402.0,
+            2165.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export",
+          "note": "402×2165 local 4x Rjj PNG — matches 7:8286 spec size and card geometry above; includes registerable/日程表 style long layout, bottom CTA h≈64"
+        }
+      ]
+    },
+    {
+      "requestedNodeId": "1:1080 / 1:1077",
+      "label": "match detail open (native asked 1:1080; live matches/[id] comment cites 1:1077 — note both numbers)",
+      "localNodeJsonFound": false,
+      "localStandalonePngFound": false,
+      "existingLocalCaptures": [
+        {
+          "slug": "v1-competition-detail-open",
+          "frameTitle": "活動 · 比賽詳情 · 報名中",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/competition-detail-open.png",
+          "sha256": "3d50d191f71fc0633dfc455d75747acf30078c01037cd6551d6ca80cb2e52555",
+          "pngPixelSize": [
+            1608,
+            11184
+          ],
+          "cssSizePt": [
+            402.0,
+            2796.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export",
+          "pixelMeasured": {
+            "bottomCtaTopYPtApprox": 2703,
+            "bottomCtaButtonHeightPtApprox": 64,
+            "artboardHeightPt": 2796,
+            "whiteCardInnerSpanPt": "x≈21..381 (~360pt)"
+          }
+        }
+      ]
+    },
+    {
+      "requestedNodeId": "36:5075 / 36:4833",
+      "label": "match detail ended (live matches/[id] comment cites 36:5075 / 36:4833)",
+      "localNodeJsonFound": false,
+      "localStandalonePngFound": false,
+      "existingLocalCaptures": [
+        {
+          "slug": "v1-competition-detail-closed",
+          "frameTitle": "活動 · 比賽詳情 · 已結束",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/competition-detail-closed.png",
+          "sha256": "91c4baeb263604e80b747c2c0ddb73895edf6a2810b6648c724c82af4bd5dd9d",
+          "pngPixelSize": [
+            1608,
+            10856
+          ],
+          "cssSizePt": [
+            402.0,
+            2714.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export"
+        },
+        {
+          "slug": "v1-competition-detail-ended",
+          "frameTitle": "活動 · 比賽詳情 · 已結束",
+          "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/competition-detail-ended.png",
+          "sha256": "67fc6916287762d2463844993f9f770fc194ca1a4b9ce8fb52bfe8e4d9f83574",
+          "pngPixelSize": [
+            1608,
+            3392
+          ],
+          "cssSizePt": [
+            402.0,
+            848.0
+          ],
+          "scale": 4.0,
+          "ownNodeId": null,
+          "ownNodeIdSource": "not-persisted-desktop-export",
+          "caveat": "402×848 partial scrolled slice — role partial-fragment in route-map, NOT full page chrome"
+        }
+      ]
+    }
+  ],
+  "roleAndPrivacyFrameExistenceAudit": {
+    "method": "Searched names/titles (and designNotes/screenType for Pass-1 fNNN) of every exported manifest and built gallery slug for role keywords [陪月 nanny, 長輩/长辈 grandparent, 司機/司机 driver, teen, 員工/员工 staff, 門口 门口, 姐姐今日 helper home, 家務助理] and privacy keywords [私隱, 隱私, 隐私, 個人資料, 資料授權] as well as 核銷/核销.",
+    "manifestsSearchedWithRowCounts": {
+      "v1-20261229/manifest.json": 200,
+      "v1raw/manifest.json": 98,
+      "v1raw73 (65 built slugs)": 65,
+      "lion/frames.json + lion-20261229": 23,
+      "tools-20261230 + source/yuer 22 tools screens": 39,
+      "tasks-20261231 + tasks root (6 built task slugs)": 6,
+      "yuer-20261229/manifest.json top_level (3 sections, 28 components of only 4 repeated types, 3 screens)": 34,
+      "section-02 state library items analysed": 71,
+      "data/figma-audit.json Pass-1 fNNN (checked title, screenType and designNotes)": 71,
+      "section-02 & section-04 local crops/manifests": 89
+    },
+    "nonParentRoleHomesFound": 0,
+    "answerFor009": "Confirmed ZERO dedicated Figma artboards exist in any exported capture for carer mode landings (/proto/helper 姐姐今日, /proto/nanny 陪月今日, /proto/grandparent 長輩今日, /proto/driver 司機接送, /proto/teen, and door staff /proto/staff 員工模式). All 28 yuer component instances on 育兒模組 are only 4 types repeated (logo SVG, 中間內容 scroll slot, 原 App Footer 實例, 原 App 漸層 Header) — none is a role home. 核銷 keyword hits are only order voucher 已核銷 stamp states and Me menu row text, never /proto/staff shell. Native should implement those role landings from live Capacitor ModeShell/_roles code + Palette (exactly what native did). Residual coverage caveat: 7.3 page had 3 historical top-level containers never sliced/exported (review §5.4) and yuer 1 component failed to export on 29 Dec — neither can be inspected without a Figma export, which LISTEN-001 disallows; all exported material is 100% checked.",
+    "privacySettingsScreensFound": 0,
+    "answerFor011": "Confirmed ZERO dedicated artboards for /proto/me/settings/privacy. Three distinct privacy-related surfaces must NOT be conflated: (1) /proto/me/settings/privacy (user privacy controls, data export & account deletion requests — native ported from live privacy page in 011, correct); (2) v1-ai-agreement-modal (Figma title 私隱政策聲明) = AI privacy consent bottom sheet/gate on /proto/chat (already in route-map byRoute['/proto/chat'] with overlayOf /proto/chat — NOT the settings page); (3) /proto/legal/privacy (legal document page, also not drawn among 249 built slugs).",
+    "lookalikeRefsWithHashes": {
+      "aiConsentSheetOnChat": {
+        "slug": "v1-ai-agreement-modal",
+        "frameTitle": "私隱政策聲明",
+        "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw/screens/ai-agreement-modal.png",
+        "sha256": "1aab567513c5c73bc6beb6cf609a38e5df930461d508d3cc00650b5611ea9523",
+        "pngPixelSize": [
+          1608,
+          3496
+        ],
+        "cssSizePt": [
+          402.0,
+          874.0
+        ],
+        "scale": 4.0,
+        "ownNodeId": null,
+        "ownNodeIdSource": "not-persisted-desktop-export"
+      },
+      "v73SettingsList": {
+        "slug": "v73-mine-05",
+        "frameTitle": "我嘅 05 · 設定 · Aimeee 2026 OCT (7.3)",
+        "pngPath": "/tmp/figma-pngs/Users/blee/src/figma/source/v1raw73/screens/v73-mine-05.png",
+        "sha256": "123df2464bb28c77857f85c969b568cee733e197740d6fa27894347844f37b87",
+        "pngPixelSize": [
+          1608,
+          3496
+        ],
+        "cssSizePt": [
+          402.0,
+          874.0
+        ],
+        "scale": 4.0,
+        "ownNodeId": null,
+        "ownNodeIdSource": "not-persisted-desktop-export"
+      }
+    }
+  }
+}

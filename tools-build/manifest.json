@@ -1,0 +1,19 @@
+[
+  {"slug": "reward-exchange-gift-redeemed", "file": "reward-exchange-gift-redeemed.png", "title": "獎勵 · 繽紛兌換 · 換到禮物", "css": [390, 900]},
+  {"slug": "reward-exchange-confirm", "file": "reward-exchange-confirm.png", "title": "獎勵 · 繽紛兌換 · 確認換禮物", "css": [390, 900]},
+  {"slug": "reward-settings-added", "file": "reward-settings-added.png", "title": "獎勵 · 已新增設定", "css": [390, 900]},
+  {"slug": "reward-jayden-no-star-records", "file": "reward-jayden-no-star-records.png", "title": "獎勵 · Jayden 未有星星紀錄", "css": [390, 900]},
+  {"slug": "reward-lucy-star-records", "file": "reward-lucy-star-records.png", "title": "獎勵 · Lucy 星星紀錄", "css": [390, 900]},
+  {"slug": "reward-add-gift", "file": "reward-add-gift.png", "title": "獎勵 · 新增禮物", "css": [390, 900]},
+  {"slug": "reward-add-task", "file": "reward-add-task.png", "title": "獎勵 · 新增任務", "css": [390, 900]},
+  {"slug": "reward-jayden-empty", "file": "reward-jayden-empty.png", "title": "獎勵 · Jayden 空狀態", "css": [390, 930]},
+  {"slug": "reward-gift-exchanged", "file": "reward-gift-exchanged.png", "title": "獎勵 · 已換禮物", "css": [390, 930]},
+  {"slug": "reward-stars-sent", "file": "reward-stars-sent.png", "title": "獎勵 · 已送星", "css": [390, 930]},
+  {"slug": "bank-mia-monthly-overview", "file": "bank-mia-monthly-overview.png", "title": "小銀行 · Mia 每月使錢概覽", "css": [390, 900]},
+  {"slug": "bank-ethan-monthly-overview", "file": "bank-ethan-monthly-overview.png", "title": "小銀行 · Ethan 每月使錢概覽", "css": [390, 900]},
+  {"slug": "bank-allocate-savings-goal", "file": "bank-allocate-savings-goal.png", "title": "小銀行 · 分配儲蓄目標", "css": [390, 900]},
+  {"slug": "bank-allocated-savings-goal", "file": "bank-allocated-savings-goal.png", "title": "小銀行 · 已分配至儲蓄目標", "css": [390, 900]},
+  {"slug": "bank-savings-goal", "file": "bank-savings-goal.png", "title": "小銀行 · 儲蓄目標", "css": [390, 900]},
+  {"slug": "bank-parent-categories", "file": "bank-parent-categories.png", "title": "小銀行 · 家長管理分類", "css": [390, 900]},
+  {"slug": "bank-monthly-overview", "file": "bank-monthly-overview.png", "title": "小銀行 · 每月使錢概覽", "css": [390, 900]}
+]

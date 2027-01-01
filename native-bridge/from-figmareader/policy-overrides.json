@@ -1,0 +1,775 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-31T15:29:53Z",
+  "author": "FigmaReader Kimi session (workspace /Users/blee/src/FigmaReader)",
+  "audience": "Native long-run session (Android Compose + iOS SwiftUI parity with Capacitor)",
+  "purpose": "Figma vs product/owner truth. Items with needsOwnerDecision=false are settled owner/product rules to apply. Items with needsOwnerDecision=true are open P3 conflicts — native must follow LIVE Capacitor behaviour as-is until owner rules (owner explicitly asked native to match Capacitor features).",
+  "fileKeyLegend": {
+    "RjjVVWYn25zPjN3RfJrUt8": "Aimeee 2026 OCT — 6 pages as of 2026-12-29: v1.0 Ready for dev, v1.0 迭代一（7.3）(2008:5347), Tasks (6002:1924), Lion + Sun (6254:6891), plus 育兒模組 and 工具 (page nodeIds not in local exports). Primary source of FigmaReader HTML remakes. Note: page 'v1.0 迭代一（7.3）' is historically named; v1.0 current page name on 29 Dec is 'v1.0 Ready for dev' (page id 0:1 from 3 Dec audit — confirm in node dump).",
+    "FFzLxT8zpIpbfoKH6flB7v": "Aimeee Design Reference v1 — Sam 31 Aug ruled single source of truth for several v1 screens (Home 4:2931, TabBar Footer 4:3318 / I4:3318;17:1035, my-stars 135:4778 etc.). 59 node JSON specs in /Users/blee/src/aimeee/apps/prototype/spec/frames/*.json belong to THIS key. NEVER treat FFzLxT node ids (like 4:2931) as Rjj node ids.",
+    "Zccqb2chXMrnCb6JzsqWVn": "Aimee v1.0 external Copy, lastModified 2026-08-31T11:11:41Z (superseded reference).",
+    "frGlLzzRH3FesMyvmWJTH9": "Older Figma file superseded 2026-08-19."
+  },
+  "nonFigmaAuthorities": [
+    "Customer delivered vectors/PNGs, e.g. /Users/blee/src/aimeee/assets/img/customer-design-20261031/me.svg (Me), homepage-1.png (2 Nov home snapshot), Chat.png (31 Oct chat), 會員月費*.png.webp (4 Nov membership) — paths inside read-only aimeee repo",
+    "L1 修訂版 task-pack workbook + 29 images (verified local paths in items and reply MD)",
+    "Owner instructions (LISTEN-xxx), docs/design/design-doc.md D1–D8, docs/build/fidelity/delivery-gate.json, Agnes WhatsApp/Notion rulings recorded in code comments",
+    "Live Capacitor apps/prototype code & server APIs (169 /proto page routes, server-driven catalogue/plans/packs/ledger)"
+  ],
+  "neverHardcodeFromFigma": [
+    "Prices (HK$8, HK$168, HK$672 etc.), star amounts/exchange ratios, gift counts — bind GET /api/catalogue/membership-plans and server star ledger",
+    "AI daily quotas — default {20,40,120,無限}, server/admin configured; never 5/10/30",
+    "Task pack titles, ages (L1 is 18–24 months), task steps, outcomesHeading badge, refusal copy — bind server L1 pack",
+    "Placeholders & typos: ｛顧問名稱｝, X 位參賽者, 20206.04.25, fixture dates 2023-10-24 / 2026.09.24, Lucy DOB 1988-04-21",
+    "Simplified characters, 您/妳, or wrong-register strings — use aimeee i18n zh-HK Traditional / en (helper default English)"
+  ],
+  "summaryCounts": {
+    "total": 44,
+    "ownerSettledNeedsOwnerDecisionFalse": 44,
+    "openP3NeedsOwnerDecisionTrue": 0
+  },
+  "items": [
+    {
+      "id": "PO-001",
+      "routeOrFamily": "global",
+      "category": "visual-tokens",
+      "figmaShows": "Figma artboards mix bright coral-orange CTA gradients (#FF6B60→#FF894B / #FE884A / #FF884A) with brown-orange accent text; some buttons are purple (#895AB6) or red, and CTA corner radii vary (16/20/24/32/pill).",
+      "productOrOwnerTruth": "Owner design rules: WCAG AA contrast takes priority over the drawing. Primary CTA uses AA stops #E0533A→#D9542B (live apps/prototype uses linear-gradient(100deg,#e0533a 0%,#d9542b 85%)); accent text #B7581F (replaces #C2410C). No purple or red primary buttons (except data-tone='dad' theme which leans more purple and less orange). CTA radius 50 (r40 when leading icon or 2-line label). Warning text >=12px. Tab icons 24px (Figma draws 20px). K1 top chrome restricted to 4 variants.",
+      "source": "site/assets/tokens.json (v2.0.0); docs/design/design-rules.md; apps/prototype delivery-gate.json activity-detail #89; apps/prototype/src/app/globals.css",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use-owner-override: apply AA CTA stops, r50/r40 radii, 24px tab icons, 12px min warning text and 4 K1 header variants; keep data-tone='dad' theme exception.",
+      "relatedFigmaSlugs": [
+        "v1-home",
+        "activity-detail",
+        "v73-mine-01"
+      ]
+    },
+    {
+      "id": "PO-002",
+      "routeOrFamily": "global",
+      "category": "typography",
+      "figmaShows": "Figma type steps include 13.97px (and 13.9x/15/17 noise) and mixes ABeeZee / Inter / Noto Sans TC / PingFang / SF.",
+      "productOrOwnerTruth": "Token type scale is 11/12/13/14/16/18/20/22/28/30/34 ('15 and 17 do not exist'). Snap 13.97 -> 14. Font policy (site tokens v2.0.0): CJK PingFang TC (iOS) / Noto Sans TC (Android), Latin system SF Pro / Roboto (not Figtree); NOTE live Capacitor apps/prototype loads Figtree + Noto Sans TC. Flag for native choice: follow platform-native/system + Noto Sans TC on Android for consistency with tokens.json, or Figtree+Noto Sans TC to match current Capacitor visuals.",
+      "source": "site/assets/tokens.json type; review-reports/A-code-context-and-flows.md (S9 font generations); tokens contract",
+      "needsOwnerDecision": false,
+      "nativeAction": "Snap all font sizes to 11/12/13/14/16/18/20/22/28/30/34; treat 13.97px as 14px. Use Noto Sans TC (Android) / PingFang TC (iOS) for CJK; keep Latin font consistent with chosen shell (Figtree only if matching live Capacitor verbatim).",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-003",
+      "routeOrFamily": "global",
+      "category": "visual-tokens",
+      "figmaShows": "Figma backgrounds/surfaces vary between #FFF8F5, #FFF8F4, #FFF8F3, #FFFBF8 and pure #FFFFFF cards; text greys #737373, #6B7B8F, #666, #999 mix.",
+      "productOrOwnerTruth": "Brand v2 token page bg #FFF8F5; live Capacitor --color-bg is #FFF8F4 (brand spec #FFF8F3 also documented). Token secondary text #737373, slate #647488 (replaces #6B7B8F), destructive #C83F55.",
+      "source": "site/assets/tokens.json color; apps/prototype/src/app/globals.css (--color-bg #FFF8F4)",
+      "needsOwnerDecision": false,
+      "nativeAction": "Standardize native semantic tokens on one surface token (recommend live Capacitor #FFF8F4 to match Capacitor screens, or #FFF8F5 per tokens.json — document choice); use #737373 secondary and #C83F55 destructive.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-004",
+      "routeOrFamily": "global",
+      "category": "layout",
+      "figmaShows": "Artboard viewport widths vary: 390pt (most v1/yuer/tools/sis), 402pt (v73, me.svg), and some Figma sheets exceed 402pt; artboard heights vary (844, 900, 1141, 1373, 1659, 2951.61pt).",
+      "productOrOwnerTruth": "Design is mobile-first responsive: 390pt is the primary reference width of current masters (4:2931 is 390×1659); 402pt is iPhone Pro Max width used by me.svg and v73. Content height flows; fixed chrome (status area / Dynamic Island clearance and bottom bar) is pinned to safe areas, never traced by absolute page y.",
+      "source": "me.svg viewBox 0 0 402 1373; home/page.tsx 4:2931 390×1659; review B/D fixed-bar audit",
+      "needsOwnerDecision": false,
+      "nativeAction": "Lay out with vertical scrolling content + safe-area-pinned top/bottom chrome (Compose Scaffold / SwiftUI safeAreaInset). Scale horizontal gutters/cards proportionally; do NOT hardcode absolute y positions or 900pt artboard heights.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-005",
+      "routeOrFamily": "global",
+      "category": "framing",
+      "figmaShows": "Many Figma artboards draw the iOS status bar/clock inside artwork and some headers sit at y≈20–44 colliding with the Dynamic Island pill; several Figma screens omit the bottom tab bar on some tabs (e.g. sis 放假 / 小朋友紀錄).",
+      "productOrOwnerTruth": "Dynamic Island / safe area top inset belongs to the OS/native scaffold, not Figma y-tracing. Native chrome: keep top bar content below top safe area + sensible spacing (FigmaReader Stage 1–3 placed header below island with bottom bar fixed flush to screen bottom).",
+      "source": "Bernard instruction in FigmaReader session ('top should cater for dynamic island, bottom bar fixed'); FigmaReader Stage 1–3 verification",
+      "needsOwnerDecision": false,
+      "nativeAction": "Place header content below safeAreaInsets.top (add ~8–12pt breathing room); pin bottom bar to bottom safe area edge; never let body scroll content slide under header text without scrim/surface.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-006",
+      "routeOrFamily": "global bottom navigation",
+      "category": "navigation",
+      "figmaShows": "Figma shows multiple tab models: 2-tab (首頁/我嘅 in f018/v73), 4–5 slot variants, labels 我的 vs 我嘅, active highlight present in some and absent in v1-home, and 日曆 sometimes treated as a tab. Doc §5.1 writes 首頁/發現/Aimeee/日程/我的.",
+      "productOrOwnerTruth": "Live Capacitor 5-slot TabBar (ui.tsx TabBar + global-tab-bar.tsx): slots are 首頁 -> /proto/home (key 'home'), 發現 -> /proto/courses (key 'discover'), centre 88×88 eee mascot FAB -> /proto/chat/pick (Agnes 19 Dec ruling: opens 選擇AI 4-advisor picker, NOT general chat; chat header ▼ opens same picker), 任務 -> /proto/tasks (key 'task'), 我的 (t('common.tabs.me')) -> /proto/me (slot key 'face', active key 'me'). Bar surface h56pt (min-h-14, --bottom-bar-h:3.5rem), bottom flush, NO top border, shadow 0px -1px 4px 0px #0000000A, horizontal padding 16pt; mascot protrudes 32pt above bar top (-mt-8, bottom flush with bar bottom) and sits in a bottom spacer of calc(3.5rem + safe-bottom). activeFor(): me/stars/vip -> 'me'; tasks -> 'task'; courses/play/matches/search -> 'discover'; calendar & notifications -> 'none' (calendar is NOT a tab; entered from 本週計畫 on home); default 'home'. Note tokens.json v2 still says tabBar h60 mascot 80 — live code deliberately overrode to h56/88 per node 4:3318›I4:3318;17:1035 and owner 17 Nov phone measurement.",
+      "source": "apps/prototype/src/app/proto/_components/ui.tsx:973-1030; global-tab-bar.tsx:63-75; _fixtures or tokens.json size",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use-owner-override: implement the 5-slot live TabBar (h56 + safe-bottom, 88px mascot 32px protrusion -> /proto/chat/pick, exact hrefs and activeFor rules above). Do not add a 日曆 tab and do not hardcode 20px icons (use 24px per owner rule).",
+      "relatedFigmaSlugs": [
+        "v1-home",
+        "f018",
+        "sis-schedule-week"
+      ]
+    },
+    {
+      "id": "PO-007",
+      "routeOrFamily": "global bottom navigation visibility",
+      "category": "navigation",
+      "figmaShows": "Figma draws bottom tab bar on most pages including some that omit it on one tab of the same flow, and draws it inconsistently on checkout/chat/helper screens.",
+      "productOrOwnerTruth": "Live GlobalTabBar (17 Dec Agnes trial + 20 Dec / km119 role rulings) HIDES the global bar on: '/', '/proto', EXCLUDED prefixes ['/proto/sign-in','/proto/account','/proto/join','/proto/invite','/proto/chat','/proto/talk','/proto/report-long','/proto/idcard','/proto/legal','/proto/staff','/proto/driver','/proto/helper','/proto/nanny','/proto/grandparent','/proto/teen','/proto/hub','/proto/test'], any path segment matching /(enroll|enter|checkout|pay|done)(/|$), pages with their own [data-proto-bottom-bar], and ALL non-family role accounts (helper, carer, nanny, grandparent, teen — Agnes 20 Dec & km119: parent tabs return 「沒有權限」). Signed-in family users on excluded routes get a 40×40 header-right HomeCorner disc (h-10 w-10 rounded-full, top = safe-top + 16/31/24/12 depending on route) EXCEPT chat/splash/sign-in/carer shells (no HomeCorner for /chat, /legal root, etc. — see HOME_CORNER regexes: enroll/enter/checkout/pay top16, /proto/talk top31, /proto/legal/* top31, /proto/report-long top24, /proto/idcard top16, /proto/test* top12).",
+      "source": "apps/prototype/src/app/proto/_components/global-tab-bar.tsx:31-128",
+      "needsOwnerDecision": false,
+      "nativeAction": "Implement GlobalTabBar visibility + HomeCorner rules as explicit route predicates in native navigation shell; do not derive tab-bar visibility from whether Figma drew it.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-008",
+      "routeOrFamily": "Home module grid (/proto/home)",
+      "category": "home",
+      "figmaShows": "Figma 4:2931 draws 10 tiles (5×2): 機構 課程 活動 比賽? (in frame: 機構 課程 活動 資源 玩樂 / 育兒 醫療 學校 測試 工具 variants) with 醫療 and 資源/玩樂 naming, and v1-home* draws a 10-icon grid. Native brief guessed '16 module bubbles (2 pages of 5 columns)'.",
+      "productOrOwnerTruth": "Native guess of 16 bubbles across 2 swipe pages of 5 columns IS CORRECT for live Capacitor (HOME_MODULES = 16 items, HOME_MODULE_PAGES = [slice(0,10), slice(10)], horizontal snap-x pager with page dots, each page grid-cols-5 justify-between gap-y-[15px] px-[calc(19px+5%)]). Page 1 (10 items, in order): 機構->/proto/courses?tab=org, 課程->/proto/courses, 活動->/proto/play/activities, 育兒->/proto/parenting, 姐姐日程->/proto/calendar/helper (Agnes 19 Dec Notion #403, replaces 僱傭 on p1, #FEB892 disc + black line art), 比賽->/proto/matches (Agnes 18 Dec move to p1), 專家->/proto/expert-directory, 學校->/proto/schools, 測試->/proto/test, 專家教學->/proto/experts. Page 2 (6 items: 5 in row 1, 1 in row 2): 僱傭->/proto/employment, 旅遊->/proto/travel, 工具->/proto/ai-tools (moved to p2 Agnes 18 Dec), 升學->/proto/admissions, 盛會->/proto/gala, 改善意見->/proto/wishes. Icons 育兒/僱傭/旅遊/姐姐日程 must use reviewer-approved delivered art (icon-parenting.png, reviewer attachments 61/62/63, scratch helper-icon option 1), NOT invented line icons (owner 5 Dec complaint).",
+      "source": "apps/prototype/src/app/proto/_fixtures/index.ts (HOME_MODULES, HOME_MODULE_PAGES); proto/home/page.tsx comments (Agnes 18/19 Dec, Notion #403, #96/#97, 31 Aug walkthrough)",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build exact 16-item 2-page 5-column pager with the hrefs and labels above and use aimeee delivered PNG assets (copy from aimeee public/proto/home2931/ into native asset bundle — these are app icons, NOT Figma artboard PNGs).",
+      "relatedFigmaSlugs": [
+        "v1-home",
+        "v1-home-1",
+        "v1-home-2"
+      ]
+    },
+    {
+      "id": "PO-009",
+      "routeOrFamily": "Home screen structure & banner (/proto/home)",
+      "category": "home",
+      "figmaShows": "Figma 4:2931 'App Homepage - main' (390×1659) has 10 tiles, VIP card, WeeklyCalendar (本週計畫), 你唔想錯過嘅本週活動 and 重點課程; 19 Aug file 3:92 had 今日屋企氛圍 mood slider and Day-05 本週進度 bar chart. HOME_BANNERS fixture defines a 3-slide carousel (353×136 r22) but NOTHING renders it in code.",
+      "productOrOwnerTruth": "Sam 31 Aug ruled Aimeee Design Reference v1 (FFzLxT...), frame 4:2931, the single source of truth for Home; 31 Aug Agnes walkthrough corrections restored 4:2931 blocks (mood slider and Day-05 progress bar REMOVED; 醫療 removed from grid). Live code builds 4:2931 minus 32px (its 40px iOS status bar) and does NOT render HOME_BANNERS carousel. Note customer 2 Nov delivery homepage-1.png shows 8 module cells and banner 353×178pt — different historical artifact; FigmaReader v1-home in Rjj has 10 tiles (and 醫療 vs 專家 label swap between variants). Owner rules also forbid real children's photos in banners (banner-cv art deleted 2 Sep Sam ruling).",
+      "source": "proto/home/page.tsx header comment (31 Aug Sam ruling, Agnes 31 Aug quotes); _fixtures/index.ts HOME_BANNERS comment; delivery-gate.json home gate",
+      "needsOwnerDecision": false,
+      "nativeAction": "Follow live Capacitor Home layout (4:2931 minus status bar) and Home module pager. Do not resurrect mood slider, Day-05 progress bar, or unmounted HOME_BANNERS carousel unless owner asks; if banner shown, never use real child photos. Full pixel/geometry spec for 4:2931 is in master-tokens.json home block.",
+      "relatedFigmaSlugs": [
+        "v1-home",
+        "v1-home-1",
+        "v1-home-2"
+      ]
+    },
+    {
+      "id": "PO-010",
+      "routeOrFamily": "Me tab (/proto/me)",
+      "category": "me",
+      "figmaShows": "Figma Rjj v73 has 我嘅 01 (VIP, 402×1141) and 我嘅 10 (non-VIP, 402×1373, Simplified 核销, 邀請伴侶 bubble, 家庭信息完成度0%). Older f002 / aimeee img/real/me.png (f002) is actually an OLD APP screenshot, not customer design. Figma Me menus omit some live destinations and include staff-only 核销.",
+      "productOrOwnerTruth": "Customer me.svg (Figma frame 我的 720:5660 / vector 747:460 family) supplies base geometry: 218pt warm band (#FFF6D1→#FFE6D8) over #FFF8F4 page, 80pt avatar + invite bubble, child strip 362×78, 家庭信息完成度 card, coral 我家庭嘅報告 banner 362×122 r24, contact card 362×186 r24, 24pt card radii, 20pt gutters on 402pt width. HOWEVER live Capacitor proto/me/page.tsx carries explicit later owner/reviewer/Agnes overrides (follow live for native): (1) Strip title renamed from 育兒中 to 我的家庭成員 (App test 17 Dec #4) -> /proto/home/family-members, child count line below. (2) Agnes 20 Dec: 80px 邀請伴侶 bubble replaced by single-line 邀請家人 pill (plus in soft grape disc) -> /proto/me/family/invite. (3) 家庭信息完成度 shared with chat card 94:4546; button label is 補充家庭信息 (<100%, opens first missing step via useFamilyInfoProgress) or 我的家庭信息 (100%, opens from 生活半徑) per Agnes #39 21 Dec. (4) MembershipPanel 會員權益 (Agnes #260 22 Dec) placed ABOVE menu card -> /proto/vip. (5) Menu card rounded-card (live --radius-card: 24px in globals.css; note site tokens.json v2 says card 20) bg-surface py-2 with DASHED soft-pink dividers inset px-4, live row order: messages (/proto/notifications), activities labelled 我的活動和比賽 per reviewer #12 (/proto/matches/mine), favourites (/proto/me/favorites) & stars (/proto/stars) directly below per reviewer #11 order, documents 我的文件 (/proto/me/documents, Agnes 20 Dec), tasks 我的任務包 (/proto/tasks/mine, Agnes 55:14 — also entry to 創建任務包), redeem 核銷 (purpose-drawn ticket icon 747:496, the ONLY non-shared glyph) which in CURRENT live code calls roundTwo(t('me.hub.redeemQuoted')) TOAST — not a live staff route, invite (/proto/invite referral), partner (/proto/me/partner), settings (/proto/me/settings), sign-out 登出 (logout()). Reviewer #13 removed duplicate 天賦報告 row (banner below covers it). (6) Coral report banner -> /proto/me/family-report and contact card -> /proto/me/contact (live renders delivered PNG art /proto/me-report-book.png and /proto/me-feedback-clickbait.png). Language policy D8 overrides Figma Simplified 核销 / 您 ('我們很在意您的想法') to Traditional 核銷 and 你.",
+      "source": "docs/build/fidelity/delivery-gate.json gate 'me'; assets/img/customer-design-20261031/me.svg; review A §6.2 Me",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build Me shell geometry from me.svg tokens (master-tokens.json me block), but bind row list, labels (i18n Traditional zh-HK), 家庭信息 CTA states and navigation targets to live Capacitor rules above (including 核銷 live roundTwo toast unless owner specifies staff flow). Use live TabBar (not me.svg icon-only footer).",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-011",
+      "routeOrFamily": "Me sub-pages: settings, profile, notifications",
+      "category": "me",
+      "figmaShows": "Figma v73-mine-05 settings only lists 語言/聯繫我們/關於Aimeee + 註銷 (no notifications/privacy/data-saver); v73-mine-02 我嘅資料 has no save CTA; 4 v1 notification frames (390×844) have inconsistent titles/tabs.",
+      "productOrOwnerTruth": "Live routes exist and are shipped: /proto/me/settings, /proto/me/settings/notifications, /proto/me/settings/privacy, /proto/me/profile, /proto/me/language, /proto/me/about, /proto/me/contact, /proto/notifications. D6 'calm by default' (evening digest + quiet hours) is an owner product principle for notification defaults.",
+      "source": "proto route inventory (169 page.tsx routes); design-doc.md D6; review C/D Me trees",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build full settings/privacy/notifications/profile/language routes matching live Capacitor functionality with K1 chrome; do not omit notifications/privacy screens just because v73-mine-05 omits them.",
+      "relatedFigmaSlugs": [
+        "v73-mine-02",
+        "v73-mine-05",
+        "v73-mine-06"
+      ]
+    },
+    {
+      "id": "PO-012",
+      "routeOrFamily": "Stars & pocket money: three separate economies",
+      "category": "economy",
+      "figmaShows": "Figma mixes '星星', '米星' and '積分商城' labels; reward gift redemption screen draws '10 粒星星已兌換 / 仲有 0 粒星星' (balance dropping to 0 after redeeming 10).",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D1 A): (1) Keep 3 ledgers strictly separate: 米星 wallet (/proto/stars, server points ledger; balance===null displays '未開始' NOT 0; redemption debits server stars), child 獎勵 stars (/proto/ai-tools/rewards — never deducted for uncompleted tasks, no cross-child comparison, child tick requires parent confirmation), and 小銀行零用錢 (/proto/ai-tools/bank — bookkeeping only for ages 2–10, no real money, parent-confirmed entries). (2) Gift redemption in child rewards deducts ONLY the gift's star cost per live Capacitor reward logic and displays the REAL remaining balance after deducting gift cost. Never render Figma's buggy '10 粒星星已兌換 / 仲有 0 粒星星' text (that drew balance dropping to 0 regardless of real balance).",
+      "source": "review-reports D §3 (Agnes 23 Dec reward rules), review A §6.2 /stars, review E P3 item 5; live route inventory (/proto/stars*, /proto/ai-tools/rewards, /proto/ai-tools/bank)",
+      "needsOwnerDecision": false,
+      "nativeAction": "Bind 米星 balance & ledger from server star API (null -> 未開始). On child rewards gift exchange, follow live Capacitor reward redemption flow/server response and render actual remaining stars (`剩餘 X 粒` or live i18n label) from updated balance; never hardcode '仲有 0 粒星星' and never touch child stars for uncompleted tasks. Keep 3 ledgers in separate state/endpoints.",
+      "relatedFigmaSlugs": [
+        "v1-my-stars-1",
+        "reward-exchange-gift-redeemed",
+        "reward-gift-exchanged",
+        "yuer-bank-*",
+        "bank-*"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Three separate star/money ledgers & real gift-redemption balance (D1 A)"
+      }
+    },
+    {
+      "id": "PO-013",
+      "routeOrFamily": "Reward & pocket-money bank semantics",
+      "category": "economy",
+      "figmaShows": "Figma has TWO different bank prototypes: bank-* (7 frames: accounts separate from savings goals) and yuer-bank-* / yuer-pocket-* ('模擬小銀行' / '零用錢原型' on 工具 page) where each deposit also advances savings-goal progress.",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D2 A): Live Capacitor server pocketMoney ledger model wins. One dollar lives in spending balance OR in a savings goal — never counted in both by advancing goal progress on every deposit. Moving money into a savings goal happens only via an explicit allocation action supported by live server pocketMoney logic. All 3 Figma prototypes (bank-*, 模擬小銀行 yuer-bank-*, 零用錢原型 yuer-pocket-*) map to /proto/ai-tools/bank.",
+      "source": "review-reports E P3 #5; review D bank flows; tools-20261230 manifest",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build /proto/ai-tools/bank from live Capacitor pocketMoney API and server balances/ledger entries. Do NOT auto-increment savings-goal progress on ordinary income deposits; only update goal progress from explicit goal-allocation endpoints/state where live server supports them. Require parent confirmation on child entries.",
+      "relatedFigmaSlugs": [
+        "bank-savings-goal",
+        "bank-allocate-savings-goal"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Pocket-money savings goals are not auto-advanced on every deposit (D2 A)"
+      }
+    },
+    {
+      "id": "PO-014",
+      "routeOrFamily": "Membership plans & pricing (/proto/vip)",
+      "category": "commerce",
+      "figmaShows": "Figma VIP screens print specific prices/discounts/gift values (e.g. HK$8/mo, VIP月卡 1200 米星 vs HK$8, report 500 米星 vs HK$168; membership.json 9:37603 also prints HK$1536 / 平均每月 HK$57 arithmetic mismatch) and '24 項教養法寶' banner vs '12 項權益' on VIP page, VIP monthly 10 stars vs yearly 50 stars (5x gap; membership.json text layer has 每日登錄贈送米星 50 粒 全月贈送1500粒), gift '1份/3張' and 'SVIP年費 3份 價值 HK$672' arithmetic error (3×168=504, not 672), and tier colour cards.",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D3 A): All membership prices, discounts, benefit lists, benefit counts, gift counts/values and star grants come ONLY from server GET /api/catalogue/membership-plans (never Figma hardcoded HK$672/HK$504/HK$1536/HK$57, 10 vs 50 star ratios, or 24 vs 12 counts). Static promo banner copy must NOT carry a hardcoded benefit number: use neutral copy '立即開通VIP，\\n盡享會員專屬權益' (replacing home.vip.title '盡享 24 項教養法寶'). '立即開通' stays on current live Capacitor membership/simulate no-real-charge demo flow until owner separately enables live payment.",
+      "source": "apps/prototype/src/app/proto/vip/page.tsx (server catalogue plans, membership/simulate); spec/frames/membership.json (node 9:37603); delivery-gate.json membership gate (6 customer-delivered webp drawings); review E P3 #4",
+      "needsOwnerDecision": false,
+      "nativeAction": "Bind all VIP UI from server membership-plans API on single route /proto/vip with tier & billing params; never hardcode prices, gift counts or benefit numbers. Banner title: replace hardcoded '24 項教養法寶' string. Source i18n key in Capacitor is home.vip.title (packages/i18n/zh-HK/home.json vip.title = '立即開通VIP，\\n盡享 24 項教養法寶'; EN value currently 'Go VIP now,\\nunlock 24 parenting tools') — if native uses generated i18n from packages/i18n before b760 updates it, override/alias this banner string in native Strings (or native resources) to neutral '立即開通VIP，\\n盡享會員專屬權益' / EN equivalent non-numeric 'Activate VIP and enjoy exclusive member benefits' so native clean-gate/Strings stay consistent without editing b760 directly. Keep simulate no-charge activation matching live Capacitor.",
+      "relatedFigmaSlugs": [
+        "vip-monthly",
+        "vip-yearly",
+        "svip-monthly",
+        "svip-yearly",
+        "ssvip-monthly",
+        "ssvip-yearly"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Membership prices/benefits/gifts from server plans + non-numeric banner copy (D3 A)"
+      }
+    },
+    {
+      "id": "PO-015",
+      "routeOrFamily": "AI daily question quota (/proto/vip, chat quota sheets)",
+      "category": "commerce",
+      "figmaShows": "Figma quota numbers are self-inconsistent across artboards/files: Rjj v1 artboards carried 5/10/30/不限 quota comparison (review E P3 #2), whereas FFzLxT membership.json frame 9:37603 (會員月費, 390×2207) table row 每日可向家庭顧問提問總數 at y=684 draws 20條 / 40條 / 120條 / 不限 (other feature rows below draw 5條 limits, not daily chat). FFzLxT spec has 3 次數用盡提醒 frames: quota-free.json 4:2357 (免費用戶 -> upsell VIP), quota-vip.json 4:2509 (VIP -> upsell SVIP), quota-svip.json 4:2661 (SVIP用戶 -> copy '立即升級 SSVIP，尊享無限次數嘅 AI 顧問對話特權！' CTA '升級解鎖無限次' — SVIP user upsold to unlimited SSVIP). Quota sheets contain uninterpolated placeholder '｛顧問名稱｝' in Rjj variants. Figma draws only 3 quota sheets (no SSVIP sheet since SSVIP is unlimited).",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D4 A): AI daily question quota follows server/admin entitlements (/admin/ai-entitlements configured values; server enforcement is runtime truth). Display defaults are live code {free:20, vip:40, svip:120, ssvip:1000} with cap 1000 displayed as '無限' (NOT Figma's 5/10/30). SSVIP is unlimited and NEVER gets an AI quota-exhausted paywall. Quota-exhausted modal shows only for userTier free/vip/svip and upsells to target vip/svip/ssvip respectively (so v1-quota-exhausted-ssvip is an SVIP user being upsold to SSVIP), interpolating the real advisor name (never literal ｛顧問名稱｝).",
+      "source": "apps/prototype/src/app/proto/vip/page.tsx:165-169,401-408; spec/frames/membership.json (node 9:37603 text at y=684); spec/frames/quota-{free,vip,svip}.json metas & text; review E P3 #2",
+      "needsOwnerDecision": false,
+      "nativeAction": "Follow live server/chat quota errors and default display values 20/40/120/無限 (never 5/10/30). Show upsell modal only when userTier in {free,vip,ssvip? NO: only free,vip,svip} -> target free->vip, vip->svip, svip->ssvip; for SSVIP show at most a non-upsell info state (or nothing). Interpolate advisor name from actual selected advisor in chat context. Set params.userTier/params.targetTier from figma-route-map.json.",
+      "relatedFigmaSlugs": [
+        "v1-quota-exhausted-free",
+        "v1-quota-exhausted-vip",
+        "v1-quota-exhausted-svip",
+        "v1-quota-exhausted-ssvip"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "AI daily question quotas: server-enforced with 20/40/120/無限 defaults; SSVIP unlimited (D4 A)"
+      }
+    },
+    {
+      "id": "PO-016",
+      "routeOrFamily": "Quota / profile-add-limit slug naming trap (target-tier suffix in slugs)",
+      "category": "commerce",
+      "figmaShows": "Slugs v1-quota-exhausted-ssvip and v1-profile-limit-ssvip end in '-ssvip', and gallery labels say '次數用盡提醒-SVIP用戶' / '档案数量上限-svip会员', which look like limits applying TO an SSVIP user. Both families draw 3 sheets: profile-limit standard/vip/ssvip (390×848, title 家庭成員檔案添加上限) and quota-exhausted free/vip/ssvip (390×844, title 次數用盡提醒). SSVIP tier itself has 無限 AI chat quota and 不限 family profile adds.",
+      "productOrOwnerTruth": "VERIFIED BY DIRECT OCR ON 4x PNGs (plus spec/frames/quota-svip.json 4:2661 text): the '-ssvip' suffix and '-SVIP用戶' gallery label describe the CURRENT USER TIER (SVIP), while the CTA sells the TARGET TIER SSVIP: • v1-quota-exhausted-ssvip OCR: title 今日家教顧問傾偈次數達標啦, body '睇得出你同｛顧問名稱｝傾得好開心！不過你今日嘅專屬提問次數已經用完啦。', upsell '立即升級 SSVIP，尊享無限次數嘅 AI 顧問對話特權！', CTA '升級解鎖無限次' + '知道啦' — current user is SVIP upsold to SSVIP. • v1-profile-limit-ssvip OCR: body '即刻升級做 SSVIP，解鎖不限家庭成員添加數量，還可以享受更多 SSVIP 特權！', CTA '升級解鎖更多檔案' — current SVIP upsold to SSVIP for unlimited child/family profile additions. • v1-profile-limit-vip OCR: '即刻升級做 SVIP...' (current VIP -> target SVIP). v1-profile-limit-standard OCR: '即刻升級做 VIP...' CTA '去開通 VIP' (current Free/普通 -> target VIP). • Quota families: free -> target VIP, vip -> target SVIP (inferred by tier ladder and userTier free/vip labels — userTier for free/vip from gallery labels 免費用戶/VIP用戶). True SSVIP user gets NO quota-exhausted AI modal (無限).",
+      "source": "review-reports C/D quota mapping; spec/frames/quota-svip.json node 4:2661 literal text '立即升級 SSVIP，尊享無限次數嘅 AI 顧問對話特權！' + CTA '升級解鎖無限次' proving current user is SVIP (target upsell SSVIP); PO-015",
+      "needsOwnerDecision": false,
+      "nativeAction": "Read params.userTier and params.targetTier from figma-route-map.json. Show these upsell modals ONLY when current tier == params.userTier (free/vip/svip), never to an SSVIP user. AI quota enforcement & displayed quotas follow server/live code (PO-015); child/family profile add limits follow server entitlements/live code. Never render literal ｛顧問名稱｝ (interpolate advisor name from chat context) and localise CTAs via i18n (avoid Figma Mandarin-ish '快來升級吧' copy).",
+      "relatedFigmaSlugs": [
+        "v1-quota-exhausted-ssvip",
+        "v1-profile-limit-ssvip"
+      ]
+    },
+    {
+      "id": "PO-017",
+      "routeOrFamily": "Task pack catalogue & content (Tasks)",
+      "category": "tasks",
+      "figmaShows": "Figma Tasks page and v73 pack artboards show multiple task packs, age 3–4 content, 學習成果 outcome badge, closed-state chip with specific refusal wording, and task illustrations.",
+      "productOrOwnerTruth": "Owner LISTEN-020 / LISTEN-021: ONLY ONE current task pack exists — Agnes workbook M1-L1 (18–24個月 自我認識與探索, Google Sheet https://docs.google.com/spreadsheets/d/1-KGpiKnuIP5zcYQGN76XODi0_op8ouXC/edit?gid=1307572359#gid=1307572359) + 'L1 修訂版' Google Drive folder (29 images: COVER, 7 Title, 21 Day/Step). Imported IN PLACE (replace_in_place_no_duplicate_pack) into pack pck_01M8Y9AHZJPNF6BP48BTBCW4BR on 6 Dec: 7 days, 21 tasks, 42 actions/reactions/support hints, 29 images. ALL Figma task-pack images, old L1_18-24m predecessor and M1/L3 assets are EXPLICITLY EXCLUDED (old Figma 3–4y pack retained in DB as draft only). L1 workbook has NO outcomesHeadingZh and NO refusalZh fields — so Figma's 學習成果 badge must NOT appear and Figma's invented closed-state refusal copy must NOT be fabricated.",
+      "source": "docs/requirements/customer-instructions.json LISTEN-020, LISTEN-021; docs/build/TODO.md:206; build/task-pack-source-reconciliation.json; delivery-gate.json pack-detail/pack-task-cards/pack-day/pack-days",
+      "needsOwnerDecision": false,
+      "nativeAction": "Bind Tasks screens to live server task-pack API (the single published pack pck_01M8Y9AHZJPNF6BP48BTBCW4BR, or server catalogue). Hide 學習成果 badge and do NOT copy Figma pack text/refusal strings into native. Use live pack-task-cards layout (collapsed 孩子還不想做？ button-like chip per owner 5 Dec #8, age line white pill per #5) and exact L1 image mapping from server (preserve literal source filename 'Day4_Step1 (1).jpg' in asset mapping). IMPORTANT REFINEMENT (PO-044): hide 學習成果 badge / refusal chip ONLY when the bound server pack/task field is absent/null (as on production L1 pack) — do NOT hardcode UI to always hide them for other packs that publish these fields.",
+      "relatedFigmaSlugs": [
+        "home",
+        "list-020",
+        "list-023",
+        "list-027",
+        "task-c01-day1-done",
+        "task-03-day1-face"
+      ]
+    },
+    {
+      "id": "PO-018",
+      "routeOrFamily": "Task pack Figma node bindings (/proto/tasks/[id], /days, /days/[day])",
+      "category": "tasks",
+      "figmaShows": "Figma frames 6002:1925 (Home School — 認識自我與個性探索), 6021:412 (020 未開始), 6021:483 (023 進行中), 6021:552 (027 全部完成), 6021:618 (03 Day 1 摸摸我的小臉), 6021:764 (C01 Day 1 每日完成) and 31 Dec exports task-c01-day1-done (390×883) / task-03-day1-face (390×2951.61 long board).",
+      "productOrOwnerTruth": "Layout/structure reference ONLY: day states (not-started / in-progress / completed, Day-1 completion state, vertical timeline of steps, 孩子還不想做？ collapsible state). All copy, ages (L1 is 18–24 months), images and task titles come from L1 workbook via server. Note task-03-day1-face long board is a stitched all-states scroll sheet (2951.61pt tall), NOT a single phone viewport.",
+      "source": "aimeee/build/source-fidelity-audit-20261210.json liveFigmaBindings; LISTEN-021; taskpack reconciliation",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use Figma task frames ONLY for card/timeline/state visual hierarchy; bind text/images to live API and treat task-03-day1-face as a multi-state reference sheet (never render as a 2951pt page).",
+      "relatedFigmaSlugs": [
+        "home",
+        "list-020",
+        "list-023",
+        "list-027",
+        "task-03-day1-face"
+      ]
+    },
+    {
+      "id": "PO-019",
+      "routeOrFamily": "Task negative feedback / refusal chips",
+      "category": "tasks",
+      "figmaShows": "Figma Day-1 chips show specific child reactions (including Day2 'child reluctant' chip 318×30 and step response chips 318×112) with specific parent-guidance copy.",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D5 A — overrides conditional hiding of the whole chip in earlier PO-044): Owner's 5 Dec ruling #8 stands — the interactive '孩子還不想做？' button-like chip IS SHOWN on task cards even when task.refusal is null (as on L1 pack). Expanded chip content: (a) if server task.refusal is non-null/non-empty, show that exact server text (as on packs that publish it like 36–48m pack pck_01M1D47Z00P58HB0K0Q91YAGTP); (b) else if workbook support hint exists, show workbook support hint; (c) else show ONE fixed product-standard gentle line: '唔想玩唔緊要，今日做到少少已經好棒，聽日再試都得。' — never Figma's designer-invented task-specific scripts or repeated Step 2 copy. Reactions list & response panel bind from server/workbook reactions and support/response fields.",
+      "source": "L1 workbook schema vs delivery-gate pack-day facts; review E P3 #6; source/tasks-components-20261231",
+      "needsOwnerDecision": false,
+      "nativeAction": "Always render the '孩子還不想做？' toggle chip on task cards (not hidden when task.refusal is null). On expand render first non-empty of [server task.refusal, workbook support hint], else exact fallback string: '唔想玩唔緊要，今日做到少少已經好棒，聽日再試都得。'. Bind reaction chips and response text from server task fields only; never invent task-specific Figma refusal text. (Note: pack-outcomes-badge stays separate and conditional on pack.outcomesHeading per PO-044 — see updated PO-044.)",
+      "relatedFigmaSlugs": [
+        "taskday2-child-reluctant",
+        "taskstep1-response",
+        "taskstep2-response",
+        "taskstep3-response"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Reluctance chip ALWAYS shown; body from server/workbook or standard fallback line (D5 A, refines PO-044)"
+      }
+    },
+    {
+      "id": "PO-020",
+      "routeOrFamily": "PN / school admissions interview tree",
+      "category": "admissions",
+      "figmaShows": "Canva original deck p07–p08 draws a PN (pre-nursery) interview practice tree starting with budget questions and ending with a single verdict/result screen.",
+      "productOrOwnerTruth": "Owner ruling D-1 REJECTED Canva p07–p08 logic. Approved design uses P1 tree framework + three-strategy result card (recorded in delivery-gate.json pn-tree and pn-result gap notes). Also D4: interview practice is parent-led play, restricted to DSS / private / international schools — NEVER government/aided P1 exam drilling (官津 P1 操題).",
+      "source": "docs/design/design-doc.md D4; delivery-gate.json pn-tree / pn-result gap notes",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build PN/interview flow on live Capacitor P1-tree + 3-strategy result screens and DSS/private/international gating; do not implement Canva p07–p08 budget-first/single-verdict flow.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-021",
+      "routeOrFamily": "D2 — no child HD / MBTI / fingerprint / DNA labelling",
+      "category": "safety-policy",
+      "figmaShows": "Figma and parts of code still contain: child birth-time field with copy '出生時間有助於生成更精確的AI建議'; child 人生角色卡 printing Human Design role e.g. 'Chloe 天生探索家'; /proto/test/fingerprint route; 測試-1 '科學測試 / 精確嘅數據分析' claim without disclaimer; Figma child personality labels.",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D6 A): Owner D2 is enforced strictly on ALL child surfaces in native (and logged as required web parity fix on b760): (a) NO child Human Design / MBTI / fingerprint / DNA type labels anywhere — family report (/proto/me/family-report) and child cards/人生角色卡 must NOT print child '顯示生產者 Manifesting Generator', '5/1', or child '人生角色' type labels; use observational strength labels / 強項怪獸卡 model. (b) Remove child fingerprint test entry and retire/redirect /proto/test/fingerprint away from child use (follow b760 web retirement or native route guard — native must not offer fingerprint test for children). (c) Remove '科學測試／精確嘅數據分析' deterministic claims on 測試 copy — use observational/non-deterministic framing. (d) Child birth-time field is optional record info only WITHOUT '出生時間有助於生成更精確的AI建議' claim (or omit birth-time field from child form); birth chart data NEVER feeds child care/feeding AI advice. (e) ADULT's own birth-chart/HD report (/proto/talent for signed-in account holder) is permitted ONLY in an explicitly non-clinical adult corner and never presented for children.",
+      "source": "docs/design/design-doc.md D2; review E §D2 audit (child birth time, rolecard, fingerprint route)",
+      "needsOwnerDecision": false,
+      "nativeAction": "On child surfaces render only observational/strength content from server fields that are D2-safe; if server family-report payload contains child HD fields, do not display child HD type name/profile labels — render approved strength sections or fallback empty/observational view. Filter out fingerprint child test cards/routes (guard /proto/test/fingerprint in native router to a friendly unavailable/redirect screen for child context or exclude it from navigation). Never show '精確嘅數據分析' or birth-time AI-precision claims. Keep adult /proto/talent scoped strictly to the signed-in adult's own profile (guard child-linked rows out of adult chart summary per live talent comment) with non-clinical framing.",
+      "relatedFigmaSlugs": [
+        "reward-rolecard",
+        "yuer-rolecard-*"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "D2 strictly enforced on child surfaces; adult-only HD corner separated (D6 A)"
+      }
+    },
+    {
+      "id": "PO-022",
+      "routeOrFamily": "D3 — safety before AI answer & offline red-flag cards",
+      "category": "safety-policy",
+      "figmaShows": "Figma AI chat frames and health logs do not consistently show emergency escalation before advice; P06 惡露記錄 shows NHS red-flag guidance ('突然大量出血，或出血伴頭暈／心跳快，請立即求醫' + '求醫資訊 · NHS').",
+      "productOrOwnerTruth": "D3: safety screening runs BEFORE any AI answer, with offline red-flag helpline card (999 emergency, 18111, 2389 2222 etc. as configured in live app). D5: no commerce/promotions on pregnancy, baby-log, health, distress or results-day surfaces ('Aimeee精選' = free editorial, '贊助' = paid label). D7: offline access to tickets/vouchers, day plan, logs and red-flag cards.",
+      "source": "docs/design/design-doc.md D3, D5, D7; yuer-p06 artboard",
+      "needsOwnerDecision": false,
+      "nativeAction": "Enforce native safety-first pipeline + offline helpline card on health/distress/chat surfaces, zero promo banners on care/distress screens, and cache tickets/day-plan/red-flag cards offline. Match live Capacitor helpline numbers/copy from i18n/config.",
+      "relatedFigmaSlugs": [
+        "yuer-p06"
+      ]
+    },
+    {
+      "id": "PO-023",
+      "routeOrFamily": "Health guidance authority (NHS vs HK DH / WHO)",
+      "category": "safety-policy",
+      "figmaShows": "P06 postpartum lochia screen cites NHS red-flag guidance; other parenting/milestone screens cite WHO or 衛生署 (HK Department of Health).",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D7 A): Health authority policy is HK Department of Health (衛生署) FIRST, WHO SECOND, NHS only as a last-resort fallback with explicit source label. Emergency/urgent helplines always use Hong Kong numbers (999 etc. from live safety config). Migration of any existing NHS-only copy (e.g. 孕吐/胎動 guidance citing NHS) to HK 衛生署/WHO sources MUST go through i18n/CMS and the existing clinician sign-off workflow — native never rewrites medical copy itself.",
+      "source": "review E P3 item #8; yuer-p06 artboard",
+      "needsOwnerDecision": false,
+      "nativeAction": "Until reviewed HK 衛生署/WHO strings land in server/i18n, keep exact live Capacitor health strings (so native matches live today — do NOT unilaterally swap in Figma NHS strings either). Always use live HK emergency helpline numbers and D3 safety-first red-flag cards. When HK 衛生署/WHO strings arrive in i18n/server content with clinician sign-off, consume them normally. Keep D5: no commerce/promos on health/pregnancy/distress screens.",
+      "relatedFigmaSlugs": [
+        "yuer-p06"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Health guidance authority = HK 衛生署 > WHO > labelled NHS fallback, via clinician sign-off (D7 A)"
+      }
+    },
+    {
+      "id": "PO-024",
+      "routeOrFamily": "Language & tone policy (D8) vs Figma text",
+      "category": "i18n",
+      "figmaShows": "Figma contains Simplified characters mixed into Traditional (资源, 学校, 报名, 创建者, 系统通知, 档案, 核销, 国际试食节), formal '您/妳' (e.g. '我們很在意您的想法' on me), English or Cantonese on wrong surfaces, and OCR-prone numerals.",
+      "productOrOwnerTruth": "D8 & CI lint: labels in written Traditional Chinese (書面繁體); AI replies, hints and empty states in colloquial Cantonese; address user ONLY as '你' (never 您 or 妳); OpenCC pure-Traditional lint; helper (姐姐/工人姐姐) default language is ENGLISH. Figma typos/placeholders are not copy: '20206.04.25' (extra 0), '｛顧問名稱｝', 'X 位參賽者', stale fixture DOB '1988-04-21' on child Lucy, dates like '2023-10-24'.",
+      "source": "docs/design/design-doc.md D8; CI language lint; review E content checks",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use aimeee i18n dictionaries (zh-HK Traditional / en) keyed by semantic IDs, NEVER Figma literal strings. Enforce 你 (not 您/妳), Traditional-only glyph check, English default for helper-role UI, and live interpolation for names/counts/dates.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-025",
+      "routeOrFamily": "Activity detail enrollment CTA & status chips",
+      "category": "commerce",
+      "figmaShows": "Figma draws bright orange #FF7A45 / coral CTA on activity detail; 已完成 and 已失效 sometimes share the same grey/olive chip colour (review S1), and 待使用 chip colour varies across orders (S2). Filters sometimes show 4 different confirm footers vs f053 instant-apply (S4).",
+      "productOrOwnerTruth": "delivery-gate #89: activity detail 報名 button uses AA CTA gradient (rgb(217,84,43) 85% stop, linear-gradient(100deg,#e0533a 0%,#d9542b 85%)), not bright orange. Owner colour rules & review S1/S2: distinct semantic status tokens for completed vs expired and consistent 待使用 token; S4 filter confirm vs instant-apply pattern differs per surface in live code.",
+      "source": "delivery-gate.json activity-detail #89; review-reports A §3 S1/S2/S4",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use AA gradient for primary enrollment CTA; define separate semantic colours for completed vs expired vs 待使用 (follow live Capacitor status badge component tokens); keep live Capacitor filter apply interaction per screen rather than inventing a 5th footer pattern.",
+      "relatedFigmaSlugs": [
+        "activity-detail",
+        "v73-competition2-04",
+        "v73-competition2-08"
+      ]
+    },
+    {
+      "id": "PO-026",
+      "routeOrFamily": "Filter & sort sheets (mislabelled v73/v1 slugs)",
+      "category": "mapping-hazard",
+      "figmaShows": "Several v73/v1 slugs/titles on the HTML review site were derived positionally and are WRONG about content: v73-competition2-08 titled '學校-榜單篩選' is actually a 排序 (sort) sheet; v73-competition2-04 titled '玩樂-地區篩選' is actually 時間篩選; v73-mine-09 titled 'Chat-點踩反饋-1' is actually merchant 4步輕鬆入駐; several '玩樂-自選篩選' cards (incl. v73-mine-11) are actually 孩子檔案/孩子列表 child-profile screens (Figma uses 檔案 for a child profile record, NOT file documents).",
+      "productOrOwnerTruth": "Verified visually and by DOM in review C/D: titles on v73 (all 65 derived from names/positions, 21 purely positional) and some v1 gallery labels do not match depicted UI. Source of truth for what a frame depicts is the artwork/DOM content, not slug/title; product routes are /proto/matches, /proto/schools, /proto/play, /proto/me/documents, /proto/me (onboarding merchant separate).",
+      "source": "review-reports C (title provenance audit) & D (screen trees)",
+      "needsOwnerDecision": false,
+      "nativeAction": "Rely on figma-route-map.json frameTitle + routeNotes verifiedContentSummary (Batch 3) rather than slug name when matching Figma frames to native routes. Do not build a merchant-onboarding screen inside AI chat just because of a mislabelled title.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-027",
+      "routeOrFamily": "v73 (v1.0 迭代一 7.3) historical frames",
+      "category": "mapping-hazard",
+      "figmaShows": "Page 2008:5347 ('v1.0 迭代一（7.3）') has 65 sliced screens from 21 Nov exports of 4 sections; 3 top-level containers were never sliced/listed so coverage of the 7.3 page is incomplete. Titles are derived ('活動 NN', '我嘅 NN', '（最初版）').",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D8 A): v73 7.3 historical frames are status='draft' reference ONLY. Priority order for any route's layout/content spec is: current v1 ('v1.0 Ready for dev') and explicit Sam 31 Aug / Agnes rulings -> customer delivered SVG/PNG specs (me.svg, Chat.png, membership deliveries, homepage/pack deliveries where not superseded by L1 content rule) -> live Capacitor TSX (owner instructed native to match Capacitor features as-is, subject to owner policy overrides) -> and v73 ONLY as visual layout hints where no current design exists, never overriding those sources and never trusting derived gallery labels.",
+      "source": "review C v73 provenance; audit-sync/v1-manifest.json",
+      "needsOwnerDecision": false,
+      "nativeAction": "Continue treating all 65 v73 entries in figma-route-map.json as status='draft'. Never auto-migrate a route from current v1/live layout to a v73 frame based on v73 gallery title (many are mislabelled — rely on frameTitle/route-map verified mappings only, e.g. v73-mine-11 child profiles -> /proto/me/children).",
+      "relatedFigmaSlugs": [],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "v73 (7.3 最初版) frames are draft reference only — never override current sources (D8 A)"
+      }
+    },
+    {
+      "id": "PO-028",
+      "routeOrFamily": "Route/family mapping traps (files, invites, rosters, home)",
+      "category": "mapping-hazard",
+      "figmaShows": "Figma title 檔案列表 (e.g. v73-mine-11, and similar 檔案 titles) is easily mistaken for file documents. 新增參賽者 looks like family invite; 邀請-1/2 is referral; slug home.html is task-pack landing, not App home.",
+      "productOrOwnerTruth": "VISUALLY VERIFIED correction (checked crops directly): v73-mine-11 titled 檔案列表 is CHILD PROFILES (孩子列表): cards for Lucy (6歲・女仔・2018-04-21, 家庭成員 badge, 學前 tag), 小芳 (5歲・幼兒期), 小明 (8歲・非家庭成員 badge) + dashed 添加孩子資料 card -> route /proto/me/children (live me/children/page.tsx comment: built to frame 747:784 '孩子列表 — brand gradient header, white rounded sheet, one card per child and a dashed 添加孩子資料 card'). v73-mine-12 is 新增孩子 form -> /proto/me/child (live title 添加孩子 per ADA-36 / 19 Aug frame 747:688 which is verified Rjj in figma-oct-2026-audit.md; coral/lavender line-art gender chips & white hairline inputs in live code, NOT Figma pink/blue solid cards). v73-mine-13 / -14 / -15 are 檔案詳情 with tabs 基本資料 / 報名活動(比賽) / 證書記錄 -> /proto/me/children/[id] with params tab = basic / activities / certificates (live code refs 775:471, 747:837, 776:682). THREE DIFFERENT CONCEPTS, do not merge: (a) /proto/me/children = child profiles for 報名/報告/任務 reuse; (b) /proto/home/family-members = 家庭成員 full household incl. adults & helper (target of Me 我的家庭成員 strip); (c) /proto/me/documents = 文件夾 family document vault (出世紙, 身份證件, 地址證明, 成績表, 證書, 學校信件, 收據, 作品集 via GET /api/families/{f}/documents) — NO verified Figma artboard for /proto/me/documents exists among v73-mine-11..15. Other traps unchanged: 新增參賽者 (X 位參賽者) is competition participant picker under /proto/matches flow, NOT /proto/me/family/invite; 邀請-1/2 & 邀請紀錄 are friend referral for 米星 (/proto/invite, /proto/invite/records); 邀請家人 (caregiver into household) is /proto/me/family/invite (no dedicated Figma frame in 249 HTML); 屋企資料 is /proto/me/family/household (no Figma frame); home.html is task pack landing (/proto/tasks/[id]), App Home is v1-home*.",
+      "source": "review A §2.2 route map & §6.2; review D journey trees; live route inventory",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use the verified route pairings above (and Batch 3 route-map params for child detail tabs). Do NOT render child-profile art for /proto/me/documents or /proto/me/family/invite — those get live Capacitor layouts. Never default child birthday form inputs to Figma fixture DOB 1988-04-21 (an adult-looking fixture year pasted into 新增孩子).",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-029",
+      "routeOrFamily": "AI chat picker (/proto/chat/pick)",
+      "category": "chat",
+      "figmaShows": "Later 2 Nov customer delivery drew a 4-card '選擇AI' screen while earlier delivered choose-ai frame (60:12179) had a different layout.",
+      "productOrOwnerTruth": "Product /proto/chat/pick currently implements the earlier delivered choose-ai (60:12179) version per delivery-gate.json picker gap note (native follows live Capacitor). Entry points: bottom-bar centre eee FAB (Agnes 19 Dec) and chat header advisor pill ▼. Inside a chat (/proto/chat) global tab bar is EXCLUDED (see global-tab-bar).",
+      "source": "delivery-gate.json picker gap note; ui.tsx:1015-1017; global-tab-bar.tsx:36",
+      "needsOwnerDecision": false,
+      "nativeAction": "Match live Capacitor /proto/chat/pick (advisor cards bound to server/configured advisor list, not hardcoded Figma names/avatars); hide global bottom tab bar inside /proto/chat and /proto/talk.",
+      "relatedFigmaSlugs": [
+        "v1-pick-ai-mum",
+        "v1-dislike-feedback-1"
+      ]
+    },
+    {
+      "id": "PO-030",
+      "routeOrFamily": "Calendar & repeat rules (/proto/calendar)",
+      "category": "calendar",
+      "figmaShows": "Figma calendar-new-item screen and v1-calendar-* show repeat options and save button styling; #103–106 reviewer items requested repeat button secondary style and #107 unified orange AA save gradient.",
+      "productOrOwnerTruth": "delivery-gate calendar-new-item gap: repeat buttons use secondary styling and save uses unified orange AA gradient. Code currently does NOT yet send Rrule field to server although server supports recurrence (documented gate gap — native should check server API support and live client payload). Bottom TabBar lights NO tab on /proto/calendar (active='none'); reached from 本週計畫 on home and 姐姐日程 helper module.",
+      "source": "delivery-gate.json calendar-new-item gap; ui.tsx:863-864 & global-tab-bar.tsx:73",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use K1 calendar chrome, secondary repeat selector chips and AA gradient save CTA; check live client/server payload for recurrence before wiring Rrule (flag gap to native backend owner rather than hardcoding Rrule blindly). activeTab = none on calendar.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-031",
+      "routeOrFamily": "Helper / 姐姐日程 (/proto/calendar/helper vs /proto/helper)",
+      "category": "helper",
+      "figmaShows": "Figma 育兒/v1new 31 Dec added 8 sis-* frames (390×900): 日程 schedule 01–03 variants, 放假 holiday, and 小朋友紀錄 records. Tab strip has 4 tabs: 日程 / 放假 / 家務 / 小朋友紀錄 — '家務' tab EXISTS in the tab bar but there is NO Figma artboard for a 家務 screen! Figma artboards: 6 schedule frames draw bottom 5-slot tab bar; 放假 and 小朋友紀錄 draw NO bottom tab bar. CTA on sis-week-01 reads 開啟日曆 yet next frame shows '✓ 已加入姐姐日程' plus a new 10:30 item. '小朋友紀錄' copy tells helper to use phone 'Log' to record.",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D9 A): Parent route /proto/calendar/helper ADOPTS the newer Figma sis 4-tab shell (日程 weekly board / 放假 rest-day & leave board / 家務 chores / 小朋友紀錄 child logs) backed by LIVE SERVER DATA — replacing the 19 Dec plain handed-items-only page layout as the container (handed items & tick/ack actions move inside day items of 日程). Exact mapping: 日程 = weekly board reading server calendar-items grouped by day (7 equal-width day columns, prev/next week arrows, #FFEDE2 selected day blob, 4pt left accent bars on event cards, stacked start/end times, joined state PERSISTENT across week switches with green #EAF6EC/#2A5E3A '✓ 已加入姐姐日程' strip, CTA label matching real action — e.g. 加入姐姐日程 before join -> ✓ 已加入姐姐日程 after, CTA placed IN-FLOW below list not fixed over bottom bar); 放假 = rest-day summary card + leave requests from live leave endpoints (with green status badge #E6F4EA/#275C37 and conversation/對話 action linking to existing Talk thread routes /proto/talk or role talk route where server thread exists); 家務 = simple chores checklist using EXISTING helper-assigned calendar/handover items typed/categorised as chores (or existing helper-assigned calendar items if server has no chore kind yet — no new backend table invented; items tick via existing PATCH …/calendar-items/{id} {status, onDay} API, labelled cleanly as chores/assigned tasks); 小朋友紀錄 = LIVE server baby-logs written by helper via /proto/helper/log (filter by selected child and day/date; show real entries list or clean empty state, no '模擬' fixture label in production native). KEEP CONSISTENT bottom navigation on all 4 tabs (never copy Figma's missing bottom bar on 放假/小朋友紀錄 — on /proto/calendar/helper family GlobalTabBar applies per layout.tsx rules, activeFor='none', or keep persistent shell bottom bar consistently across all 4 tabs). Helper's own role shell /proto/helper/* remains SEPARATE (no parent GlobalTabBar, English default per D8, helper own navigation).",
+      "source": "Direct code reads: proto/calendar/helper/page.tsx header comment & imports; proto/helper/log/page.tsx (imports BabyLogPanel); proto/_roles/baby-log.tsx header comment & i18n packages/i18n/zh-HK/baby.json home.kind; packages/api/src/modules/babyLogs.ts; global-tab-bar.tsx EXCLUDED & role rule; source/v1new-20261231/manifest.json; section-02/master-tokens helperSis measurements.",
+      "needsOwnerDecision": false,
+      "nativeAction": "Schedule native work to replace parent /proto/calendar/helper handed-items-only layout with the parameterised 4-tab sis shell bound to real server endpoints: calendar-items for 日程 & 家務 (using existing PATCH tick/ack/outbox logic already built in 014 — offline outbox applies!), live leave endpoints for 放假, baby-logs API for 小朋友紀錄. Keep joined state in controller across weekOffset changes. CTA label = 加入姐姐日程 (action: link/import week items to helper schedule or live equivalent endpoint — verify exact live server mutation from Capacitor repo before wiring; if Capacitor has no 'add week to helper' endpoint, use existing handover/assignment mutation on selected calendar-items and label CTA to match what it actually does, never fake local-only success pretending server saved). Keep global/persistent bottom bar on all 4 tabs and keep helper role shell separate in English.",
+      "relatedFigmaSlugs": [],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Adopt Figma sis 4-tab shell on /proto/calendar/helper backed by live server data (D9 A)"
+      }
+    },
+    {
+      "id": "PO-032",
+      "routeOrFamily": "育兒 parenting hub & P01–P15 mapping (/proto/parenting*)",
+      "category": "parenting",
+      "figmaShows": "Figma yuer-* slugs mix TWO different Figma sources: (1) yuer-module-20261230 P01–P15 + extras from page 育兒模組 (40x900 @4x) — including P01 birth profile, P02 BB home, P03 飲奶, P04 泵奶, P06 惡露記錄 (missing save CTA in Figma), P07 母乳庫存, P08 BB日曆, P09 預約與疫苗, P10 成長地圖, 孕吐, 孕中期日記 (yuer-babyhome), 孕中里程碑 (yuer-milestones); (2) tools-20261230 'yuer-rolecard-*', 'yuer-pocket-*', 'yuer-bank-*' which are actually on the 工具 Figma page, NOT 育兒模組.",
+      "productOrOwnerTruth": "Live parenting routes under /proto/parenting: hub /proto/parenting plus subroutes (verify exact list from route map — e.g. timeline confirmed at /proto/parenting/timeline; live code has baby-log, kicks, mood, mum-log, food, vomit, vaccines, pregcal, milestones, prep, checkin, todo, pregnancy, notices etc.). Mapping notes: P03 飲奶 and P04 泵奶 both belong to baby feeding/pumping logging flow (Figma splits into 2 pages; native follows live baby-log structure); P06 惡露 belongs to MUM postpartum log (/proto/parenting/mum-log), not baby log, and Figma P06 lacks a visible primary save CTA — live screen's save action governs; yuer-milestones depicts PREGNANCY milestones (孕期里程碑) not baby developmental milestones — keep route separate from baby milestones; yuer-babyhome depicts 孕中期日記 (16週3天) -> pregnancy diary surface. rolecard/pocket/bank 'yuer-*' slugs belong to /proto/ai-tools (D2 boundary applies to rolecard).",
+      "source": "audit-sync/yuer-manifest.json; tools-20261230 manifest; review C/D parenting trees",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use exact route↔slug mapping in figma-route-map.json (with masterFamily and pageSource fields distinguishing 育兒模組 vs 工具 pages). Follow live Capacitor route consolidation (feeding+pumping in baby-log, lochia in mum-log) and ensure P06/mum-log has a working primary save action.",
+      "relatedFigmaSlugs": [
+        "yuer-p01",
+        "yuer-p02",
+        "yuer-p03",
+        "yuer-p04",
+        "yuer-p06",
+        "yuer-milestones",
+        "yuer-babyhome"
+      ]
+    },
+    {
+      "id": "PO-033",
+      "routeOrFamily": "Login / sign-up consent & providers",
+      "category": "auth",
+      "figmaShows": "Figma sign-in frames may depict implicit consent by continuing and certain social/login buttons (or omit provider capability states).",
+      "productOrOwnerTruth": "Live Capacitor auth gates Apple / WhatsApp / Google sign-in on actual provider capability & platform availability (not all buttons enabled simultaneously on every device), and requires EXPLICIT user consent toggles where legal/privacy terms require (no pre-ticked AI privacy consent). Base route /proto/sign-in is excluded from global tab bar.",
+      "source": "review A auth analysis; global-tab-bar.tsx EXCLUDED",
+      "needsOwnerDecision": false,
+      "nativeAction": "Follow live Capacitor sign-in capability gating and explicit unticked-by-default consent checkboxes; native iOS/Android should wire native Sign in with Apple and platform-appropriate auth SDKs matching live Capacitor flows.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-034",
+      "routeOrFamily": "Banner / real-people & promotional claims",
+      "category": "commerce",
+      "figmaShows": "Figma banners advertise unbuilt products (e.g. '孩子升學履歷 專家AI聯手打造' Power CV, VIP '24 項教養法寶') and some older art uses real children's photos. Warning banners on home sometimes small text.",
+      "productOrOwnerTruth": "Sam ruling 2 Sep: NO real children photos in product art (illustrated avatars only; banner-cv real-child photos deleted). HOME_BANNERS comment: 2 of 3 carousel banners advertise products that do not exist; unmounted carousel not rendered on live home. Owner rule #69: warning banner text >=12px; product banner warning text is currently baked in image pixels (documented gate gap — native should prefer live text overlay where editable). D5: no commerce on pregnancy/health/distress/results-day; distinguish Aimeee精選 (free editorial) from 贊助 (paid).",
+      "source": "_fixtures/index.ts HOME_BANNERS comments; delivery-gate banner-warnings #69; design-doc D5",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use illustrated/no-real-child art only; do not render unmounted speculative CV/VIP promos on Home; ensure any banner warning copy is >=12pt legible text; honour D5 care-surface promo ban and 贊助 labelling.",
+      "relatedFigmaSlugs": []
+    },
+    {
+      "id": "PO-035",
+      "routeOrFamily": "Destructive delete buttons in parenting bottom sheets",
+      "category": "visual-tokens",
+      "figmaShows": "Inconsistent destructive button colour across Figma: 孕吐記錄 '刪除這筆記錄？' panels use a dark red button (median #C84A47) labelled '刪除記錄', while '刪除飲奶記錄？' and '刪除泵奶記錄？' sheets use a coral/orange button (median #FF795A) labelled '刪除這筆記錄' — both delete records.",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D10 A): ALL record-deletion confirm buttons use ONE semantic destructive style — token danger #C83F55 with WCAG-AA-checked white label and consistent delete wording. Non-destructive primary actions keep AA CTA gradient. Never colour-code delete red for one feature and orange for another.",
+      "source": "Measured directly on section-02 crops (#MS delete confirms vs section-02 items 刪除飲奶記錄？/刪除泵奶記錄？); site/assets/tokens.json destructive #C83F55",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use semantic danger token #C83F55 for all confirm-delete buttons across parenting logs, child profile edits, settings, etc. (Figma's #FF795A orange delete buttons are superseded). Ensure white text on #C83F55 meets AA contrast and use non-destructive secondary button for 取消/保留記錄.",
+      "relatedFigmaSlugs": [
+        "section-02-state-library"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Single semantic destructive colour #C83F55 for all delete confirmations (D10 A)"
+      }
+    },
+    {
+      "id": "PO-036",
+      "routeOrFamily": "Parenting bottom-sheet scrims (section 02)",
+      "category": "framing",
+      "figmaShows": "Overlay state artboards in section 02 draw an OPAQUE flat grey rectangle (#B8B6BB) above the bottom sheet instead of showing the dimmed underlying screen.",
+      "productOrOwnerTruth": "Standard modal presentation: underlying live screen remains visible beneath a translucent scrim (black alpha ~0.4–0.5). Figma's grey block is a static export placeholder from component instance overlays, not a design intention to hide the app.",
+      "source": "section-02 state library analysis (20+ overlay artboards all have identical flat #B8B6BB top blocks of varying heights)",
+      "needsOwnerDecision": false,
+      "nativeAction": "Present sheets as native modal bottom sheets over the live underlying view with standard black-alpha scrim (or Material3 ModalBottomSheet / SwiftUI .sheet presentation detents with default dimming). Never paint opaque #B8B6BB.",
+      "relatedFigmaSlugs": [
+        "section-02-state-library"
+      ]
+    },
+    {
+      "id": "PO-037",
+      "routeOrFamily": "Child profiles vs household members vs family documents (/proto/me/children, /proto/home/family-members, /proto/me/documents)",
+      "category": "mapping-hazard",
+      "figmaShows": "Uses the word 檔案 ('檔案列表', '檔案詳情', '档案列表') for CHILD profile records (Lucy 6歲 學前 etc.) and mixes Simplified 档案; labels child age-stage tags 學前/幼兒期/小學 and 家庭成員/非家庭成員 badges.",
+      "productOrOwnerTruth": "Live Capacitor maps: 孩子列表 -> /proto/me/children (per-child card + stage chip + 家庭成員 status chip + dashed 添加孩子資料 card -> /proto/me/child with edit mode via me.childForm.editTitle); 孩子詳情 -> /proto/me/children/[id] with 3 tabs 基本資料 / 報名活動(比賽) / 證書記錄 (activities & certificates are SERVER rows: 報名活動 from GET /api/families/{f}/orders via useOrders, certificate statuses 已發放/待領取 with filters 全部/已發放/待領取). 家庭成員 (all household people) -> /proto/home/family-members; 文件夾 documents -> /proto/me/documents. Labels must be Traditional (檔案 not 档案).",
+      "source": "Direct visual inspection of v73-mine-11..15 crops (4x PNGs) + apps/prototype/src/app/proto/me/children/page.tsx, me/child/page.tsx, me/children/[id]/page.tsx, home/family-members/page.tsx, me/documents/page.tsx header comments; docs/build/figma-oct-2026-audit.md item 15 (file_key Rjj..., frame 747:688).",
+      "needsOwnerDecision": false,
+      "nativeAction": "Implement the 3 routes as distinct destinations with server-bound data and Traditional i18n labels. Never default child DOB inputs to fixture '1988-04-21' or Lucy age to fixed 6歲.",
+      "relatedFigmaSlugs": [
+        "v73-mine-11",
+        "v73-mine-12",
+        "v73-mine-13",
+        "v73-mine-14",
+        "v73-mine-15"
+      ]
+    },
+    {
+      "id": "PO-038",
+      "routeOrFamily": "Bottom TabBar active highlight colour and icon size",
+      "category": "navigation",
+      "figmaShows": "4:2931 / v1-home-2 Footer draws all 4 labelled tabs (首頁, 發現, 任務, 我嘅) in grey #6F87A4 with 20×20 icons at y=1592 (no active colour distinction on the drawn artboard). Other frames highlight active tab in orange.",
+      "productOrOwnerTruth": "Owner rule: tab icons 24px (Figma draws 20px); token tabBarActive #C15618 (site/assets/tokens.json color text/accent); live ui.tsx passes active=activeFor(path) into slot(...) styling. Label in Figma is 我嘅 while i18n t('common.tabs.me') is used in live code.",
+      "source": "spec/frames/home.json /10/0 children (20x20 icon frames at y=1592, labels 10/12 #6F87A4 at y=1616, gap 4); site/assets/tokens.json; ui.tsx:1001-1028; design-rules.md",
+      "needsOwnerDecision": false,
+      "nativeAction": "Use live TabBar active/inactive slot styling with 24dp icons and i18n labels (t(common.tabs.me)), rather than copying all-grey Figma static frame or its 20px icon size.",
+      "relatedFigmaSlugs": [
+        "v1-home",
+        "v1-home-2"
+      ]
+    },
+    {
+      "id": "PO-039",
+      "routeOrFamily": "Wishes (/proto/wishes 改善意見 / 許願池): live code vs Figma 4 frames — exact cross-check facts",
+      "category": "mapping-hazard",
+      "figmaShows": "4 feedback artboards (drawn from Agnes 28 Dec design per page comment, Agnes #276 22 Dec): header band + 2 mode pills 提意見 / 大家的意見, board draws 3-status donut (待整理 13, 評估中 8, 已推出 3, centre 24 則意見 — omits 決定做 status), filter chips drawn visually ~23pt tall at x=16/114/220 w=90/98/130, sort toggle 最新 最多支持 with 最多支持 drawn orange (active), vote pill showing 已支持/+支持 with count below, CTA ＋提出新意見, and draws a 5-slot bottom TabBar. Submit artboard 390×1125 draws category chips (新功能/改善現有功能), 意見（必填）, privacy note box, 匿名/顯示用戶名稱 chips, 提交意見 → and bottom TabBar. No post-submit Thanks card artboard.",
+      "productOrOwnerTruth": "VERIFIED in live apps/prototype/src/app/proto/wishes/page.tsx + packages/i18n/zh-HK/wishes.json + packages/api/src/modules/wishes.ts + proto/layout.tsx + global-tab-bar.tsx + globals.css: (1) BOTTOM TAB BAR: proto/layout.tsx:68 mounts <GlobalTabBar /> on EVERY /proto route; /proto/wishes is NOT in global-tab-bar.tsx EXCLUDED (lines 31-61) and does NOT match checkout regex /(enroll|enter|checkout|pay|done)(/|$); wishes/page.tsx renders NO [data-proto-bottom-bar] element, so globals.css:1053 hide rule ([data-proto-shell]:has([data-proto-bottom-bar]...)) does NOT fire. Therefore for family-role users (selectRoleAccount mode === 'family', line 119) live Capacitor DOES render the global 5-slot TabBar on /proto/wishes with activeFor('/proto/wishes') = 'home' (default fall-through). Non-family roles (helper/carer etc.) get no global bar. NOTE TO NATIVE: your 002 note ledgered 'no bottom TabBar on Wishes matching live page.tsx' — that read only wishes/page.tsx without proto/layout.tsx; applying your shared TabBarLogic (activeFor + EXCLUDED) will render it and match both live layout.tsx AND Figma. (2) EXACT LIVE CODE CONSTANTS (verbatim strings for codegen cross-check): PAGE='#fff9f5'; BAND='linear-gradient(90deg,#fe884a 0%,#fd6667 52%,#8a5bb7 100%)'; CTA='linear-gradient(90deg,#fe864c 0%,#fd6667 52%,#8f5bb3 100%)'; PICKED='border-[#e88551] bg-[#ffefe5] text-[#963c14]'; PLAIN='border-[#e6e3e8] bg-surface text-ink'. Header: px-4 pt-[calc(22px+var(--safe-top))] pb-12, back button 32×32 white circle, h1 20px/28 bold white; mode nav mt-4 flex gap-[14px], tab buttons h-8 (32pt), widths w-[84px] (form) and w-[108px] (board), active bg-white text-[#b4501f], inactive bg-white/25 text-white, 14px medium. Main sheet: relative -mt-7 (28pt overlap onto header band), rounded-t-[28px], px-4 pb-9, background PAGE; form kept mounted (hidden={tab !== 'form'}) so draft text survives switching to board. (3) FOUR WishStatus values (wishes.ts): collecting label 待整理, planned label 評估中, building label 決定做, live label 已推出. STATUS_LOOK: collecting {ring:'#ef7843', soft:'#ffefe5', ink:'#8a3d1d'}, planned {ring:'#e1ac43', soft:'#fff7e2', ink:'#5f4a12'}, building {ring:'#5b86d6', soft:'#eaf1ff', ink:'#274a86'} (BLUE — absent from Figma 3-segment donut!), live {ring:'#68a077', soft:'#ebf6ec', ink:'#2e6b43'}. Overview filters items to HK month by updatedAt in timezone 'Asia/Hong_Kong' (toLocaleDateString('en-CA', {timeZone:'Asia/Hong_Kong'}).slice(0,7)), builds rows in order [collecting, planned, building, live] and FILTERS OUT building row when count===0 (row.status !== 'building' || row.count > 0) — so legend/donut has 3 segments normally (like Figma) and up to 4 when 決定做 has items. Overview card: rounded-[20px] border border-[#ebebf0] bg-surface px-[14px] py-[14px] shadow-[0_4px_16px_rgba(255,136,74,0.08)], heading text-[13px] leading-5 font-medium (i18n 本月意見概況 — Figma adds ・示範資料 fixture suffix). Donut: outer box 136×136, svg viewBox='0 0 134 134' class -rotate-90 (starts 12 o'clock), circle cx=67 cy=67 r=59 strokeWidth=16 track #f2eeea; each non-zero segment strokeDasharray=`${(count/total)*2πR - (count===total ? 0 : 4)} ${2πR}` (4-unit arc gap), strokeDashoffset=-(startCum/total)*2πR. Centre total text-[30px] leading-9 font-bold + unit 則意見 text-[12px] leading-4 #55504c. Legend ul flex-col gap-[7px], rows h-[38px] rounded-full px-[14px] text-[13px] soft bg, dot h-2 w-2 (8px) ring colour with gap-2, count text (i18n '{count} 則' with space — Figma draws '13則'). (4) FILTER & SORT: board filter keys ['all','new_feature','change'] with fixed live widths w-[90px]/w-[98px]/w-[130px], gap-2, mt-[11px], class h-9 (36pt — Figma draws ~23pt visual height; live has after:-inset-y-1 hit area). Labels: filterAll 全部意見, filterNew 新增功能, filterChange 改善現有功能 (note board filterNew label is 新增功能 whereas form kind chip wishes.kind.new_feature label is 新功能). Section heading switches by kind via HEADINGS: listAll 意見列表 / listNew 新增功能意見 / listChange 改善現有功能意見. Sort keys 'new' (最新) and 'top' (最多支持), DEFAULT useState is 'top' (最多支持) — matches Figma orange active sort at 最多支持 (x≈322.7..369.3). Active sort text-[13px] text-[#c2551f], inactive text-ink. sort==='new' sorts by createdAt desc, else inHeldOrder (freezes current screen order from first vote). (5) ROW & VOTE TRUTH: list ul rounded-[20px] border-[#ebebf0] px-[14px] py-1.5 with divide rows border-b border-[#ebebf0] last:border-b-0, empty text 仲未有人提意見 (wishes.board.emptyTitle). Row article min-h-[69px] py-2 gap-2: title 14px lh20 medium text-ink + inline status pill rounded-full px-2.5 py-0.5 text-[11px] leading-[17px] soft/ink; optional detail 12px lh16 #6b7ea0 line-clamp-2; optional eta (預計推出：{eta}) 12px font-semibold text-orange-ink. Vote button is ONE pill h-[52px] w-[90px] rounded-full border flex-col with TWO lines INSIDE: line 1 ('✓ ' or '＋ ') + (voted ? 已支持 : 支持) at 13px/18 bold, line 2 vote count (i18n '{count} 票' with space; live code uses t('wishes.board.votes')) at 12px/16 #4a4a4a — active uses PICKED (NOT #FFEBDD: Figma vote pill pixel-sampled #FFEBDD differs slightly from live PICKED #ffefe5 — ledger if needed). VOTING RULE (Agnes quote in header: 每個人可以投票冇上限): votes may be pressed again and again — NO un-vote! Server keeps NO record of who voted; localStorage key 'aimeee-proto-wish-voted' remembers this phone's voted ids (label flips to ✓ 已支持) and registerProtoReset clears that key on sign-out. First vote freezes visible row order for the session (order state, so rows don't jump under finger); new order applies next time board opens. (6) FORM RULES: WISH_KINDS=['new_feature','change'], default kind='new_feature'. WISH_LIMITS={titleMin:2,titleMax:60,detailMax:500,etaMax:40}: submit validates title.trim().length >= 2 else error 請最少寫 2 個字; maxLength 60 on input (h-[46px] rounded-full) and 500 on textarea (h-[75px] rounded-[26px] rows=2 py-[14px]); detail length counter appears when detail.length > 400. Placeholder switches by kind: new_feature -> 例如：想加個儲蓄目標功能 (titleHintNew), change -> 例如：日曆可以分顏色 (titleHintChange). Input BOX class: border border-[#ececf0] bg-[#f7f7f8] px-[18px] text-[14px] leading-5 text-ink shadow-[0_2px_3px_rgba(36,30,43,0.07)] placeholder:text-[#5a6478]. Category & name selectors use Choice component: grid grid-cols-2 gap-2 with buttons min-h-11 rounded-full border px-3 text-[13px] font-bold and '✓ ' prefix on selected (PICKED vs PLAIN) — form Choice is already equal-width 2-col grid in live code (unlike board filter fixed widths). Name selector is ONLY rendered if board.data?.myName is non-null (teen/account without name never sees it and submits forced anonymous via asNamed = named && myName !== null); anonymous default named=false; when named selected shows hint 所有用戶都會看到「{name}」這個名稱。 Privacy note box: mt-[13px] rounded-[24px] bg-[#fff5ed] px-4 py-[9px] text-[12px] leading-[18px] whitespace-pre-line — exact i18n 2 lines match Figma. Server validates PII (error code 'wish.personal_info' -> 請刪去電話、電郵、網址或身份證號碼，因為所有用戶都會看到。) and rate limit ('wish.rate_limited' -> 你一小時內已提交多個意見，請稍後再試。) plus offline error preserving text. PRIVACY IDEMPOTENCY: all writes send idempotencyKey:false (server Idempotency-Key store would keep user id beside anonymous idea for 24h); instead body carries random submissionKey reused ONLY for byte-identical retry JSON [kind,title,detail,asNamed]; edited text generates new key; detail sent as detail.trim() || null. Submit button h-11 w-full rounded-full text-[14px] font-bold text-white background CTA (live draws CTA gradient, NOT AA #E0533A — native ported from code wins; keep code value per as-is parity) + secondary button min-h-9 text-[13px] font-bold text-[#963c14] (睇吓大家嘅意見 ›). AFTER SUBMIT (no Figma frame): switches to board showing Thanks card at top (rounded-[20px] border-[#ffd2b8] bg-[#ffeee5] p-4, title 多謝你的意見！ 17px/24 bold [another 17px in live code despite v2 rule], outcomes: added = 「{title}」已經放上榜，大家可以投票。; merged = 有人提過相似的意見，你的意見已歸入「{title}」，並多加一票。; held (or no wish) = 我哋收到喇。我哋睇過之後，就會放上榜畀大家投票。; button 再提一個意見 min-h-11 rounded-full bg-surface px-5 text-[14px] font-semibold text-orange-ink). Hero image in live is /proto/wishes-hero.png (1170×720 source rendered full-bleed -mx-4 w-[calc(100%+2rem)]) — use web public asset via native-assets, never Figma PNG.",
+      "source": "Read directly: /Users/blee/src/aimeee/apps/prototype/src/app/proto/wishes/page.tsx (lines 29-46, 54-105, 108-269, 271-286, 288-362, 365-481), wishes/_state.ts, apps/prototype/src/app/proto/layout.tsx:66-68, _components/global-tab-bar.tsx:31-128, globals.css:1052-1054, packages/api/src/modules/wishes.ts:1-35, packages/i18n/zh-HK/wishes.json; cross-checked against pixel measurements on feedback-*.png (3x).",
+      "needsOwnerDecision": false,
+      "nativeAction": "Keep live code values (you already codegen BAND/CTA from page.tsx). Reconcile two specific items with your port: (a) remove 'no bottom TabBar on Wishes' deviation — apply shared TabBarLogic (global bar IS rendered on /proto/wishes for family role by layout.tsx; active='home'); (b) keep your ledgered equal-width board filter chips choice for 320dp accessibility, noting live code actually uses fixed w-[90/98/130px] matching Figma x positions (so Figma and live AGREE on widths; live height h-9=36pt vs Figma drawn ~23pt). Bind Overview to 4 statuses with building conditional count>0 and HK-month updatedAt filter; vote = unlimited repeat votes (no un-vote) with local-only voted ids cleared on logout and order frozen from first vote.",
+      "relatedFigmaSlugs": [
+        "feedback-list-editable",
+        "feedback-list-add",
+        "feedback-list-improve",
+        "feedback-submit-editable"
+      ]
+    },
+    {
+      "id": "PO-040",
+      "routeOrFamily": "玩樂 standalone list retirement (/proto/play redirect vs /proto/play/activities and /proto/play/[id])",
+      "category": "navigation",
+      "figmaShows": "Figma v1-play (玩樂 list 402×874), v1-play-empty-state, v1-play-* filter sheets (年齡/分類/自選/地區) and Home 4:2931 original 10-tile set include a standalone 玩樂 module/list. (Also Home 4:2931 tile labels 资源/学校 in Simplified.)",
+      "productOrOwnerTruth": "Live apps/prototype/src/app/proto/play/page.tsx header comment quotes Agnes, 20 Dec 2026: 「唔再需要玩樂呢一個，如果有就撥落去活動」 — the standalone 玩樂 module/list is GONE; everything it listed is on 活動 at /proto/play/activities, and /proto/play redirects old links/bookmarks there. /proto/play/[id] detail pages STAY live ('玩樂活動詳情 — 1:924 contact-only and 3:4103 registerable, with 3:3257 報名截止 footer variant... Which one renders is decided by the listing, not by a URL flag'). Live /proto/play/activities comment: filter bar is 時間 / 分類 / 自選 / 排序 with time chips underneath and card date range + 報名截止 line; Figma 玩樂 filters lack 時間 and add 年齡/地區 dimensions not in that 4-filter bar.",
+      "source": "Direct read of apps/prototype/src/app/proto/play/page.tsx header comment; proto/play/[id]/page.tsx header comment; proto/play/activities/page.tsx header comment; live 169-route inventory.",
+      "needsOwnerDecision": false,
+      "nativeAction": "Do not build a separate standalone 玩樂 home/list destination. Redirect/handle old /proto/play entry to 活動 (/proto/play/activities) like live Capacitor; present play activity detail screens at /proto/play/[id] with server-driven footer variant (contact-only vs registerable vs 報名截止); use live /proto/play/activities 4-filter bar (時間/分類/自選/排序) rather than treating Figma 玩樂 age/district filters as canonical active filters. Route-map marks v1-play list frame status superseded-by-owner and maps filter overlays onto /proto/play/activities with notes.",
+      "relatedFigmaSlugs": [
+        "v1-play",
+        "v1-play-age-filter",
+        "v1-play-age-filter-1",
+        "v1-play-category-filter",
+        "v1-play-custom-filter",
+        "v1-play-district-filter",
+        "v1-play-activity-detail"
+      ]
+    },
+    {
+      "id": "PO-041",
+      "routeOrFamily": "Parenting yuer P-screens vs live Capacitor baby-log/mum-log/timeline structure (unified log kinds & unimplemented Figma-only features)",
+      "category": "mapping-hazard",
+      "figmaShows": "Figma 育兒模組 P01–P15 splits logging into separate full-page screens per kind: P03 飲奶記錄, P04 泵奶記錄, P05 媽媽產後記錄 (媽媽日常 with 泵奶/母乳庫存/惡露/心情), P06 惡露記錄 (lochia amount+colour + NHS link, no visible save CTA in screenshot), P07 母乳庫存 (冷藏/冰格 mL inventory + 記錄取用 stepper + 記錄BB飲奶), P08 BB日曆, P09 預約與疫苗 (覆診/疫苗/檢查 tabs), P10 成長地圖 winding path map, P11 第一次記錄, P12 每週一相 weekly photo reminder, P13 身體成長 curve chart page (體重/身長/頭圍), P14 健康記錄 (體溫/量度位置/症狀/藥物 form), P15 加固記錄 (食材/份量/進食情況 meal form).",
+      "productOrOwnerTruth": "OWNER RULING 2027-01-01 (All A, D11 A): Keep live Capacitor's consolidated baby-log screens + offline queue (parent /proto/parenting/baby-log 4 tiles feed/sleep/nappy/growth with TrackSheet sheets; carer BabyLogPanel 8 kinds on /proto/helper/log and /proto/nanny) backed by server baby-logs API with tap-time startedAt offline queueing and server-assigned carer name. OPTIONAL exposure of additional existing babyLogs LogKinds that server ALREADY accepts (pumping, temperature, medicine, symptom) is ALLOWED via additional sheet kinds on baby-log WITHOUT inventing new backend endpoints — only wire a kind after confirming server POST /baby-logs accepts its payload shape per packages/api/src/modules/babyLogs.ts / schema.gen.ts. Keep live chronological /proto/parenting/timeline layout (month-grouped memories with ages, no normative schedule targets) over Figma P10 winding path map. DEFER Figma-only P06 惡露 lochia tracker and P07 母乳庫存 mL cold-storage inventory: DO NOT build them in native until owner later approves backend data model, clinician-reviewed strings and save flow. Also defer standalone P13 clinical-style growth curve chart page (live growth sheet is source of truth; no percentile claims).",
+      "source": "Direct reads of packages/api/src/modules/babyLogs.ts & mumLog.ts, apps/prototype/src/app/proto/parenting/baby-log/{page.tsx,_track.ts,_sheet.tsx}, proto/_roles/baby-log.tsx, proto/helper/log/page.tsx, proto/nanny/page.tsx, proto/parenting/{page.tsx,mum-log/page.tsx,vaccines/page.tsx,timeline/page.tsx,milestones/page.tsx,pregcal/page.tsx,pregnancy/page.tsx,vomit/page.tsx,food/page.tsx} header comments, and decoded search across packages/i18n/zh-HK/*.json for 惡露/母乳庫存/冰格 (0 matches).",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build parent baby-log sheets + carer BabyLogPanel against existing server baby-logs API & offline outbox (as live Capacitor). Before exposing optional pump/temperature/medicine/symptom kinds in parent UI, verify server OpenAPI LogKind/payload fields for that kind and keep D3 fever red-flag safety card on temperature/medicine flows (i18n baby.json redFlag.fever). DO NOT create screens/routes in native for P06 惡露 or P07 母乳庫存 inventory (keep them unmapped/future-only; do not invent local-only fake persistence in production native).",
+      "relatedFigmaSlugs": [
+        "yuer-p03",
+        "yuer-p04",
+        "yuer-p05",
+        "yuer-p06",
+        "yuer-p07",
+        "yuer-p08",
+        "yuer-p09",
+        "yuer-p10",
+        "yuer-p11",
+        "yuer-p12",
+        "yuer-p13",
+        "yuer-p14",
+        "yuer-p15"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Live consolidated baby-log structure; defer Figma-only lochia & milk-stock screens (D11 A)"
+      }
+    },
+    {
+      "id": "PO-042",
+      "routeOrFamily": "AI 工具 hub (/proto/ai-tools) 2-card ruling & unshipped/orphaned tool prototypes",
+      "category": "navigation",
+      "figmaShows": "Figma 工具 page has 39 exported screens built on review site: bank-* (7), reward-* (10), yuer-reward-stars (1), yuer-bank-* 模擬小銀行 (7), yuer-pocket-* 零用錢原型 (11), and yuer-rolecard-* 人生角色卡 (3). Older Home carousel fixture also advertised 童夢繪成真 and 孩子升學履歷 Power CV.",
+      "productOrOwnerTruth": "Verified in live apps/prototype/src/app/proto/ai-tools/_data.ts (and hub page.tsx): AI_TOOLS array on /proto/ai-tools has EXACTLY TWO cards: { id:'rewards', href:'/proto/ai-tools/rewards' } (獎勵) and { id:'bank', href:'/proto/ai-tools/bank' } (模擬小銀行) — 獎勵 and 模擬小銀行 are Agnes's own cards (Agnes56, Agnes57). Comment records Agnes's 23 Dec 2026 ruling: 「工具嗰度 delete 童夢會成真同埋 cv 工具」 — 童夢繪成真 (CV/art story screens still exist in /proto/ai-tools/draw route directory) and 升學 AI 履歷王 (CV tool) were REMOVED from the tools menu; 童夢繪成真 screens stay in draw/ WITH NO LINK to them (orphaned route, reachable only by direct URL). 人生角色卡 (yuer-rolecard-12 picker 12款, yuer-rolecard-swap 設計人生角色卡, yuer-rolecard-saved 卡面已更新) has NO corresponding screen/route in live Capacitor (ai-tools dir contains only bank/, draw/, rewards/ + hub; 0 '角色卡' strings in zh-HK i18n; only unrelated me.fun.report.role HD label on talent poster). Live AI tools hub is drawn from frame 9:44307 (393×852 in Figma source, brand field + 2 white r32 cards with 80px art & 22/26 title + 14/18 body). Also v1 unbuilt canvas includes AI Artwork.png (2009×1069 board) — treat as non-page canvas object, not a route.",
+      "source": "Direct reads: apps/prototype/src/app/proto/ai-tools/_data.ts (AI_TOOLS + Agnes 23 Dec comment), proto/ai-tools/page.tsx comment, proto/ai-tools directory listing, decoded i18n search, live 169-route inventory.",
+      "needsOwnerDecision": false,
+      "nativeAction": "Build /proto/ai-tools hub with ONLY the 2 live cards (獎勵 -> /proto/ai-tools/rewards, 模擬小銀行 -> /proto/ai-tools/bank) using codegen icons/strings. Map Figma reward-* and 獎勵 overview onto rewards flow and all THREE bank/allowance prototypes (bank-*, 模擬小銀行 yuer-bank-*, 零用錢原型 yuer-pocket-*) onto the single live /proto/ai-tools/bank ledger route (see PO-013 for Figma internal model conflicts; follow live Capacitor pocketMoney logic and parent-confirmation rules). Do NOT put 童夢繪成真 or CV tool cards back on the hub; treat /proto/ai-tools/draw as live-unlinked legacy route (native parity scope decision can mirror live no-link behaviour). Leave yuer-rolecard-* frames with route=null in route-map (Figma-only unshipped prototype) and flag D2 人生角色 labelling boundary (PO-021) if owner ever schedules it.",
+      "relatedFigmaSlugs": [
+        "yuer-rolecard-12",
+        "yuer-rolecard-swap",
+        "yuer-rolecard-saved",
+        "bank-savings-goal",
+        "yuer-bank-01-balance",
+        "yuer-pocket-overview",
+        "reward-add-gift",
+        "yuer-reward-stars"
+      ]
+    },
+    {
+      "id": "PO-043",
+      "routeOrFamily": "/proto/courses 機構 district filter: central_western API code vs central_and_western group code",
+      "category": "mapping-hazard",
+      "figmaShows": "Figma district filter labels show 中西區 under 港島 (Hong Kong Island) group; label-only drawings do not reveal backend district code strings.",
+      "productOrOwnerTruth": "Live-web defect reported and verified by native (to-figmareader/003) and cross-checked in source: live GET /api/catalogue/organisations returns district='central_western' for 116 organisations (native grouped all 1,505 live rows on 2027-01-01), whereas apps/prototype/src/app/proto/schools/_data.ts:43 defines hk group codes as ['central_and_western', 'wan_chai', 'eastern', 'southern'] (line 43 verified directly by FigmaReader). Consequently live web orgChoices filter (group.codes.filter(orgDistricts.has)) silently omits all 116 Central & Western organisations from the 港島 region rail. Both codes have i18n labels (discover.district.central_western and .central_and_western), so labels are fine — only group code matching drops them.",
+      "source": "native bridge message to-figmareader/003 (live API 1,505-row grouping count = 116 central_western rows) + direct FigmaReader read of schools/_data.ts line 43.",
+      "needsOwnerDecision": false,
+      "nativeAction": "Native should KEEP its fix (region group accepts BOTH 'central_western' and 'central_and_western' so all 116 Central & Western organisations appear under 港島 / Hong Kong Island). Do NOT replicate the live-web silent omission in the name of 'Capacitor as-is' — dropping 116 valid catalogue rows due to a string key typo is an unintended defect, not intended product behaviour. Also log for upstream live-web fix on b760 (schools/_data.ts hk.codes add 'central_western' or unify codes + normalise API values; owner review needed on b760 side — FigmaReader does not edit aimeee).",
+      "relatedFigmaSlugs": [
+        "lion-03",
+        "lion-05"
+      ]
+    },
+    {
+      "id": "PO-044",
+      "routeOrFamily": "Task pack outcomesHeading badge & task refusal chip: conditional on server JSON (refines negative gate facts)",
+      "category": "commerce",
+      "figmaShows": "Old Figma task pack frames draw a 學習成果 outcome badge section (4 cards) and various child reaction / refusal closed-state chips.",
+      "productOrOwnerTruth": "Owner rulings combined (5 Dec #8 + PO-044 conditional pack fields + D5 All A ruling 2027-01-01): (1) Outcomes badge section (學習成果) renders IFF server pack.outcomesHeading is non-empty, with outcomes items from server — production L1 pack has outcomesHeadingZh absent so badge is hidden on L1, while packs publishing outcomesHeading (e.g. 36–48m dev pack) DO show it. (2) The interactive 孩子還不想做？ button-like chip is ALWAYS SHOWN on task cards (per D5 A overriding earlier chip-hide reading of pack-card-refusal-closed negative gate): gate pack-card-refusal-closed exists=false measured old Figma static closed element on L1 pack, not the live interactive chip. Its expanded body text is CONDITIONAL: first non-empty of [server task.refusal, workbook support hint], else fixed standard fallback line '唔想玩唔緊要，今日做到少少已經好棒，聽日再試都得。'. Never render Figma's invented task-specific refusal copy when server field is absent, and never fabricate task-specific copy for packs lacking refusal.",
+      "source": "native bridge message to-figmareader/004 (server JSON inspection on dev origin) + delivery-gate.json pack-detail / pack-task-cards facts & notes (measured against surviving L1 pack).",
+      "needsOwnerDecision": false,
+      "nativeAction": "Bind outcomes badge + outcome cards conditionally on non-empty server pack.outcomesHeading. Always render the '孩子還不想做？' chip (D5 A) and on expand show server task.refusal if non-empty, else workbook support hint if present, else standard fallback '唔想玩唔緊要，今日做到少少已經好棒，聽日再試都得。'. Bind reaction chips & responses from server task fields. Keep pack geometry gate tokens.",
+      "relatedFigmaSlugs": [
+        "home",
+        "list-020",
+        "task-03-day1-face",
+        "taskday2-child-reluctant"
+      ],
+      "ownerDecision": {
+        "decidedBy": "Bernard (owner)",
+        "decidedAt": "2027-01-01T01:32:57Z",
+        "choice": "A",
+        "verbatimReply": "All A",
+        "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md",
+        "summary": "Reconciled with D5: chip always visible; inner text conditional with standard fallback; outcomes badge conditional on server field."
+      }
+    }
+  ],
+  "ownerDecisionsLog": {
+    "decidedBy": "Bernard (owner)",
+    "decidedAt": "2027-01-01T01:32:57Z",
+    "verbatimReply": "All A",
+    "itemsDecidedOptionA": [
+      "PO-012",
+      "PO-013",
+      "PO-014",
+      "PO-015",
+      "PO-019",
+      "PO-021",
+      "PO-023",
+      "PO-027",
+      "PO-031",
+      "PO-035",
+      "PO-041"
+    ],
+    "reconciledAdditionalItem": "PO-044",
+    "resultingOpenNeedsOwnerDecisionCount": 0,
+    "sourceDocument": "/Users/blee/src/FigmaReader/OWNER-DECISIONS.md"
+  }
+}

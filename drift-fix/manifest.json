@@ -1,0 +1,182 @@
+[
+ {
+  "slug": "v1-chat-recommended-task-pack",
+  "title": "Chat-推薦任務包",
+  "source": "source/v1raw/chat-recommended-task-pack.png",
+  "css": [
+   390,
+   1243
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-school-detail",
+  "title": "学校详情",
+  "source": "source/v1raw/school-detail.png",
+  "css": [
+   390,
+   2413
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-competition-detail-open",
+  "title": "比赛详情-報名中",
+  "source": "source/v1raw/competition-detail-open.png",
+  "css": [
+   402,
+   2796
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v73-competition2-03",
+  "title": "比赛详情-報名中（最初版）",
+  "source": "source/v1raw73/v73-competition2-03.png",
+  "css": [
+   402,
+   2796
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v73-competition2-02",
+  "title": "比赛详情-已結束（最初版）",
+  "source": "source/v1raw73/v73-competition2-02.png",
+  "css": [
+   402,
+   2714
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-home",
+  "title": "首页",
+  "source": "source/v1raw/home.png",
+  "css": [
+   390,
+   844
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-invite-1",
+  "title": "邀請-1",
+  "source": "source/v1raw/invite-1.png",
+  "css": [
+   402,
+   874
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-favourites-expired",
+  "title": "我的收藏-內容失效狀態",
+  "source": "source/v1raw/favourites-expired.png",
+  "css": [
+   390,
+   1558
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "lion-06",
+  "title": "機構詳情 - 樂活獅子會",
+  "source": "source/lion/lion-06-org-detail-lionsclub.png",
+  "css": [
+   390,
+   1428
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v73-competition2-13",
+  "title": "分享-比賽（最初版）",
+  "source": "source/v1raw73/v73-competition2-13.png",
+  "css": [
+   402,
+   874
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v73-mine-04",
+  "title": "我嘅 04",
+  "source": "source/v1raw73/v73-mine-04.png",
+  "css": [
+   402,
+   874
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-my-competition-all",
+  "title": "我的比賽-全部",
+  "source": "source/v1raw/my-competition-all.png",
+  "css": [
+   390,
+   848
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-competition-detail-closed",
+  "title": "比赛详情-已結束",
+  "source": "source/v1raw/competition-detail-closed.png",
+  "css": [
+   402,
+   2714
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-chat-answer-ready",
+  "title": "Chat-答案已生成",
+  "source": "source/v1raw/chat-answer-ready.png",
+  "css": [
+   390,
+   928
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-chat-like-feedback",
+  "title": "Chat-點贊反饋",
+  "source": "source/v1raw/chat-like-feedback.png",
+  "css": [
+   390,
+   928
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v1-chat-dislike-feedback",
+  "title": "Chat-點踩反饋",
+  "source": "source/v1raw/chat-dislike-feedback.png",
+  "css": [
+   390,
+   928
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "v73-competition-01",
+  "title": "我的比賽-全部（最初版）",
+  "source": "source/v1raw73/v73-competition-01.png",
+  "css": [
+   390,
+   848
+  ],
+  "scale": 4
+ },
+ {
+  "slug": "lion-09",
+  "title": "機構詳情 - 新時代獅子會",
+  "source": "source/lion/lion-09-org-detail-lionshk.png",
+  "css": [
+   390,
+   1428
+  ],
+  "scale": 4
+ }
+]

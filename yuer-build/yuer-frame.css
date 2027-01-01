@@ -1,0 +1,87 @@
+/* Unified phone framing for 育兒模組 (yuer-*) screens inside a 390 × 844 viewport.
+   Fixed gradient header below the Dynamic Island (island at screen y = 12..44 px),
+   fixed bottom tab bar above the home indicator, and non-bouncing scroll body.
+   Linked last in each yuer-*.html page. */
+
+html, body {
+  background: #FFF9F5;
+  overscroll-behavior: none;
+}
+
+body .yuer {
+  border-radius: 0;
+  overflow: visible;
+  margin: 0;
+}
+
+body .yuer .yuer-topbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 124px;
+  border-radius: 0 0 var(--radius-head, 20px) var(--radius-head, 20px);
+  background: linear-gradient(90deg, #FE884A 0%, #FE6666 50%, #895AB7 100%);
+  z-index: 80;
+  overflow: hidden;
+}
+
+body .yuer .yuer-topbar--light {
+  background: linear-gradient(180deg, #FEE2D4 0%, #FDE8E0 100%);
+}
+
+body .yuer .yuer-topbar > * {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+body .yuer .yuer-botbar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 88px;
+  background: #FFFFFF;
+  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.05);
+  z-index: 80;
+}
+
+body .yuer .yuer-botbar > * {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+body .yuer .yuer-botbar .ybb-dog {
+  left: 50%;
+  top: -12px;
+  width: 61px;
+  height: 51.5px;
+  margin-left: -30.5px;
+}
+
+body .yuer .yuer-botbar .ybb-ic {
+  top: 18px;
+  width: 28px;
+  height: 28px;
+}
+
+body .yuer .yuer-botbar .ybb-lbl {
+  top: 54px;
+  width: 40px;
+  font-size: 10px;
+  line-height: 12px;
+  text-align: center;
+  color: #6F87A4;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+body .yuer .yuer-botbar .ybb-home {
+  left: 50%;
+  bottom: 5px;
+  width: 120px;
+  height: 5px;
+  margin-left: -60px;
+  border-radius: 3px;
+  background: #1B1B1D;
+}

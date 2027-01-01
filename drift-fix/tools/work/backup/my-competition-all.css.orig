@@ -1,0 +1,199 @@
+/* ============================================================================
+   v1-my-competition-all - screen styles, re-measured from the 4x Figma export
+   (source/v1raw/screens/v1-my-competition-all.png).
+   ========================================================================== */
+
+.v1-my-competition-all {
+  background: #fff8f4;
+  color: #000;
+  font-family: "Noto Sans TC Latin", "Noto Sans TC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.v1-my-competition-all p { margin: 0; padding: 0; line-height: 1; }
+
+/* --------------------------------------------------------------- header */
+
+.v1-my-competition-all .head {
+  left: 0; top: 0;
+  width: 390px; height: 140px;
+  background-image: url("my-competition-all-headgrad.png");
+  background-repeat: no-repeat;
+  background-position: left top;
+  background-size: 390px 140px;
+  z-index: 1;
+}
+.v1-my-competition-all .sheet {
+  left: 0; top: 114.25px;
+  width: 390px; height: 733.75px;
+  background: #fff8f4;
+  border-radius: 26px 26px 0 0;
+  z-index: 2;
+}
+.v1-my-competition-all .status {
+  left: 279px; top: 20px;
+  width: 78px; height: 18px;
+  z-index: 6;
+}
+.v1-my-competition-all .back {
+  left: 19.5px; top: 64.25px;
+  width: 38.5px; height: 38.5px;
+  border-radius: 50%;
+  background: #fff;
+  z-index: 5;
+}
+.v1-my-competition-all .back svg {
+  left: 13.9px; top: 11.35px;
+  width: 10px; height: 15px;
+}
+.v1-my-competition-all .page-title {
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+  z-index: 5;
+}
+
+/* ----------------------------------------------------------------- tabs */
+
+.v1-my-competition-all .tab {
+  top: 140.5px;
+  font-weight: 700;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 4;
+}
+.v1-my-competition-all .tab--on { color: #ff884a; }
+.v1-my-competition-all .underline {
+  top: 169.5px;
+  height: 2px;
+  background: #ff884a;
+  border-radius: 1px;
+  z-index: 4;
+}
+.v1-my-competition-all .divider {
+  left: 23.25px; top: 171px;
+  width: 343.25px; height: 1px;
+  background: #e3ebf4;
+  z-index: 3;
+}
+
+/* ---------------------------------------------------------------- cards */
+
+.v1-my-competition-all .card {
+  left: 23.25px;
+  width: 343.5px;
+  background: #fff;
+  border: 1px solid #ffe7df;
+  border-radius: 16px;
+  z-index: 3;
+}
+.v1-my-competition-all .c-photo {
+  width: 78px; height: 78px;
+  border-radius: 12px;
+  object-fit: cover;
+  z-index: 4;
+}
+.v1-my-competition-all .c-badge {
+  border-radius: 11.25px;
+  z-index: 4;
+}
+.v1-my-competition-all .c-badge-t {
+  width: 100%;
+  text-align: center;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+}
+.v1-my-competition-all .pin {
+  width: 16px; height: 16px;
+  z-index: 4;
+}
+.v1-my-competition-all .c-btn {
+  border-radius: 19.375px;
+  background: #f3f7fc;
+  z-index: 4;
+}
+.v1-my-competition-all .c-btn--orange {
+  background: linear-gradient(90deg, #ff6d60 0%, #ff884a 100%);
+}
+.v1-my-competition-all .c-btn-t {
+  width: 100%;
+  text-align: center;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+.v1-my-competition-all .homebar {
+  left: 127px; top: 835px;
+  width: 135px; height: 4.75px;
+  border-radius: 2.4px;
+  background: #000;
+  z-index: 8;
+}
+.v1-my-competition-all .lat { font-family: Poppins, sans-serif; position: static; }
+
+/* ------------------------------------------------------- per element */
+.v1-my-competition-all .time { left: 64.65px; top: 14.20px; font-size:14.66px; font-weight:500; letter-spacing:0.412px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .page-title { left: 73.80px; top: 72.05px; font-size: 21.21px; font-weight:700; letter-spacing:0; font-family:"Noto Sans TC", sans-serif; color:#ffffff; }
+.v1-my-competition-all .tab--1.tab--on { left: 30.65px; top: 140.15px; font-size:15.69px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#ff884a; }
+.v1-my-competition-all .tab--2 { left: 86.60px; top: 140.70px; font-size:15.25px; font-weight:700; letter-spacing:0.191px; font-family:"Noto Sans TC", sans-serif; color:#6f87a4; }
+.v1-my-competition-all .tab--3 { left: 156.60px; top: 140.45px; font-size:15.58px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#6f87a4; }
+.v1-my-competition-all .tab--4 { left: 226.35px; top: 140.40px; font-size:15.75px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#6f87a4; }
+.v1-my-competition-all .tab--5 { left: 297.55px; top: 141.10px; font-size:15.09px; font-weight:700; letter-spacing:0.325px; font-family:"Noto Sans TC", sans-serif; color:#6f87a4; }
+.v1-my-competition-all .underline { left:23.25px; width:47.25px; }
+.v1-my-competition-all .card--1 { top:187px; height:262px; }
+.v1-my-competition-all .c-badge.c-badge--coral.c-badge--1 { left:274.5px; top:17.5px; width:48.5px; height:22.5px; background:#ff6666; }
+.v1-my-competition-all .c-badge-t--1 { left: -0.35px; top: 6.35px; font-size:10.89px; font-weight:400; letter-spacing:0.115px; font-family:"Noto Sans TC", sans-serif; color:#ffffff; }
+.v1-my-competition-all .c-order--1 { left: 18.15px; top: 23.50px; font-size:11.73px; font-weight:400; letter-spacing:0.086px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-photo.c-photo--1 { left:18.25px; top:52.5px; width:78px; height:78px; }
+.v1-my-competition-all .c-title--1 { left: 108.95px; top: 55.75px; font-size:15.29px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .pin.pin--1 { left:109.5px; top:82.5px; width:16px; height:17.5px; }
+.v1-my-competition-all .c-loc--1 { left: 130.25px; top: 83.75px; font-size:13.99px; font-weight:400; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-item--1-1 { left: 107.35px; top: 111.85px; font-size:13.17px; font-weight:400; letter-spacing:0.792px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-qty--1-1 { left: 230.15px; top: 109.35px; font-size:15.06px; font-weight:400; letter-spacing:0.312px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-price--1-1 { left: 239.15px; width:82.75px; text-align:right; top: 112.55px; font-size:13.17px; font-weight:700; letter-spacing:0.106px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .c-item--1-2 { left: 107.90px; top: 137.70px; font-size:14.07px; font-weight:400; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-qty--1-2 { left: 243.60px; top: 137.35px; font-size:14.2px; font-weight:400; letter-spacing:0.768px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-price--1-2 { left: 239.05px; width:82.75px; text-align:right; top: 139.15px; font-size:13.45px; font-weight:700; letter-spacing:0.0px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .c-count--1 { left: 220.25px; top: 172.85px; font-size:11.59px; font-weight:400; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#999999; }
+.v1-my-competition-all .c-total--1 { left: 239.80px; width:82.75px; text-align:right; top: 170.85px; font-size:17.08px; font-weight:700; letter-spacing:0.0px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .c-btn.c-btn--1-1 { left:141.5px; top:201.75px; width:87.2px; height:38.75px; }
+.v1-my-competition-all .c-btn-t--1-1 { top:12.25px; font-size:13.5px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#486281; }
+.v1-my-competition-all .c-btn.c-btn--1-2 { left:239.25px; top:201.75px; width:83.3px; height:38.75px; }
+.v1-my-competition-all .c-btn-t--1-2 { top:12.25px; font-size:12.82px; font-weight:700; letter-spacing:1.179px; font-family:"Noto Sans TC", sans-serif; color:#ff8647; }
+.v1-my-competition-all .card--2 { top:464.5px; height:186.5px; }
+.v1-my-competition-all .c-badge.c-badge--grey.c-badge--2 { left:274.5px; top:17.5px; width:48.5px; height:22.5px; background:#f3f7fc; }
+.v1-my-competition-all .c-badge-t--2 { left: -0.30px; top: 6.40px; font-size:10.44px; font-weight:400; letter-spacing:0.221px; font-family:"Noto Sans TC", sans-serif; color:#6f87a4; }
+.v1-my-competition-all .c-order--2 { left: 18.40px; top: 23.50px; font-size:11.73px; font-weight:400; letter-spacing:0.074px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-photo.c-photo--2 { left:18.25px; top:52.5px; width:78px; height:78px; }
+.v1-my-competition-all .c-title--2 { left: 108.95px; top: 55.80px; font-size:15.29px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .pin.pin--2 { left:109.5px; top:82.5px; width:16px; height:17.5px; }
+.v1-my-competition-all .c-loc--2 { left: 130.25px; top: 83.70px; font-size:13.99px; font-weight:400; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-item--2-1 { left: 107.95px; top: 111.80px; font-size:13.23px; font-weight:400; letter-spacing:0.678px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-qty--2-1 { left: 243.50px; top: 110.20px; font-size:14.5px; font-weight:400; letter-spacing:0.461px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-price--2-1 { left: 239.05px; width:82.75px; text-align:right; top: 112.80px; font-size:13.45px; font-weight:700; letter-spacing:0.0px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .c-count--2 { left: 223.25px; top: 147.30px; font-size:11.44px; font-weight:400; letter-spacing:0.123px; font-family:"Noto Sans TC", sans-serif; color:#999999; }
+.v1-my-competition-all .c-total--2 { left: 239.80px; width:82.75px; text-align:right; top: 145.35px; font-size:17.08px; font-weight:700; letter-spacing:0.0px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .card--3 { top:666.5px; height:181.5px; }
+.v1-my-competition-all .c-badge.c-badge--coral.c-badge--3 { left:274.5px; top:17.5px; width:48.5px; height:22.5px; background:#ff6666; }
+.v1-my-competition-all .c-badge-t--3 { left: -0.35px; top: 6.45px; font-size:10.56px; font-weight:400; letter-spacing:0.462px; font-family:"Noto Sans TC", sans-serif; color:#ffffff; }
+.v1-my-competition-all .c-order--3 { left: 18.45px; top: 23.85px; font-size:11.38px; font-weight:400; letter-spacing:0.291px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-photo.c-photo--3 { left:18.25px; top:52.5px; width:78px; height:78px; }
+.v1-my-competition-all .c-title--3 { left: 108.95px; top: 55.60px; font-size:15.29px; font-weight:700; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .pin.pin--3 { left:109.5px; top:82.5px; width:16px; height:17.5px; }
+.v1-my-competition-all .c-loc--3 { left: 130.25px; top: 83.70px; font-size:13.99px; font-weight:400; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-item--3-1 { left: 107.35px; top: 111.75px; font-size:13.17px; font-weight:400; letter-spacing:0.792px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-qty--3-1 { left: 230.15px; top: 109.35px; font-size:15.06px; font-weight:400; letter-spacing:0.312px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-price--3-1 { left: 239.15px; width:82.75px; text-align:right; top: 112.60px; font-size:13.17px; font-weight:700; letter-spacing:0.106px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .c-item--3-2 { left: 107.90px; top: 137.70px; font-size:14.07px; font-weight:400; letter-spacing:0.0px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-qty--3-2 { left: 243.60px; top: 137.35px; font-size:14.2px; font-weight:400; letter-spacing:0.768px; font-family:"Noto Sans TC", sans-serif; color:#888888; }
+.v1-my-competition-all .c-price--3-2 { left: 239.05px; width:82.75px; text-align:right; top: 139.15px; font-size:13.45px; font-weight:700; letter-spacing:0.0px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+.v1-my-competition-all .c-count--3 { left: 219.45px; top: 168.40px; font-size:11.88px; font-weight:400; letter-spacing:0.133px; font-family:"Noto Sans TC", sans-serif; color:#999999; }
+.v1-my-competition-all .c-total--3 { left: 239.80px; width:82.75px; text-align:right; top: 170.45px; font-size:17.08px; font-weight:700; letter-spacing:0.0px; font-family:Poppins, "Noto Sans TC", sans-serif; color:#000000; }
+
+
+/* measured: the 4x export downsampled with LANCZOS sharpens glyph
+   edges while Chrome's 2x raster is softer; a 0.2 px stem shadow restores
+   the coverage (A/B measured on this screen). */
+.v1 * { text-shadow: 0 0 0.2px currentColor; }

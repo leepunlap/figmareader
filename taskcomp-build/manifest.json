@@ -1,0 +1,46 @@
+[
+ {
+  "slug": "taskday2-child-reluctant",
+  "file": "taskday2-child-reluctant.png",
+  "title": "Day 1 · 任務 2 · 孩子還不想做",
+  "css": [
+   318,
+   30
+  ],
+  "scale": 4,
+  "dir": "source/tasks-components-20261231"
+ },
+ {
+  "slug": "taskstep1-response",
+  "file": "taskstep1-response.png",
+  "title": "Day 1 · 步驟 1 · 反應與回應",
+  "css": [
+   318,
+   112
+  ],
+  "scale": 4,
+  "dir": "source/tasks-components-20261231"
+ },
+ {
+  "slug": "taskstep2-response",
+  "file": "taskstep2-response.png",
+  "title": "Day 1 · 步驟 2 · 反應與回應",
+  "css": [
+   318,
+   112
+  ],
+  "scale": 4,
+  "dir": "source/tasks-components-20261231"
+ },
+ {
+  "slug": "taskstep3-response",
+  "file": "taskstep3-response.png",
+  "title": "Day 1 · 步驟 3 · 反應與回應",
+  "css": [
+   318,
+   112
+  ],
+  "scale": 4,
+  "dir": "source/tasks-components-20261231"
+ }
+]

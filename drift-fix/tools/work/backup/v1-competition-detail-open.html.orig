@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=402, initial-scale=1">
+<title>活動 · 比賽詳情 · 報名中</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles-v1.css">
+<link rel="stylesheet" href="assets/v1/noto-latin.css">
+<link rel="stylesheet" href="assets/v1/competition-detail-open.css">
+<link rel="stylesheet" href="assets/v1/competition-detail-open-fonts.css">
+</head>
+<body>
+<div class="v1 v1--cdo" style="width:402px;height:2796px">
+  <!-- hero ------------------------------------------------------------ -->
+  <div class="cdo__hero"><img src="assets/v1/competition-detail-open-hero.png" alt="比賽場地"></div>
+  <div class="cdo__statusicons"><img src="assets/v1/competition-detail-open-statusicons.png" alt=""></div>
+  <div class="cdo__round cdo__round--back"><img src="assets/v1/competition-detail-open-back.png" alt="返回"></div>
+  <div class="cdo__round cdo__round--star"><img src="assets/v1/competition-detail-open-star.png" alt="收藏"></div>
+  <div class="cdo__round cdo__round--share"><img src="assets/v1/competition-detail-open-share.png" alt="分享"></div>
+
+  <!-- gradient header ---------------------------------------------------- -->
+  <div class="cdo__grad"></div>
+  <svg class="cdo__clock cdo__clock--1" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.4" stroke-width="2"/><path d="M10 4.6V10l3.5 3.3" stroke-width="2" stroke-linecap="round"/></svg>
+  <svg class="cdo__clock cdo__clock--2" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.4" stroke-width="2"/><path d="M10 4.6V10l3.5 3.3" stroke-width="2" stroke-linecap="round"/></svg>
+  <svg class="cdo__pin" viewBox="0 0 18 21"><path d="M9 20.2s7-6.3 7-11.6A7 7 0 1 0 2 8.6c0 5.3 7 11.6 7 11.6Z" stroke-width="1.9" stroke-linejoin="round"/><circle cx="9" cy="8.5" r="2.5" stroke-width="1.7"/></svg>
+  <div class="cdo__map"><img src="assets/v1/competition-detail-open-map.png" alt=""></div>
+  <div class="cdo__tabunderline"></div>
+  <div class="cdo__divider"></div>
+
+  <!-- card 1 : 比賽介紹 --------------------------------------------------- -->
+  <article class="cdo__card cdo__card--1">
+    <div class="cdo__pill cdo__pill--1"></div>
+    <div class="cdo__pill cdo__pill--2"></div>
+    <div class="cdo__pill cdo__pill--3"></div>
+    <div class="cdo__pill cdo__pill--4"></div>
+    <div class="cdo__pill cdo__pill--5"></div>
+    <div class="cdo__poster"><img src="assets/v1/competition-detail-open-poster.png" alt="宣傳海報"></div>
+  </article>
+
+  <!-- card 2 : 獎項設置 ---------------------------------------------------- -->
+  <article class="cdo__card cdo__card--2">
+    <div class="cdo__badge"></div>
+  </article>
+
+  <!-- card 3 : 收費 -------------------------------------------------------- -->
+  <article class="cdo__card cdo__card--3"></article>
+
+  <!-- card 4 : 日程表 ------------------------------------------------------ -->
+  <article class="cdo__card cdo__card--4"></article>
+
+  <!-- card 5 : 參加須知 ---------------------------------------------------- -->
+  <article class="cdo__card cdo__card--5"></article>
+
+  <!-- card 6 : 主辦方 ------------------------------------------------------ -->
+  <article class="cdo__card cdo__card--6">
+    <div class="cdo__org cdo__org--1"><img src="assets/v1/competition-detail-open-org1.png" alt="主辦方"></div>
+    <div class="cdo__org cdo__org--2"><img src="assets/v1/competition-detail-open-org2.png" alt="主辦方"></div>
+    <span class="cdo__soc cdo__soc--fb1"><svg width="19.75" height="19.75" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1877f2"/><path d="M11.6 19v-7.2h2.5l.4-2.9h-2.9V7.1c0-.85.24-1.42 1.46-1.42h1.56V3.1A21 21 0 0 0 12.4 3C10.2 3 8.7 4.3 8.7 6.7v2.2H6.2v2.9h2.5v7.2z" fill="#fff"/></svg></span>
+    <span class="cdo__soc cdo__soc--ig1"><svg width="19.75" height="19.75" viewBox="0 0 20 20"><defs><linearGradient id="cdig1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffdc7c"/><stop offset=".35" stop-color="#ff5f6d"/><stop offset=".7" stop-color="#c531a5"/><stop offset="1" stop-color="#7b3ff2"/></linearGradient></defs><rect x="0" y="0" width="20" height="20" rx="5.5" fill="url(#cdig1)"/><rect x="4.2" y="4.2" width="11.6" height="11.6" rx="3.6" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="10" cy="10" r="2.9" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="14.2" cy="5.9" r="1.1" fill="#fff"/></svg></span>
+    <span class="cdo__soc cdo__soc--gl1"><svg width="18.25" height="18.25" viewBox="0 0 18.25 18.25" fill="none" stroke="#8a94a6" stroke-width="1.1"><circle cx="9.125" cy="9.125" r="8.4"/><ellipse cx="9.125" cy="9.125" rx="3.9" ry="8.4"/><path d="M.9 6.3h16.45M.9 11.95h16.45"/></svg></span>
+    <span class="cdo__soc cdo__soc--fb2"><svg width="19.75" height="19.75" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#1877f2"/><path d="M11.6 19v-7.2h2.5l.4-2.9h-2.9V7.1c0-.85.24-1.42 1.46-1.42h1.56V3.1A21 21 0 0 0 12.4 3C10.2 3 8.7 4.3 8.7 6.7v2.2H6.2v2.9h2.5v7.2z" fill="#fff"/></svg></span>
+    <span class="cdo__soc cdo__soc--ig2"><svg width="19.75" height="19.75" viewBox="0 0 20 20"><defs><linearGradient id="cdig2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffdc7c"/><stop offset=".35" stop-color="#ff5f6d"/><stop offset=".7" stop-color="#c531a5"/><stop offset="1" stop-color="#7b3ff2"/></linearGradient></defs><rect x="0" y="0" width="20" height="20" rx="5.5" fill="url(#cdig2)"/><rect x="4.2" y="4.2" width="11.6" height="11.6" rx="3.6" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="10" cy="10" r="2.9" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="14.2" cy="5.9" r="1.1" fill="#fff"/></svg></span>
+    <span class="cdo__soc cdo__soc--gl2"><svg width="18.25" height="18.25" viewBox="0 0 18.25 18.25" fill="none" stroke="#8a94a6" stroke-width="1.1"><circle cx="9.125" cy="9.125" r="8.4"/><ellipse cx="9.125" cy="9.125" rx="3.9" ry="8.4"/><path d="M.9 6.3h16.45M.9 11.95h16.45"/></svg></span>
+  </article>
+
+  <!-- card 7 : 嘉賓 -------------------------------------------------------- -->
+  <article class="cdo__card cdo__card--7">
+    <svg class="cdo__chev" viewBox="0 0 12 12" fill="none" stroke="#6f87a4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2.5 8.5 6 4 9.5"/></svg>
+  </article>
+
+  <!-- bottom bar ----------------------------------------------------------- -->
+  <div class="cdo__bottom"><img src="assets/v1/competition-detail-open-bottom.png" alt=""></div>
+  <div class="cdo__homebar"></div>
+
+  <p class="cdo__t" style="left:52px;top:20px;font-size:15.5px;color:#111111;">9:41</p>
+  <p class="cdo__t" style="left:244px;top:2724px;font-size:18.4px;color:#ffffff;z-index:21;">報名</p>
+  <p class="cdo__t" style="left:28px;top:2746px;font-size:13.2px;color:#111111;z-index:21;">致電</p>
+  <p class="cdo__t" style="left:74px;top:2746px;font-size:12.2px;color:#111111;z-index:21;">WhatsApp</p>
+
+  <p class="cdo__t" style="left:303.8px;top:78.08px;font-size:20.41px;color:#000000">★</p>
+  <p class="cdo__t" style="left:20.13px;top:248.4px;font-size:22.01px;font-weight:600;color:#ffffff">中國語文菁英計劃</p>
+  <p class="cdo__t" style="left:20.56px;top:309.78px;font-size:18.88px;font-weight:600;color:#ffffff">①</p>
+  <p class="cdo__t" style="left:43.09px;top:310.97px;font-size:14.87px;color:#ffffff">比賽：4月25日08：00－4月30日22：00</p>
+  <p class="cdo__t" style="left:17.31px;top:342.68px;font-size:23.38px;font-weight:600;color:#ffffff">◎</p>
+  <p class="cdo__t" style="left:33.43px;top:340.87px;font-size:14.35px;font-weight:600;color:#ffffff">） 香港薄扶林道102號</p>
+  <p class="cdo__t" style="left:43.84px;top:362.82px;font-size:14.09px;color:#ffffff">North Point，步行約8分鐘</p>
+  <p class="cdo__t" style="left:27.37px;top:419.24px;font-size:16.19px;font-weight:600;color:#6f87a4">比賽介紹</p>
+  <p class="cdo__t" style="left:115.94px;top:419.21px;font-size:16.07px;font-weight:600;color:#6f87a4">奖项设置</p>
+  <p class="cdo__t" style="left:203.44px;top:419.25px;font-size:16.23px;font-weight:600;color:#ff884a">收費</p>
+  <p class="cdo__t" style="left:259.94px;top:419.2px;font-size:15.98px;font-weight:600;color:#6f87a4">參加須知</p>
+  <p class="cdo__t" style="left:347.95px;top:419.21px;font-size:16.03px;font-weight:600;color:#6f87a4">主辦方</p>
+  <p class="cdo__t" style="left:39.23px;top:486.14px;font-size:18.19px;font-weight:600;color:#000000">比賽介紹</p>
+  <p class="cdo__t" style="left:40.01px;top:520.8px;font-size:14px;font-weight:600;color:#000000">活動內容</p>
+  <p class="cdo__t" style="left:39.82px;top:543.01px;font-size:14px;color:#000000">手捏創作班（1.5小時）：使用泥版、手揑、黏貼的</p>
+  <p class="cdo__t" style="left:40.08px;top:560.8px;font-size:14px;color:#000000">技巧造出不同造型的作品。初學者一般可造出動物或</p>
+  <p class="cdo__t" style="left:40.06px;top:579.49px;font-size:14px;color:#000000">卡通造型的水杯、飯碗、小碟等。</p>
+  <p class="cdo__t" style="left:40.07px;top:596.88px;font-size:14px;color:#000000">釉下彩繪班（1.5小時）：使用釉下彩在已成形的作</p>
+  <p class="cdo__t" style="left:40.05px;top:615.46px;font-size:14px;font-weight:600;color:#000000">品上繪圖、設計上色。</p>
+  <p class="cdo__t" style="left:39.97px;top:633.06px;font-size:14px;word-spacing:1.75px;color:#000000">拉坯班 （1.5小時）： 適合 9 歲或以上兒童，學習</p>
+  <p class="cdo__t" style="left:39.88px;top:651.01px;font-size:14px;color:#000000">手腳並用地使用拉坯機製作出圓形、工製的陶藝品。</p>
+  <p class="cdo__t" style="left:39.73px;top:668.97px;font-size:14px;word-spacing:0.5px;color:#000000">修坯課（1.5小時）： 適合 9 歲或以上兒童，學習在</p>
+  <p class="cdo__t" style="left:40.02px;top:686.75px;font-size:14px;font-weight:600;color:#000000">拉坯機上為陶器修整底部的足圈、外型。</p>
+  <p class="cdo__t" style="left:47.86px;top:714.85px;font-size:14.24px;font-weight:600;color:#ff884a">0-1歲</p>
+  <p class="cdo__t" style="left:104.08px;top:714.81px;font-size:14.05px;font-weight:600;color:#ff884a">農曆新年</p>
+  <p class="cdo__t" style="left:180.08px;top:714.82px;font-size:14.08px;font-weight:600;color:#ff884a">美術</p>
+  <p class="cdo__t" style="left:227.44px;top:715.86px;font-size:19.29px;color:#ff884a">油畫書法</p>
+  <p class="cdo__t" style="left:39.87px;top:1233.62px;font-size:18.11px;font-weight:600;color:#000000">奖项设置</p>
+  <p class="cdo__t" style="left:47.76px;top:1270.83px;font-size:14px;font-weight:600;color:#ff884a">提供獎金</p>
+  <p class="cdo__t" style="left:39.84px;top:1305.76px;font-size:14px;font-weight:600;color:#000000">特等獎（1名）</p>
+  <p class="cdo__t" style="left:40.25px;top:1327.94px;font-size:14px;color:#000000">1.　進行跨學科主題學習、STEAM主題活動，發展</p>
+  <p class="cdo__t" style="left:39.91px;top:1345.62px;font-size:14px;font-weight:600;color:#000000">共通能力。</p>
+  <p class="cdo__t" style="left:40.42px;top:1361.9px;font-size:14px;color:#000000">2.　照顧學習多樣性，按學生學習能力進行分組教學</p>
+  <p class="cdo__t" style="left:40.09px;top:1379.74px;font-size:14px;color:#000000">及提供分層學習材料及教學策略。</p>
+  <p class="cdo__t" style="left:40.01px;top:1411.81px;font-size:14px;font-weight:600;color:#000000">一等獎（3名）</p>
+  <p class="cdo__t" style="left:40.25px;top:1433.94px;font-size:14px;color:#000000">1.　進行跨學科主題學習、STEAM主題活動，發展</p>
+  <p class="cdo__t" style="left:39.91px;top:1451.62px;font-size:14px;font-weight:600;color:#000000">共通能力。</p>
+  <p class="cdo__t" style="left:40.42px;top:1467.9px;font-size:14px;color:#000000">2.　照顧學習多樣性，按學生學習能力進行分組教學</p>
+  <p class="cdo__t" style="left:40.09px;top:1484.74px;font-size:14px;color:#000000">及提供分層學習材料及教學策略。</p>
+  <p class="cdo__t" style="left:39.83px;top:1517.83px;font-size:14px;font-weight:600;color:#000000">優秀獎</p>
+  <p class="cdo__t" style="left:40.23px;top:1538.0px;font-size:14px;color:#000000">1.　個別及小組支援訓練。</p>
+  <p class="cdo__t" style="left:66.46px;top:1556.8px;font-size:14px;color:#000000">「及早識別和輔導有學習困難的小一學生」計</p>
+  <p class="cdo__t" style="left:40.42px;top:1560.9px;font-size:14px;color:#000000">2.</p>
+  <p class="cdo__t" style="left:39.81px;top:1575.75px;font-size:14px;color:#000000">劃，安排小一及小二中英數強化小組。</p>
+  <p class="cdo__t" style="left:39.33px;top:1647.66px;font-size:18.32px;font-weight:600;color:#000000">收費</p>
+  <p class="cdo__t" style="left:40.12px;top:1682.8px;font-size:14px;font-weight:600;color:#000000">學習和教學策略</p>
+  <p class="cdo__t" style="left:40.25px;top:1704.94px;font-size:14px;color:#000000">1.　進行跨學科主題學習、STEAM主題活動，發展</p>
+  <p class="cdo__t" style="left:39.91px;top:1722.62px;font-size:14px;font-weight:600;color:#000000">共通能力。</p>
+  <p class="cdo__t" style="left:40.42px;top:1738.9px;font-size:14px;color:#000000">2.　照顧學習多樣性，按學生學習能力進行分組教學</p>
+  <p class="cdo__t" style="left:40.09px;top:1755.74px;font-size:14px;color:#000000">及提供分層學習材料及教學策略。</p>
+  <p class="cdo__t" style="left:39.9px;top:1788.8px;font-size:14px;font-weight:600;color:#000000">全校參與模式融合教育</p>
+  <p class="cdo__t" style="left:66.55px;top:1810.71px;font-size:14px;color:#000000">個別及小組支援訓練。</p>
+  <p class="cdo__t" style="left:40.25px;top:1813.94px;font-size:14px;color:#000000">1.</p>
+  <p class="cdo__t" style="left:66.46px;top:1827.8px;font-size:14px;color:#000000">「及早識別和輔導有學習困難的小一學生」計</p>
+  <p class="cdo__t" style="left:40.42px;top:1831.9px;font-size:14px;color:#000000">2.</p>
+  <p class="cdo__t" style="left:39.81px;top:1846.75px;font-size:14px;color:#000000">劃，安排小一及小二中英數強化小組。</p>
+  <p class="cdo__t" style="left:39.48px;top:1921.63px;font-size:18.16px;font-weight:600;color:#000000">日程表</p>
+  <p class="cdo__t" style="left:40.12px;top:1955.8px;font-size:14px;font-weight:600;color:#000000">學習和教學策略</p>
+  <p class="cdo__t" style="left:40.25px;top:1977.94px;font-size:14px;color:#000000">1.　進行跨學科主題學習、STEAM主題活動，發展</p>
+  <p class="cdo__t" style="left:39.91px;top:1995.62px;font-size:14px;font-weight:600;color:#000000">共通能力。</p>
+  <p class="cdo__t" style="left:40.42px;top:2011.9px;font-size:14px;color:#000000">2.　照顧學習多樣性，按學生學習能力進行分組教學</p>
+  <p class="cdo__t" style="left:40.09px;top:2028.74px;font-size:14px;color:#000000">及提供分層學習材料及教學策略。</p>
+  <p class="cdo__t" style="left:39.9px;top:2060.8px;font-size:14px;font-weight:600;color:#000000">全校參與模式融合教育</p>
+  <p class="cdo__t" style="left:40.31px;top:2083.8px;font-size:14px;color:#000000">1．個別及小組支援訓練。</p>
+  <p class="cdo__t" style="left:66.46px;top:2100.8px;font-size:14px;color:#000000">「及早識別和輔導有學習困難的小一學生」計</p>
+  <p class="cdo__t" style="left:40.42px;top:2104.9px;font-size:14px;color:#000000">2.</p>
+  <p class="cdo__t" style="left:39.81px;top:2118.75px;font-size:14px;color:#000000">劃，安排小一及小二中英數強化小組。</p>
+  <p class="cdo__t" style="left:39.87px;top:2195.59px;font-size:17.97px;font-weight:600;color:#000000">參加須知</p>
+  <p class="cdo__t" style="left:39.83px;top:2226.82px;font-size:14px;font-weight:600;color:#000000">时段选择</p>
+  <p class="cdo__t" style="left:39.7px;top:2249.22px;font-size:14px;color:#000000">星期一至日 09：30－22：00内自选时段（预约</p>
+  <p class="cdo__t" style="left:40.1px;top:2266.69px;font-size:14px;color:#000000">制，一人成班）（本工作坊的预约时间并非确实日期，</p>
+  <p class="cdo__t" style="left:39.76px;top:2284.79px;font-size:14px;color:#000000">确实日期及时间会在预约后由主办单位亲自联络）</p>
+  <p class="cdo__t" style="left:39.82px;top:2314.84px;font-size:14px;font-weight:600;color:#000000">地址</p>
+  <p class="cdo__t" style="left:39.88px;top:2336.77px;font-size:14px;color:#000000">九龙太子太子道西141号长荣大厦6楼E室（近太子站</p>
+  <p class="cdo__t" style="left:39.73px;top:2354.8px;font-size:14px;color:#000000">C1出口，约1分钟步程）</p>
+  <p class="cdo__t" style="left:39.84px;top:2430.62px;font-size:18.1px;font-weight:600;color:#000000">主辦方</p>
+  <p class="cdo__t" style="left:51.66px;top:2440.51px;font-size:7.56px;font-weight:600;color:#000000">-ナリT</p>
+  <p class="cdo__t" style="left:116.09px;top:2464.65px;font-size:13.26px;font-weight:600;color:#000000">主辦方1</p>
+  <p class="cdo__t" style="left:116.09px;top:2540.65px;font-size:13.26px;font-weight:600;color:#000000">主辦方1</p>
+  <p class="cdo__t" style="left:39.59px;top:2661.64px;font-size:18.21px;font-weight:600;color:#000000">嘉賓</p>
+  <p class="cdo__t" style="left:293.97px;top:2662.17px;font-size:15.87px;font-weight:600;color:#6f87a4">睇更多</p>
+  <p class="cdo__t" style="left:28.66px;top:2747.6px;font-size:13.01px;color:#000000">致電 WhatsApp</p>
+</div>
+</body>
+</html>

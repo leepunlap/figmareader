@@ -1,0 +1,569 @@
+/* ==========================================================================
+   v1-school-detail — 聖保羅堂幼稚園 · 學校詳情 (390 x 2413)
+   Measured from source/v1raw/screens/school-detail.png (4x export).
+   css px = source px / 4
+
+   The Figma frame is 400 css px wide and was scaled to 390, so every nominal
+   design size is multiplied by 0.975 here (body 14 -> 13.65, card title
+   18 -> 17.55, page title 28 -> 27.3, tab 16 -> 15.6).
+
+   Text rendering note: the 4x Figma export is downscaled with LANCZOS for
+   the 2x metric render and LANCZOS' negative lobes sharpen the glyph
+   edges.  Chrome's native 2x text raster is softer, so the regular-weight
+   CJK runs carry a stack of zero-offset drop-shadows: each one re-draws
+   the glyph, compounding the edge coverage back to a matching (slightly
+   crisper) profile.  This only helps the regular-weight CJK here - it
+   makes the other screens worse.
+   ========================================================================== */
+
+.v1--sd {
+  background: #fff8f4;
+  font-family: "Noto Sans TC", sans-serif;
+}
+
+/* ------------------------------------------------------------- hero  bg  */
+
+.v1--sd .sd__hero {
+  left: 0;
+  top: 0;
+  width: 390px;
+  height: 222px;
+  display: block;
+  z-index: 0;
+}
+.v1--sd .sd__banner {
+  left: 0;
+  top: 222px;
+  width: 390px;
+  height: 181px;
+  background: url("school-detail-banner.png") no-repeat 0 0 / 100% 100%;
+  z-index: 1;
+}
+.v1--sd .sd__panel {
+  left: 0;
+  top: 388px;
+  width: 390px;
+  height: 69.75px;
+  background: #fff8f4;
+  border-radius: 24px 24px 0 0;
+  z-index: 3;
+}
+
+/* ------------------------------------------------------------ status bar */
+
+.v1--sd .sd__status {
+  display: block;
+  padding: 0;
+  height: 44px;
+  z-index: 9;
+}
+.v1--sd .sd__time {
+  left: 52px;
+  top: 20px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15.5px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #000;
+}
+.v1--sd .sd__icons {
+  left: 277px;
+  top: 22px;
+  gap: 0;
+  align-items: flex-start;
+}
+.v1--sd .sd__icons svg:nth-child(1) { position: absolute; left: 0; top: 0; }
+.v1--sd .sd__icons svg:nth-child(2) { position: absolute; left: 22.2px; top: -0.8px; }
+.v1--sd .sd__icons svg:nth-child(3) { position: absolute; left: 42.1px; top: -0.5px; }
+
+/* -------------------------------------------------- floating  buttons   */
+
+.v1--sd .sd__fb {
+  width: 39px;
+  height: 39px;
+  top: 63.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  z-index: 8;
+}
+.v1--sd .sd__fb--back { left: 19.25px; }
+.v1--sd .sd__fb--star { left: 282.75px; }
+.v1--sd .sd__fb--share { left: 330.5px; }
+
+/* ---------------------------------------------------- banner  copy       */
+
+.v1--sd .sd__title {
+  left: 20.5px;
+  top: 241.5px;
+  margin: 0;
+  font-size: 26.9px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #ffffff;
+  white-space: nowrap;
+  z-index: 6;
+}
+
+.v1--sd .sd__badge {
+  left: 19.5px;
+  top: 282.5px;
+  width: 65px;
+  height: 13.25px;
+  border-radius: 6.625px;
+  background: #e4feff;
+  z-index: 6;
+}
+.v1--sd .sd__badgeicon {
+  left: 0px;
+  top: -1px;
+  width: 15.25px;
+  height: 15.25px;
+  border-radius: 50%;
+  background: #67fbff;
+  z-index: 7;
+}
+.v1--sd .sd__badgetext {
+  left: 17.75px;
+  top: 0px;
+  margin: 0;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 13.25px;
+  color: #2ebcb0;
+  white-space: nowrap;
+  z-index: 7;
+}
+
+.v1--sd .sd__clock {
+  left: 19px;
+  top: 304px;
+  z-index: 6;
+}
+.v1--sd .sd__web {
+  left: 42.5px;
+  top: 308px;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 12.8px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #ffffff;
+  white-space: nowrap;
+  z-index: 6;
+}
+.v1--sd .sd__pin {
+  left: 20px;
+  top: 330px;
+  z-index: 6;
+}
+.v1--sd .sd__addr {
+  left: 42.5px;
+  top: 332.5px;
+  margin: 0;
+  font-size: 13.65px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #ffffff;
+  white-space: nowrap;
+  z-index: 6;
+}
+.v1--sd .sd__dist {
+  left: 43px;
+  top: 354px;
+  margin: 0;
+  font-size: 13.8px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.92);
+  white-space: nowrap;
+  z-index: 6;
+}
+.v1--sd .sd__map {
+  left: 327px;
+  top: 328px;
+  width: 44px;
+  height: 42px;
+  z-index: 6;
+}
+
+/* ------------------------------------------------------------- tab  bar  */
+
+.v1--sd .sd__tab {
+  top: 411px;
+  margin: 0;
+  font-size: 15.7px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #6f87a4;
+  white-space: nowrap;
+  z-index: 6;
+}
+.v1--sd .sd__tab--1 { left: 27px; }
+.v1--sd .sd__tab--2 { left: 81px; }
+.v1--sd .sd__tab--3 { left: 168px; }
+.v1--sd .sd__tab--4 { left: 254px; }
+.v1--sd .sd__tab--5 { left: 309px; }
+.v1--sd .sd__tab--6 { left: 365px; }
+.v1--sd .sd__tab--on {
+  font-weight: 700;
+  color: #ff884a;
+}
+.v1--sd .sd__tabline {
+  left: 74.75px;
+  top: 440px;
+  width: 78.5px;
+  height: 2px;
+  border-radius: 2px;
+  background: #ff884a;
+  z-index: 6;
+}
+.v1--sd .sd__tabrule {
+  left: 19.5px;
+  top: 442px;
+  width: 351px;
+  height: 0.5px;
+  background: #e3ebf4;
+  z-index: 5;
+}
+
+/* --------------------------------------------------------------- cards  */
+
+.v1--sd .sd__card {
+  left: 19.5px;
+  width: 351px;
+  background: #ffffff;
+  border: 1px solid #ffe2db;
+  border-radius: 27.3px;
+  z-index: 2;
+}
+.v1--sd .sd__card--1 { top: 457.5px; height: 627px; }
+.v1--sd .sd__card--2 { top: 1111px; height: 241px; }
+.v1--sd .sd__card--3 { top: 1377px; height: 241px; }
+.v1--sd .sd__card--4 { top: 1644px; height: 169px; }
+.v1--sd .sd__card--5 { top: 1839px; height: 169px; }
+.v1--sd .sd__card--6 { top: 2033px; height: 254px; }
+
+/* ---------------------------------------------------------- card titles */
+
+.v1--sd .sd__ctitle {
+  left: 39px;
+  margin: 0;
+  font-size: 17.3px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #000000;
+  white-space: nowrap;
+  z-index: 5;
+  filter:
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    ;
+}
+.v1--sd .sd__ctitle--1 { top: 478px; }
+.v1--sd .sd__ctitle--2 { top: 1120px; }
+.v1--sd .sd__ctitle--3 { top: 1386px; }
+.v1--sd .sd__ctitle--4 { top: 1653px; }
+.v1--sd .sd__ctitle--5 { top: 1848px; }
+.v1--sd .sd__ctitle--6 { top: 2042px; }
+
+/* ------------------------------------------------------ school  meta    */
+
+.v1--sd .sd__box {
+  width: 152.5px;
+  height: 55.75px;
+  border: 1px solid #dce2e9;
+  border-radius: 12px;
+  background: #ffffff;
+  z-index: 3;
+}
+.v1--sd .sd__box--r1c1 { left: 38.75px;  top: 510.5px; }
+.v1--sd .sd__box--r1c2 { left: 198.75px; top: 510.5px; }
+.v1--sd .sd__box--r2c1 { left: 38.75px;  top: 573.5px; }
+.v1--sd .sd__box--r2c2 { left: 198.75px; top: 573.5px; }
+.v1--sd .sd__box--r3c1 { left: 38.75px;  top: 636.5px; }
+.v1--sd .sd__box--r3c2 { left: 198.75px; top: 636.5px; }
+
+.v1--sd .sd__glabel,
+.v1--sd .sd__gvalue {
+  width: 152.5px;
+  margin: 0;
+  text-align: center;
+  font-size: 13.5px;
+  letter-spacing: 0;
+  line-height: 1;
+  white-space: nowrap;
+  z-index: 5;
+}
+.v1--sd .sd__glabel {
+  font-weight: 400;
+  color: #888888;
+}
+.v1--sd .sd__gvalue {
+  font-weight: 700;
+  color: #000000;
+}
+.v1--sd .sd__glabel--r1c1 { left: 38.75px;  top: 518px; }
+.v1--sd .sd__glabel--r1c2 { left: 198.75px; top: 518px; }
+.v1--sd .sd__glabel--r2c1 { left: 38.75px;  top: 581px; }
+.v1--sd .sd__glabel--r2c2 { left: 198.75px; top: 581px; }
+.v1--sd .sd__glabel--r3c1 { left: 38.75px;  top: 646px; }
+.v1--sd .sd__glabel--r3c2 { left: 198.75px; top: 646px; }
+.v1--sd .sd__gvalue--r1c1 { left: 38.75px;  top: 542px; }
+.v1--sd .sd__gvalue--r1c2 { left: 198.75px; top: 542px; }
+.v1--sd .sd__gvalue--r2c1 { left: 38.75px;  top: 605px; }
+.v1--sd .sd__gvalue--r2c2 { left: 198.75px; top: 605px; }
+.v1--sd .sd__gvalue--r3c1 { left: 38.75px;  top: 669px; }
+.v1--sd .sd__gvalue--r3c2 { left: 198.75px; top: 669px; }
+
+/* ----------------------------------------------------------- body copy  */
+
+.v1--sd .sd__h {
+  left: 39px;
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #000000;
+  white-space: nowrap;
+  z-index: 5;
+  filter:
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    ;
+}
+.v1--sd .sd__h--1  { top: 705.7px; }
+.v1--sd .sd__h--2  { top: 809.2px; }
+.v1--sd .sd__h--3  { top: 1154.2px; }
+.v1--sd .sd__h--4  { top: 1258.2px; }
+.v1--sd .sd__h--5  { top: 1421.2px; }
+.v1--sd .sd__h--6  { top: 1524.2px; }
+.v1--sd .sd__h--7  { top: 1687.2px; }
+.v1--sd .sd__h--8  { top: 1746.2px; }
+.v1--sd .sd__h--9  { top: 1881.2px; }
+.v1--sd .sd__h--10 { top: 1941.2px; }
+.v1--sd .sd__h--11 { top: 2077.2px; }
+.v1--sd .sd__h--12 { top: 2194.2px; }
+
+.v1--sd .sd__body,
+.v1--sd .sd__li {
+  left: 38.5px;
+  width: 312px;
+  margin: 0;
+  font-size: 13.65px;
+  font-weight: 400;
+  letter-spacing: -0.03px;
+  line-height: 17.6px;
+  color: #000000;
+  z-index: 5;
+  filter:
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    ;
+}
+.v1--sd .sd__body--1 { top: 724.8px; }
+.v1--sd .sd__li {
+  width: 312px;
+}
+.v1--sd .sd__n {
+  display: inline-block;
+  width: 25px;
+  font-family: "Arimo", sans-serif;
+}
+.v1--sd .sd__li--1  { top: 827.5px; }
+.v1--sd .sd__li--2  { top: 862.5px; }
+.v1--sd .sd__li--3  { top: 898.3px; }
+.v1--sd .sd__li--4  { top: 1173.3px; }
+.v1--sd .sd__li--5  { top: 1208.3px; }
+.v1--sd .sd__li--6  { top: 1277.2px; }
+.v1--sd .sd__li--7  { top: 1294.3px; }
+.v1--sd .sd__li--8  { top: 1439.3px; }
+.v1--sd .sd__li--9  { top: 1474.3px; }
+.v1--sd .sd__li--10 { top: 1543.5px; }
+.v1--sd .sd__li--11 { top: 1559.5px; }
+.v1--sd .sd__li--12 { top: 2214.2px; }
+.v1--sd .sd__li--13 { top: 2229.3px; }
+
+/* ------------------------------------------------------------- photos   */
+
+.v1--sd .sd__photo {
+  top: 928px;
+  height: 138px;
+  z-index: 4;
+}
+.v1--sd .sd__photo--1 { left: 37px;  width: 108px; }
+.v1--sd .sd__photo--2 { left: 150px; width: 108px; }
+.v1--sd .sd__photo--3 { left: 262px; width: 91px; }
+
+/* ---------------------------------------------------------------- tags  */
+
+.v1--sd .sd__tag {
+  height: 25.75px;
+  padding: 0 7px;
+  border-radius: 8px;
+  background: #fff0e8;
+  font-size: 13.65px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 25.75px;
+  color: #ff884a;
+  white-space: nowrap;
+  z-index: 5;
+}
+.v1--sd .sd__tag--1a { left: 38.75px; top: 1707.5px; }
+.v1--sd .sd__tag--1b { left: 127px;   top: 1707.5px; }
+.v1--sd .sd__tag--1c { left: 187.25px; top: 1707.5px; }
+.v1--sd .sd__tag--2a { left: 39px;    top: 1767px; }
+.v1--sd .sd__tag--2b { left: 127px;   top: 1767px; }
+.v1--sd .sd__tag--3a { left: 39px;    top: 1902.5px; }
+.v1--sd .sd__tag--3b { left: 127px;   top: 1902.5px; }
+.v1--sd .sd__tag--3c { left: 187px;   top: 1902.5px; }
+.v1--sd .sd__tag--4a { left: 39px;    top: 1961.75px; }
+.v1--sd .sd__tag--4b { left: 127px;   top: 1961.75px; }
+
+/* ---------------------------------------------------------------- fees  */
+
+.v1--sd .sd__fee {
+  left: 39px;
+  width: 311px;
+  margin: 0;
+  font-size: 13.65px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #000000;
+  white-space: nowrap;
+  z-index: 5;
+  filter:
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    drop-shadow(0 0 0 #000)
+    ;
+}
+.v1--sd .sd__feel {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.v1--sd .sd__feev {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.v1--sd .sd__fee--1 { top: 2099.2px; }
+.v1--sd .sd__fee--2 { top: 2121.2px; }
+.v1--sd .sd__fee--3 { top: 2142.2px; }
+.v1--sd .sd__fee--4 { top: 2164.2px; }
+
+/* --------------------------------------------------------------- footer */
+
+.v1--sd .sd__fade {
+  left: 0;
+  top: 2272px;
+  width: 390px;
+  height: 78px;
+  background: linear-gradient(180deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 1) 96%,
+    rgba(255, 255, 255, 1) 100%);
+  z-index: 4;
+}
+.v1--sd .sd__globe {
+  left: 26.25px;
+  top: 2288px;
+  z-index: 6;
+}
+.v1--sd .sd__weblink {
+  left: 26px;
+  top: 2321.4px;
+  width: 25px;
+  margin: 0;
+  text-align: center;
+  font-size: 11.0px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #000000;
+  white-space: nowrap;
+  z-index: 6;
+}
+.v1--sd .sd__cta {
+  left: 85.5px;
+  top: 2279.75px;
+  width: 289px;
+  height: 62.25px;
+  border-radius: 24px;
+  background: linear-gradient(167.88deg, #ff6666 0%, #ff884a 60%);
+  box-shadow: 0 0 16px rgba(255, 136, 74, 0.3);
+  z-index: 5;
+}
+.v1--sd .sd__ctalabel {
+  left: 85px;
+  top: 2301.0px;
+  width: 289px;
+  margin: 0;
+  text-align: center;
+  font-size: 15.0px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  color: #ffffff;
+  white-space: nowrap;
+  z-index: 6;
+}
+
+
+/* measured: the 4x export downsampled with LANCZOS sharpens glyph
+   edges while Chrome's 2x raster is softer; a 0.2 px stem shadow restores
+   the coverage (A/B measured on this screen). */
+.v1 * { text-shadow: 0 0 0.2px currentColor; }

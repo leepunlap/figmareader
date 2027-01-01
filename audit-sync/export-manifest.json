@@ -1,0 +1,12 @@
+[
+  {
+    "frame": "Home-Hero",
+    "page": "Page 1",
+    "id": "1:2",
+    "png": "source/Home-Hero.png",
+    "pngScale": 4,
+    "assets": 1,
+    "tree": "analysis/Home-Hero-tree.json",
+    "receivedAt": null
+  }
+]

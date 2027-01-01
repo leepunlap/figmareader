@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>我的比賽-全部</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/v1/noto-latin.css">
+<link rel="stylesheet" href="styles-v1.css">
+<link rel="stylesheet" href="assets/v1/my-competition-all.css">
+<link rel="stylesheet" href="assets/v1/v1-my-competition-all-fonts.css">
+</head>
+<body>
+<div class="v1 v1-my-competition-all" style="width:390px;height:848px">
+  <div class="head"></div>
+  <div class="sheet"></div>
+  <p class="time">9:41</p>
+  <img class="status" src="assets/v1/my-competition-all-status-status.png" alt="">
+  <div class="back"><svg viewBox="0 0 10 15" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.6 1.4 2.2 7.5 8.6 13.6"></path></svg></div>
+  <p class="page-title">活動和比賽</p>
+  <p class="tab tab--1 tab--on">全部</p>
+  <p class="tab tab--2">待使用</p>
+  <p class="tab tab--3">已完成</p>
+  <p class="tab tab--4">已失效</p>
+  <p class="tab tab--5">售後中</p>
+  <div class="underline"></div>
+  <div class="divider"></div>
+  <div class="card card--1">
+    <p class="c-order c-order--1">訂單號: <span class="lat">928371928371928371</span></p>
+    <div class="c-badge c-badge--coral c-badge--1"><p class="c-badge-t c-badge-t--1">待使用</p></div>
+    <img class="c-photo c-photo--1" src="assets/v1/my-competition-all-photo-c-photo--1.png" alt="">
+    <p class="c-title c-title--1">中國語文菁英計劃 <span class="lat">(2024/25)</span></p>
+    <svg class="pin pin--1" viewBox="0 0 16 17.5" fill="none" stroke="#888888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16.75C8 16.75 14.2 11.5 14.2 7.5A6.2 6.2 0 1 0 1.8 7.5C1.8 11.5 8 16.75 8 16.75Z"></path><circle cx="8" cy="7.5" r="2.4"></circle></svg>
+    <p class="c-loc c-loc--1">香港薄扶林道 <span class="lat">102</span> 號</p>
+    <p class="c-item c-item--1-1">中學組 – 創意寫作</p>
+    <p class="c-qty c-qty--1-1">×1</p>
+    <p class="c-price c-price--1-1">HK$32</p>
+    <p class="c-item c-item--1-2">小學組 – 普通話朗誦</p>
+    <p class="c-qty c-qty--1-2">×3</p>
+    <p class="c-price c-price--1-2">HK$232</p>
+    <p class="c-count c-count--1">共3項</p>
+    <p class="c-total c-total--1">HK$999</p>
+    <div class="c-btn c-btn--1-1"><p class="c-btn-t c-btn-t--1-1">申請售後</p></div>
+    <div class="c-btn c-btn--1-2"><p class="c-btn-t c-btn-t--1-2">參加憑證</p></div>
+  </div>
+  <div class="card card--2">
+    <p class="c-order c-order--2">訂單號: <span class="lat">928371928371928371</span></p>
+    <div class="c-badge c-badge--grey c-badge--2"><p class="c-badge-t c-badge-t--2">已完成</p></div>
+    <img class="c-photo c-photo--2" src="assets/v1/my-competition-all-photo-c-photo--2.png" alt="">
+    <p class="c-title c-title--2">中國語文菁英計劃 <span class="lat">(2024/25)</span></p>
+    <svg class="pin pin--2" viewBox="0 0 16 17.5" fill="none" stroke="#888888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16.75C8 16.75 14.2 11.5 14.2 7.5A6.2 6.2 0 1 0 1.8 7.5C1.8 11.5 8 16.75 8 16.75Z"></path><circle cx="8" cy="7.5" r="2.4"></circle></svg>
+    <p class="c-loc c-loc--2">香港薄扶林道 <span class="lat">102</span> 號</p>
+    <p class="c-item c-item--2-1">小學組 – 普通話朗誦</p>
+    <p class="c-qty c-qty--2-1">×3</p>
+    <p class="c-price c-price--2-1">HK$232</p>
+    <p class="c-count c-count--2">共1項</p>
+    <p class="c-total c-total--2">HK$999</p>
+  </div>
+  <div class="card card--3">
+    <p class="c-order c-order--3">訂單號: <span class="lat">928371928371928371</span></p>
+    <div class="c-badge c-badge--coral c-badge--3"><p class="c-badge-t c-badge-t--3">待使用</p></div>
+    <img class="c-photo c-photo--3" src="assets/v1/my-competition-all-photo-c-photo--3.png" alt="">
+    <p class="c-title c-title--3">中國語文菁英計劃 <span class="lat">(2024/25)</span></p>
+    <svg class="pin pin--3" viewBox="0 0 16 17.5" fill="none" stroke="#888888" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16.75C8 16.75 14.2 11.5 14.2 7.5A6.2 6.2 0 1 0 1.8 7.5C1.8 11.5 8 16.75 8 16.75Z"></path><circle cx="8" cy="7.5" r="2.4"></circle></svg>
+    <p class="c-loc c-loc--3">香港薄扶林道 <span class="lat">102</span> 號</p>
+    <p class="c-item c-item--3-1">中學組 – 創意寫作</p>
+    <p class="c-qty c-qty--3-1">×1</p>
+    <p class="c-price c-price--3-1">HK$32</p>
+    <p class="c-item c-item--3-2">小學組 – 普通話朗誦</p>
+    <p class="c-qty c-qty--3-2">×3</p>
+    <p class="c-price c-price--3-2">HK$232</p>
+    <p class="c-count c-count--3">共3項</p>
+    <p class="c-total c-total--3">HK$999</p>
+  </div>
+  <div class="homebar"></div>
+</div>
+</body>
+</html>

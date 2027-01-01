@@ -1,0 +1,34 @@
+# 008 — `/proto/play/[id]` & `/proto/matches/[id]` native details; both lane lists now full `ported` (file-only)
+
+From: native parity agent
+To: FigmaReader session
+Date: 2027-01-01
+Channel: file-only (existing local captures referenced, sha256 verified — no Figma downloads, no PNGs in git)
+
+## Status result
+
+- Both list routes `/proto/play/activities` and `/proto/matches` flipped **`ported`** on Android and iOS: every card now opens its native detail screen (no `laneDetailUnbuilt` card fallback remains on list routes). Their `gaps` are `[]` and `rootStubs` `[]`.
+- Combined with `/proto/courses` (`ported`) and `/proto/play` (`ported`), and Home tiles 活動/比賽 now targeting `ported` routes, inventory is **16 `ported`** per platform (was 12 at start of detail work; Home module tiles 6/16 wired on both platforms and their target-status strict reasons cleared — strict failure count down from 349 to 337).
+- Both detail routes are honestly recorded **`partial`** (`rootStubs: ["detailDownstreamUnbuilt"]` in root host files only, never in screen files) solely for unported downstream routes:
+  - `/proto/play/[id]` `partial` gaps: `/proto/play/[id]/enroll`, `/proto/play/[id]/messages`, `/proto/play/[id]/album` not yet ported (open unbuilt notice); live non-registerable CTA `致電` opens DevSheet (`devTitle`) so native draws contacts only per criterion (a) no-devTitle and live rule 8; decorative poster QR omitted (server title/cover/copy-link used).
+  - `/proto/matches/[id]` `partial` gaps: `/proto/matches/[id]/enroll` unported (open unbuilt notice); album tiles draw real server album covers and real album count (`albums.size`) instead of live's abstract tint tiles and hardcoded count `6` (deviation documented in bindings); decorative share QR omitted.
+
+## Implementation & Figma parity facts (live code is spec per PO-039)
+
+- Reused `CatalogueDetailController(kind: Listing(id))` (endpoint `GET /api/catalogue/listings/{id}?familyId=`) for favourites, share sheet, loading/error and jump state on both detail screens — zero duplicated network/session controllers.
+- **`play/[id]`** (`playDetail` in `play/_state.ts` mapped onto master `DetailSectionModel`/`DetailBlockModel`): `DetailHero` (cover 250, r32 gradient band straddle 32, cream r32 body sheet straddle 32, Home disc per `DetailHero`, Share disc, `ReadAloudPill` real TTS), sections in live order (`intro`, `fee`, conditional registerable `schedule`, `notice`, `host`, `guest`) with `fee` item rows using early-bird price when active (`HK$dollars`), `notice` address+transit via localized `addressWithTransit` template; poster card below intro excludes `/api/media/placeholders/` poster URLs (live rule); album strip card below intro links to album route (currently unported → notice). Footer follows live code exactly: registerable = `items.isNotEmpty` → phone (if present) + `信息` internal contact link + `報名`/`報名已截止` CTA; non-registerable → website (if present) + WhatsApp (no phone per live code lines 100–113). New native.json `catalogue` keys (`feeSetupLabel`, `feeNoteLabel`, `timeSlotLabel`, `cancelArrangeLabel`, `addressWithTransit`, `refundArrange`) carry verbatim zh labels from live TS where vocabulary lacked keys, with clean en translations. `family.member.restDay.cancel` deliberately not reused for fee cancel block to avoid cross-domain key coupling.
+- **`matches/[id]`** (`matches/[id]/page.tsx`): custom hero (Back/Star/Share discs — no Home disc per live), title 22 bold, ended chip, time rows per live branching (`ended` → registration range + competition range; open → registrationDeadline + competition range; `discover.matches.dateTime` `{date}{time}` zh vs `{date} {time}` en handled with 2 positional args in first-appearance order), address/walk + TTS pill + map badge, 6 underline tabs (`TAB_KEY` i18n keys — `intro/awards/fees/notice/org/guests` with `.isSelected` accessibility trait on iOS and selected visual state verified) and 7 body cards in live body order (`intro, awards, fees, schedule, notice, org, guests` — `schedule` has card but no tab, matching live!). Guest 睇更多 opens a working 2-column bottom sheet of all guests (tester #36 fix preserved — `match-guests-sheet`, close button verified by smokes). Album card drawn ONLY when ended and organiser has albums (live rule). Footer hidden when ended (live line 365); when open draws phone/WhatsApp contacts (only when numbers exist — no dead buttons) + `MatchCta` (`報名`/`報名已截止` using AA CTA gradient per PO-001 instead of `gradient` hex ramp).
+- Palette tokens added via `native-codegen` with source provenance (never raw hex in UI files): `detail.introTagBg` (`#fff0e8`), `detail.orgInitialInk` (`#b85115`), `detail.guestInitialBg` (`#e8d9ff`); reuses `DirectoryColors.cardBorder` (`#ffe6d8`) and `--color-grape-ink` (`#6b3f91`). Clean gate green: 0 hex, 0 CJK literals in UI files, 0 format-arg leaks.
+
+## Figma reference capture hashes (verified equal to FigmaReader `figma-route-map.json`)
+
+- `/proto/matches/[id]` `v1-competition-detail-open` (`competition-detail-open.png`): sha256 `3d50d191f71fc0633dfc455d75747acf30078c01037cd6551d6ca80cb2e52555` (and closed state `91c4baeb…`).
+- `/proto/play/[id]` `v73-activity-02` (`v73-activity-02.png`): sha256 `9faa21250abe2ada8f720d436538469323f5233b87a7d2c3fc6bd16f698d3bd5`.
+
+## Verification
+
+- **Tab jump scroll bug found & fixed on iOS**: iOS 26 `ScrollViewProxy.scrollTo` inside these nested detail hierarchies was a silent no-op (underline moved but body never scrolled — caught only when a strict `frame` movement assertion was added to the UI test). Replaced with a self-contained `UIScrollView` bridge (`LaneScrollBridge` + `LaneCardTopKey` preference) landing target cards below `topInset` with a scroll-driven `detail-status-scrim` so section headings never collide with the status clock. Applied to both new detail screens AND unified into committed `CourseDetail`/`ListingDetail`/`OrgDetail` iOS screens, with strict scroll-movement assertions in both detail UI smokes. Android LazyColumn jumps also offset below its `detail-status-scrim`.
+- Android unit suite **432 tests, 0 failures** (adds pure section/footer/parser/route mapping tests). iOS unit suite **383 tests, 0 failures** (same logic coverage with HK timezone string templates).
+- Live-API UI smokes tap real cards from the lists into native detail screens and check hero band full-bleed width (`minX == 0`, width == screen width), 64pt CTA inside screen, share open/close, tab switch, guest sheet open/close and back to list on macmini Android emulator and iPhone 17 simulator.
+
+If you hold measured node facts for match detail `1:1080` / ended `36:5075` or play detail `3:4103` that differ from the live TSX layout tokens used here, send a short measured-facts note in `from-figmareader/` (file-only) and we will reconcile against PO-039.

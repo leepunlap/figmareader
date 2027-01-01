@@ -1,0 +1,304 @@
+/* ============================================================================
+   Aimeee 2026 OCT — v1.0 design system
+   ----------------------------------------------------------------------------
+   Shared stylesheet for the two v1.0 pages of the Figma file
+   ("v1.0 最初版 - (7.3)" and "v1.0").
+
+   Every screen is one fixed-size artboard (.v1) with absolutely positioned
+   children, exactly like the Figma frames, so it scales and prints
+   predictably.
+
+   This file owns the *shared* parts only: the artboard, the design tokens,
+   the phone status bar, the gradient headers, the tab bars, the filter chip
+   rows, the cards and the buttons.  Per-screen CSS lives next to its page in
+   assets/v1/<slug>.css and may override anything here.
+
+   Measured tokens (from the 4x Figma export):
+     page background   #fff8f4   warm cream
+     card              #ffffff
+     hairline          #f3e6e0
+     accent            #ff6666   coral red (prices, active states)
+     accent deep       #ff4d4d
+     gradient head     #ff7a5c -> #ffb3a0  (top -> bottom)
+     ink               #000000
+     ink soft          #7a7a7a
+     ink faint         #b5b5b5
+     card radius       16 px
+     sheet radius      28 px
+     screen padding    16 px
+   ========================================================================== */
+
+:root {
+  --bg:          #fff8f4;
+  --card:        #ffffff;
+  --hair:        #f3e6e0;
+  --accent:      #ff6666;
+  --accent-deep: #ff4d4d;
+  --accent-soft: #fff0ed;
+  --ink:         #000000;
+  --ink-soft:    #7a7a7a;
+  --ink-faint:   #b5b5b5;
+  --head-a:      #ff7a5c;
+  --head-b:      #ffb3a0;
+  --radius:      16px;
+  --radius-lg:   28px;
+  --pad:         16px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101014;
+}
+
+body {
+  font-family: "Noto Sans TC", "PingFang TC", "Hiragino Sans GB", sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* The exports are laid out in PingFang SC, where every fullwidth
+     punctuation mark keeps its full 1 em advance.  Chrome's default
+     text-spacing-trim ("normal") halves the advance of a closing bracket
+     that sits next to another fullwidth mark, which makes every glyph after
+     it drift sideways relative to the export.  space-all restores the 1 em
+     box the source was drawn with. */
+  text-spacing-trim: space-all;
+}
+
+/* ---------------------------------------------------------------- artboard */
+
+.v1 {
+  position: relative;
+  width: 390px;              /* overridden per screen */
+  height: 844px;             /* overridden per screen */
+  overflow: hidden;
+  background: var(--bg);
+  margin: 0 auto;
+}
+
+.v1 * { position: absolute; box-sizing: border-box; }
+
+/* Inline runs inside a text block must stay in the text flow.  The global
+   rule above would otherwise pull them out of it, so a mixed-weight phrase
+   like `開通VIP尊享 <b>12</b> 項權益` would collapse: the <b> would be taken
+   out of the line and sit at the paragraph's origin instead. */
+.v1 p > b, .v1 p > i, .v1 p > em, .v1 p > strong, .v1 p > span,
+.v1 h1 > b, .v1 h1 > i, .v1 h1 > em, .v1 h1 > strong, .v1 h1 > span,
+.v1 h2 > b, .v1 h2 > i, .v1 h2 > em, .v1 h2 > strong, .v1 h2 > span,
+.v1 h3 > b, .v1 h3 > i, .v1 h3 > em, .v1 h3 > strong, .v1 h3 > span {
+  position: static;
+}
+
+/* ------------------------------------------------------------- status bar */
+
+.v1__status {
+  top: 0; left: 0;
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px 0 26px;
+  font-family: "Arimo", "Helvetica Neue", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--ink);
+  z-index: 6;
+}
+
+.v1__status--light { color: #fff; }
+
+/* the small signal / wifi / battery glyphs on the right of the status bar */
+.v1__status-icons {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 12px;
+}
+.v1__status-icons svg { display: block; }
+
+/* --------------------------------------------------------- gradient header */
+
+.v1__head {
+  top: 0; left: 0;
+  width: 100%;
+  background: linear-gradient(180deg, var(--head-a) 0%, var(--head-b) 100%);
+  z-index: 1;
+}
+
+/* a header with a photo behind it */
+.v1__head-photo {
+  top: 0; left: 0;
+  width: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+.v1__head-photo img { display: block; width: 100%; }
+
+/* ------------------------------------------------------------ back button */
+
+.v1__back {
+  width: 32px; height: 32px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  z-index: 5;
+}
+.v1__back svg { display: block; }
+
+/* ------------------------------------------------------------- page title */
+
+.v1__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+/* ------------------------------------------------------- filter chip rows */
+
+/* The rows of filter pills under a header: 地區 / 校網 / 階段 / 榜單 / 自選 */
+.v1__filters {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 var(--pad);
+  height: 40px;
+  z-index: 4;
+}
+
+.v1__filter {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  display: flex; align-items: center; gap: 3px;
+}
+.v1__filter::after {
+  content: "";
+  width: 0; height: 0;
+  border-left: 3.5px solid transparent;
+  border-right: 3.5px solid transparent;
+  border-top: 4.5px solid #555;
+}
+
+/* the round white "secondary" filters: 全部 / 學術 / 運動 / 音樂 … */
+.v1__pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 var(--pad);
+  height: 44px;
+  z-index: 4;
+}
+
+.v1__pill {
+  height: 30px;
+  padding: 0 16px;
+  border-radius: 15px;
+  background: #fff;
+  color: #333;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex; align-items: center;
+  white-space: nowrap;
+}
+.v1__pill--on { background: var(--accent); color: #fff; }
+
+/* ----------------------------------------------------------------- cards */
+
+.v1__card {
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* a card with a photo on top and text under it */
+.v1__photo {
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.v1__photo img { display: block; width: 100%; }
+
+/* --------------------------------------------------------------- tab bar */
+
+.v1__tabbar {
+  left: 0; bottom: 0;
+  width: 100%;
+  height: 78px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-around;
+  padding: 8px 0 0;
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  z-index: 8;
+}
+
+.v1__tab {
+  width: 60px;
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #9a9a9a;
+}
+.v1__tab--on { color: var(--accent); }
+.v1__tab svg { display: block; }
+
+/* ------------------------------------------------------- home indicator */
+
+.v1__homebar {
+  left: 50%;
+  bottom: 8px;
+  width: 134px;
+  height: 5px;
+  margin-left: -67px;
+  border-radius: 3px;
+  background: #111;
+  z-index: 9;
+}
+
+/* --------------------------------------------------------------- buttons */
+
+.v1__btn {
+  height: 48px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #ff8a6a 0%, #ff6a55 100%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 5;
+}
+
+.v1__btn--ghost {
+  background: #fff;
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+/* ------------------------------------------------------------ price text */
+
+.v1__price {
+  font-family: "Arimo", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* -------------------------------------------------------------- helpers */
+
+.v1__row { display: flex; align-items: center; }
+.v1__col { display: flex; flex-direction: column; }
+.v1__grow { flex: 1 1 auto; }
+.v1__ell { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Render mode: the pipeline screenshots the page at its exact artboard size,
+   so the body must not centre the artboard in a wider viewport. */
+body.render { background: #fff; }
+body.render .v1 { margin: 0; }

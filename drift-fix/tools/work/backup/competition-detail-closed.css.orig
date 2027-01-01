@@ -1,0 +1,255 @@
+/* ==========================================================================
+   v1-competition-detail-closed — 「比賽」詳情 (已結束)  (402 x 2714)
+   --------------------------------------------------------------------------
+   Measured from source/v1raw/screens/competition-detail-closed.png (4x export).
+   css px = source px / 4.
+
+   Structure (top -> bottom)
+       0 .. 227   hero photo (status bar + the three round buttons are baked)
+     228 .. 393   gradient header with the five meta rows
+     394 .. 465  tab strip (收費 is the selected tab)
+     466 .. 1195  card 1  比賽介紹
+    1212 .. 1467  card 2  收費
+    1484 .. 1739  card 3  日程表
+    1756 .. 1975  card 4  參加須知
+    1992 .. 2205  card 5  主辦方
+    2222 .. 2405  card 6  嘉賓
+    2422 .. 2670  card 7  活動相冊
+    2693 .. 2713  home indicator
+
+   The cards carry a 1 px #ffe6d8 hairline, drawn with an inset box-shadow so
+   that the absolutely positioned children are measured against the card's
+   border box (no +1 px border compensation needed).
+   ========================================================================== */
+
+.v1--cdc {
+  background: #fff8f4;
+}
+
+/* --------------------------------------------------------------- text base */
+
+.v1--cdc .cdc__t {
+  margin: 0;
+  font-family: "Noto Sans TC Latin", "Noto Sans TC", sans-serif;
+  line-height: 1;
+  white-space: nowrap;
+  z-index: 5;
+}
+.v1--cdc .cdc__p { font-family: "Poppins", sans-serif; }
+
+/* ------------------------------------------------------------------- hero */
+
+.v1--cdc .cdc__hero {
+  left: 0;
+  top: 0;
+  width: 402px;
+  height: 256px;
+  overflow: hidden;
+  z-index: 1;
+}
+.v1--cdc .cdc__hero img {
+  display: block;
+  width: 402px;
+  height: 256px;
+}
+
+/* ------------------------------------------------------- gradient header */
+
+.v1--cdc .cdc__grad {
+  left: 0;
+  top: 228px;
+  width: 402px;
+  height: 166px;
+  border-radius: 28px 28px 0 0;
+  background-image: url("competition-detail-closed-headgrad.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  z-index: 2;
+}
+
+.v1--cdc .cdc__clock {
+  left: 20.75px;
+  width: 18.5px;
+  height: 18.5px;
+  z-index: 4;
+}
+.v1--cdc .cdc__clock--1 { top: 283.75px; }
+.v1--cdc .cdc__clock--2 { top: 311.75px; }
+
+.v1--cdc .cdc__pin {
+  left: 22px;
+  top: 338.75px;
+  width: 16.5px;
+  height: 18.5px;
+  z-index: 4;
+}
+
+.v1--cdc .cdc__map {
+  left: 340px;
+  top: 330px;
+  width: 48px;
+  height: 40px;
+  z-index: 4;
+}
+.v1--cdc .cdc__map img {
+  display: block;
+  width: 48px;
+  height: 40px;
+}
+
+.v1--cdc .cdc__tabunderline {
+  left: 108px;
+  top: 448px;
+  width: 48px;
+  height: 2px;
+  background: #ff884a;
+  z-index: 4;
+}
+
+/* the hairline under the tab strip, measured at y=450 in the export */
+.v1--cdc .cdc__divider {
+  left: 20px;
+  top: 450px;
+  width: 361.75px;
+  height: 1px;
+  background: #f1f2f4;
+  z-index: 4;
+}
+
+/* ------------------------------------------------------------------ cards */
+
+.v1--cdc .cdc__card {
+  left: 20px;
+  width: 361.75px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px #ffe6d8;
+  overflow: hidden;
+  z-index: 1;
+}
+.v1--cdc .cdc__card--1 { top: 466px;  height: 730px; }
+.v1--cdc .cdc__card--2 { top: 1212px; height: 256px; }
+.v1--cdc .cdc__card--3 { top: 1484px; height: 256px; }
+.v1--cdc .cdc__card--4 { top: 1756px; height: 220px; }
+.v1--cdc .cdc__card--5 { top: 1992px; height: 214px; }
+.v1--cdc .cdc__card--6 { top: 2222px; height: 184px; }
+.v1--cdc .cdc__card--7 { top: 2422px; height: 239px; }
+
+/* card 1 – the poster */
+.v1--cdc .cdc__poster {
+  left: 20px;
+  top: 280px;
+  width: 322px;
+  height: 430px;
+  z-index: 2;
+}
+.v1--cdc .cdc__poster img {
+  display: block;
+  width: 322px;
+  height: 430px;
+}
+
+/* card 1 – the five tag pills */
+.v1--cdc .cdc__pill {
+  height: 25px;
+  border-radius: 12.5px;
+  background: #fff0e8;
+  z-index: 2;
+}
+.v1--cdc .cdc__pill--1 { left: 20px;  top: 243px; width: 52px; }
+.v1--cdc .cdc__pill--2 { left: 76px;  top: 243px; width: 72px; }
+.v1--cdc .cdc__pill--3 { left: 152px; top: 243px; width: 44px; }
+.v1--cdc .cdc__pill--4 { left: 200px; top: 243px; width: 44px; }
+.v1--cdc .cdc__pill--5 { left: 248px; top: 243px; width: 44px; }
+
+/* card 5 – organiser avatars and social icons */
+.v1--cdc .cdc__org {
+  width: 64px;
+  height: 64px;
+  border-radius: 13.5px;
+  overflow: hidden;
+  z-index: 2;
+}
+.v1--cdc .cdc__org img { display: block; width: 100%; height: 100%; }
+.v1--cdc .cdc__org--1 { left: 20px; top: 54px; }
+.v1--cdc .cdc__org--2 { left: 20px; top: 130px; }
+
+.v1--cdc .cdc__soc { z-index: 3; }
+.v1--cdc .cdc__soc svg { display: block; }
+.v1--cdc .cdc__soc--fb1 { left: 96px;  top: 98px; }
+.v1--cdc .cdc__soc--ig1 { left: 128px; top: 98px; }
+.v1--cdc .cdc__soc--gl1 { left: 160.75px; top: 98.25px; }
+.v1--cdc .cdc__soc--fb2 { left: 96px;  top: 174px; }
+.v1--cdc .cdc__soc--ig2 { left: 128px; top: 174px; }
+.v1--cdc .cdc__soc--gl2 { left: 160.75px; top: 174.25px; }
+
+/* card 6 – guest avatars */
+.v1--cdc .cdc__guest {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 2;
+}
+.v1--cdc .cdc__guest img { display: block; width: 100%; height: 100%; }
+.v1--cdc .cdc__guest--1 { left: 28px;  top: 55px; }
+.v1--cdc .cdc__guest--2 { left: 120px; top: 55px; }
+.v1--cdc .cdc__guest--3 { left: 212px; top: 55px; }
+.v1--cdc .cdc__guest--4 { left: 304px; top: 55px; }
+
+/* card 7 – the album thumbnails and the 共6張 pill */
+.v1--cdc .cdc__album {
+  left: 20px;
+  top: 56px;
+  width: 326px;
+  height: 133px;
+  z-index: 2;
+}
+.v1--cdc .cdc__album img {
+  display: block;
+  width: 326px;
+  height: 133px;
+}
+.v1--cdc .cdc__countpill {
+  left: 20px;
+  top: 199px;
+  width: 72px;
+  height: 21px;
+  border-radius: 10.5px;
+  background: #ffece2;
+  z-index: 2;
+}
+
+/* the two chevrons */
+.v1--cdc .cdc__chev { z-index: 3; }
+.v1--cdc .cdc__chev--guest {
+  left: 327px;
+  top: 24px;
+  width: 12px;
+  height: 12px;
+}
+.v1--cdc .cdc__chev--album {
+  left: 339px;
+  top: 205px;
+  width: 12px;
+  height: 12px;
+}
+
+/* ------------------------------------------------------------- home bar */
+
+.v1--cdc .cdc__homebar {
+  left: 131px;
+  top: 2701px;
+  width: 139px;
+  height: 5px;
+  border-radius: 2.5px;
+  background: #000;
+  z-index: 21;
+}
+
+/* the two clock outlines and the pin of the gradient header */
+.v1--cdc .cdc__clock path,
+.v1--cdc .cdc__clock circle,
+.v1--cdc .cdc__pin path,
+.v1--cdc .cdc__pin circle { fill: none; stroke: #fff; }
+

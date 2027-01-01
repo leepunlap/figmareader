@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<title>Chat-推薦任務包</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles-v1.css">
+<link rel="stylesheet" href="assets/v1/noto-latin.css">
+<link rel="stylesheet" href="assets/v1/chat-recommended-task-pack.css">
+<link rel="stylesheet" href="assets/v1/v1-chat-recommended-task-pack-fonts.css">
+</head>
+<body>
+<div class="v1 v1-chat-recommended-task-pack" style="width:390px;height:1243px">
+
+  <div class="chat__grad"></div>
+  <div class="chat__page"></div>
+
+  <span class="chat__time">9:41</span>
+  <img class="chat__status" src="assets/v1/chat-recommended-task-pack-status.png" alt="">
+
+  <svg class="chat__back" viewBox="0 0 10 15" fill="none" stroke="#000000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.6 1.4 2.2 7.5 8.6 13.6"></path>
+  </svg>
+
+  <img class="chat__pill" src="assets/v1/chat-recommended-task-pack-pill.png" alt="">
+  <p class="chat__jia">家教顧問</p>
+  <svg class="chat__tri" viewBox="0 0 8 5" fill="#000000">
+    <path d="M0 0h8L4 5z"></path>
+  </svg>
+
+  <img class="chat__mommy" src="assets/v1/chat-recommended-task-pack-mommy.png" alt="">
+  <p class="chat__mommy-name">Mommy</p>
+  <svg class="chat__mommy-chev" viewBox="0 0 12 7" fill="none" stroke="#913c41" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.2 1.2 6 5.4 10.8 1.2"></path>
+  </svg>
+
+  <p class="chat__hello">Hello, Hoiyi</p>
+  <p class="chat__lucy-a">Lucy 5歲3個月啦</p>
+  <p class="chat__lucy-comma">，</p>
+  <p class="chat__lucy-b">可以多陪她做</p>
+  <p class="chat__lucy-c">遊戲長見識哦！</p>
+
+  <!-- quick question card -->
+  <div class="q__card"></div>
+  <p class="q__title">可能想問嘅</p>
+
+  <div class="q__chip q__chip--1"><p class="q__chip-t">BB 成日發脾氣，點安撫？</p></div>
+  <div class="q__chip q__chip--2"><p class="q__chip-t">有咩簡單遊戲可以訓練手眼？</p></div>
+  <div class="q__chip q__chip--3"><p class="q__chip-t">有冇適合兩歲聽嘅繪本推介？</p></div>
+
+  <svg class="q__sparkle" viewBox="0 0 16 14" fill="none">
+    <defs>
+      <linearGradient id="qsp" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ff9d5c"></stop>
+        <stop offset="0.5" stop-color="#ff7a52"></stop>
+        <stop offset="1" stop-color="#af5e9d"></stop>
+      </linearGradient>
+    </defs>
+    <path d="M8 0c.8 4.2 1.8 5.2 6 6-4.2.8-5.2 1.8-6 6-.8-4.2-1.8-5.2-6-6 4.2-.8 5.2-1.8 6-6z" fill="url(#qsp)"></path>
+  </svg>
+  <p class="q__more">睇更多</p>
+
+  <!-- side cards -->
+  <div class="chat__side chat__side--1"></div>
+  <img class="chat__megaphone" src="assets/v1/chat-recommended-task-pack-megaphone.png" alt="">
+  <p class="chat__hot">熱門資源</p>
+
+  <div class="chat__side chat__side--2"></div>
+  <img class="chat__target" src="assets/v1/chat-recommended-task-pack-target.png" alt="">
+  <p class="chat__talent">天賦測試</p>
+
+  <div class="chat__bubble"><p class="chat__bubble-t">BB 成日發脾氣，點安撫？</p></div>
+
+  <img class="chat__assistant" src="assets/v1/chat-recommended-task-pack-assistant.png" alt="">
+
+  <!-- advisor message -->
+  <div class="msg__card">
+    <p class="msg__p msg__p--1">Hoiyi媽咪辛苦了！面對BB發脾氣，很多<br>時是因為他們還未懂得用言語準確表達自<br>己的需求或挫折感。我們安撫的核心原則<br>是「先處理情緒，再處理事情」。</p>
+    <p class="msg__p msg__p--2">你可以嘗試以下 3 個即時安撫的實用技<br>巧：</p>
+    <p class="msg__li msg__li--1">1. 保持冷靜與陪伴：大人愈冷靜，BB愈<br>快平靜。先不要急著說教或以暴易暴，<br>可以坐在他身邊，給他一個擁抱，或者<br>輕輕拍背。</p>
+    <p class="msg__li msg__li--2">2. 幫BB說出感受：「媽咪知道你砌唔到<br>積木好嬲，係咪呀？」當他們覺得被理<br>解，情緒就會慢慢降溫。</p>
+    <p class="msg__li msg__li--3">3. 提供有限度選擇：等他稍為平靜後，轉<br>移注意力，給他兩個可控的選擇：「我<br>哋一齊深呼吸，定係去飲杯水先？」</p>
+    <p class="msg__p msg__p--3">情緒管理是一個漫長的學習過程。為了幫<br>你同BB更好地應對情緒小風暴，Aimeee<br>為你精選了以下任務包，建議今晚就帶住<br>BB一齊開始練習啦！👇</p>
+  </div>
+
+  <!-- task pack carousel -->
+  <div class="task__card task__card--1">
+    <p class="task__title">情緒小怪獸：認知與安撫<br>指南</p>
+    <p class="task__meta">5天 10個任務</p>
+    <svg class="task__flame" viewBox="0 0 14 14" fill="none">
+      <path d="M7 0.6c2.2 1.8 3.2 3.4 3.2 5.1 0 1.9-1.5 3.2-3.2 3.2S3.8 7.6 3.8 5.7c0-1 .5-2 1.3-3 .2 1 .7 1.6 1.4 1.9-.2-1.4-.1-2.6.5-4z" fill="#ff8a3d"></path>
+      <path d="M7 5.1c1 .9 1.5 1.6 1.5 2.4 0 .9-.7 1.6-1.5 1.6s-1.5-.7-1.5-1.6c0-.6.6-1.4 1.5-2.4z" fill="#ffd66b"></path>
+    </svg>
+    <p class="task__count">563</p>
+    <p class="task__level">普通</p>
+  </div>
+  <div class="task__card task__card--2">
+    <p class="task__title task__title--2">睡眠<br>儀式</p>
+    <p class="task__meta task__meta--2">7天 8個任務</p>
+  </div>
+  <img class="task__art" src="assets/v1/chat-recommended-task-pack-art.png" alt="">
+
+  <img class="task__thumb task__thumb--up" src="assets/v1/chat-recommended-task-pack-thumb-up.png" alt="">
+  <img class="task__thumb task__thumb--down" src="assets/v1/chat-recommended-task-pack-thumb-down.png" alt="">
+
+  <!-- composer -->
+  <div class="chat__input"></div>
+  <p class="chat__sendph">發送訊息</p>
+  <div class="chat__send"></div>
+  <svg class="chat__send-arrow" viewBox="0 0 15 19" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.6 8.2 7.5 2.2 13.4 8.2"></path>
+    <path d="M7.5 2.4v15"></path>
+  </svg>
+  <div class="chat__homebar"></div>
+
+</div>
+</body>
+</html>

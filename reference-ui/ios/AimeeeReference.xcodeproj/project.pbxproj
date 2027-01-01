@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0EBE30A630E2D5F3DFCCEB86 /* icon_event.png in Resources */ = {isa = PBXBuildFile; fileRef = C82C3E796CD5F6433DE537FB /* icon_event.png */; };
+		0EFD37665DC6866D748F20E4 /* icon_wishes.png in Resources */ = {isa = PBXBuildFile; fileRef = FEAEA66573736F5A2DB0FA70 /* icon_wishes.png */; };
+		0F6221F91EE15E7013296EC4 /* icon_travel.png in Resources */ = {isa = PBXBuildFile; fileRef = 65EDC4B58852F456E7E47C92 /* icon_travel.png */; };
+		1878428DAE74494090B10EAF /* FeatureChatCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD3CDB917DC41169484063A /* FeatureChatCalendar.swift */; };
+		26DC86276C0532D8AFBFADE8 /* icon_gala.png in Resources */ = {isa = PBXBuildFile; fileRef = EF30F2A4199315FA36B1C65D /* icon_gala.png */; };
+		26F26B1E60D9DE22636F940A /* icon_helper_schedule.png in Resources */ = {isa = PBXBuildFile; fileRef = 0F4FDDA129D72A35CB119C06 /* icon_helper_schedule.png */; };
+		291BCC3EA0A0794960591221 /* FeatureVipStarsTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = B460D1F51936389F59AAFBF7 /* FeatureVipStarsTools.swift */; };
+		2BEC54AE4D537C558F50C613 /* icon_org.png in Resources */ = {isa = PBXBuildFile; fileRef = DFDA53FEA40A10D2D1E4B71C /* icon_org.png */; };
+		2D2D6797A6423EFEB18F4F19 /* icon_expert.png in Resources */ = {isa = PBXBuildFile; fileRef = 50615CFD0FEAFE857B73C477 /* icon_expert.png */; };
+		37E6A0C5F8C816BA2414FA70 /* FeatureHomeHub.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3BB625F0A4AC03A2BF52C8A /* FeatureHomeHub.swift */; };
+		42F52BD9E43D260739F47BC9 /* FeatureParenting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183526550A359F99BFF75E7D /* FeatureParenting.swift */; };
+		449697ECC57522853026B192 /* icon_parenting.png in Resources */ = {isa = PBXBuildFile; fileRef = BD3F097326E2FA9C85060241 /* icon_parenting.png */; };
+		49E6847DE52E0EFD6DFD1065 /* eee_fab.png in Resources */ = {isa = PBXBuildFile; fileRef = 193FDBC084AD0F18E283A35E /* eee_fab.png */; };
+		52074BB1843BFC92F11E316D /* FeatureTasksRoles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A979C14A3C293D0C5A252EA /* FeatureTasksRoles.swift */; };
+		542B6175B85123F536630370 /* FeatureCoursesPlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06421078939C7A42EB86B7FC /* FeatureCoursesPlay.swift */; };
+		548376935724A1FEC7019813 /* icon_admissions.png in Resources */ = {isa = PBXBuildFile; fileRef = 888CDCCF6A40B4FC67B77A58 /* icon_admissions.png */; };
+		5D663CA0AF90924BB257A3A2 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = B856DCBB55DBDF3175B260D9 /* Store.swift */; };
+		64945F43DDD70CC452AE5750 /* PackWishLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07A462073E35B23A78C7A81E /* PackWishLogic.swift */; };
+		6764516D7C569C79374EDFFC /* AimeeeReferenceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 764FA96D1B6810D19CDB7632 /* AimeeeReferenceApp.swift */; };
+		6B7B62C599ABF751F949F4D9 /* icon_tools.png in Resources */ = {isa = PBXBuildFile; fileRef = 9AE5DD2A8A9B548DE03F02CB /* icon_tools.png */; };
+		6CD50A0ADFA37917CB34F724 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 040F3220ECFD5FEBB57BF328 /* Components.swift */; };
+		7178A836A59157FBEA214BE2 /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 352D72E69CA16729A4EB11A7 /* Strings.swift */; };
+		72CD8A2FF506D4E64DBA8B90 /* vip_art.png in Resources */ = {isa = PBXBuildFile; fileRef = BF38F68F91E9D6855C89D816 /* vip_art.png */; };
+		7AFAD7FD898E14E76C920E02 /* wishes_hero.png in Resources */ = {isa = PBXBuildFile; fileRef = 7DCEBD3EE1EF46127B0E8800 /* wishes_hero.png */; };
+		9DECCB03EE46E988BE2604F8 /* icon_video.png in Resources */ = {isa = PBXBuildFile; fileRef = 6647D62620505A4FEA73323D /* icon_video.png */; };
+		B0E7DCBC52116B8DF7B8EB88 /* FeatureFamily.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92C9D4984F78465B5C282B5D /* FeatureFamily.swift */; };
+		B705E17E5B0E83143FEA7CF4 /* icon_employment.png in Resources */ = {isa = PBXBuildFile; fileRef = 2DF2B3963337BE5E175A98A2 /* icon_employment.png */; };
+		BB683B65ABDC9783C1AD0D3E /* me_hero.png in Resources */ = {isa = PBXBuildFile; fileRef = 8210BA8A339AB60E08CF2A1D /* me_hero.png */; };
+		BCD44A882A4378B53A459DC5 /* reward_card_art.png in Resources */ = {isa = PBXBuildFile; fileRef = 345CE71452D98BDD5CB26699 /* reward_card_art.png */; };
+		C7DB5F54F7F8D1ABBE7464E7 /* me_report.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C183DD19A7B5925311AFC15 /* me_report.png */; };
+		C9EA11E1F0D976E3BB411267 /* me_contact.png in Resources */ = {isa = PBXBuildFile; fileRef = 85B98575C488DF0D604CC733 /* me_contact.png */; };
+		CDF0DF1E3328D68CD8C9DD89 /* FakeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3F113B6958E2ABD2F6F830 /* FakeData.swift */; };
+		CFED87DCBDAC4B7E68CE68F3 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E73EA05B98CA6F7B7BB1A8EE /* Theme.swift */; };
+		DAE7CED6B6AB9D6F87B01254 /* bank_card_art.png in Resources */ = {isa = PBXBuildFile; fileRef = F0900D12B4457B4886AE3776 /* bank_card_art.png */; };
+		DCFFABACDB097472F6AF3446 /* RouterLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC919C3BD75E9E06EB8B7213 /* RouterLogic.swift */; };
+		E57EDBC36589E7787910BB6E /* icon_school.png in Resources */ = {isa = PBXBuildFile; fileRef = E39493C1C81CE795504E2020 /* icon_school.png */; };
+		E93F4EDF3829A21E4DB6BC44 /* FeatureWishes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A22637ADC84370796612761 /* FeatureWishes.swift */; };
+		EE1AB3E6BE208C6B4D5D6993 /* icon_contest.png in Resources */ = {isa = PBXBuildFile; fileRef = 8B3059D73FE5FF4F8DD84F23 /* icon_contest.png */; };
+		F1EC2DCB2C9A9DB3DC0607C2 /* icon_test.png in Resources */ = {isa = PBXBuildFile; fileRef = 2DB06566697FFDD6625F06B6 /* icon_test.png */; };
+		F2C292CD55523B787F6255DF /* icon_course.png in Resources */ = {isa = PBXBuildFile; fileRef = 957340217846EEA5CE68D511 /* icon_course.png */; };
+		F9490EF42BB4A49730A19A81 /* FeatureMe.swift in Sources */ = {isa = PBXBuildFile; fileRef = B229ED925EC5A299A0DF0308 /* FeatureMe.swift */; };
+		FDDC1498EDBEF29867459E6F /* FeatureMatchesOrders.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2E6FFF9B0C7A5503E57D9FE /* FeatureMatchesOrders.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		040F3220ECFD5FEBB57BF328 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		06421078939C7A42EB86B7FC /* FeatureCoursesPlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureCoursesPlay.swift; sourceTree = "<group>"; };
+		07A462073E35B23A78C7A81E /* PackWishLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackWishLogic.swift; sourceTree = "<group>"; };
+		0F4FDDA129D72A35CB119C06 /* icon_helper_schedule.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_helper_schedule.png; sourceTree = "<group>"; };
+		183526550A359F99BFF75E7D /* FeatureParenting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureParenting.swift; sourceTree = "<group>"; };
+		193FDBC084AD0F18E283A35E /* eee_fab.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = eee_fab.png; sourceTree = "<group>"; };
+		2DB06566697FFDD6625F06B6 /* icon_test.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_test.png; sourceTree = "<group>"; };
+		2DF2B3963337BE5E175A98A2 /* icon_employment.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_employment.png; sourceTree = "<group>"; };
+		345CE71452D98BDD5CB26699 /* reward_card_art.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = reward_card_art.png; sourceTree = "<group>"; };
+		352D72E69CA16729A4EB11A7 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		4A22637ADC84370796612761 /* FeatureWishes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureWishes.swift; sourceTree = "<group>"; };
+		50615CFD0FEAFE857B73C477 /* icon_expert.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_expert.png; sourceTree = "<group>"; };
+		65EDC4B58852F456E7E47C92 /* icon_travel.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_travel.png; sourceTree = "<group>"; };
+		6647D62620505A4FEA73323D /* icon_video.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_video.png; sourceTree = "<group>"; };
+		764FA96D1B6810D19CDB7632 /* AimeeeReferenceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AimeeeReferenceApp.swift; sourceTree = "<group>"; };
+		7A979C14A3C293D0C5A252EA /* FeatureTasksRoles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureTasksRoles.swift; sourceTree = "<group>"; };
+		7DCEBD3EE1EF46127B0E8800 /* wishes_hero.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wishes_hero.png; sourceTree = "<group>"; };
+		7F3F113B6958E2ABD2F6F830 /* FakeData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeData.swift; sourceTree = "<group>"; };
+		8210BA8A339AB60E08CF2A1D /* me_hero.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = me_hero.png; sourceTree = "<group>"; };
+		85B98575C488DF0D604CC733 /* me_contact.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = me_contact.png; sourceTree = "<group>"; };
+		888CDCCF6A40B4FC67B77A58 /* icon_admissions.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_admissions.png; sourceTree = "<group>"; };
+		8B3059D73FE5FF4F8DD84F23 /* icon_contest.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_contest.png; sourceTree = "<group>"; };
+		8FD3CDB917DC41169484063A /* FeatureChatCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureChatCalendar.swift; sourceTree = "<group>"; };
+		900514DB2B6CE25B1EB3FDC1 /* AimeeeReference.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AimeeeReference.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		92C9D4984F78465B5C282B5D /* FeatureFamily.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureFamily.swift; sourceTree = "<group>"; };
+		957340217846EEA5CE68D511 /* icon_course.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_course.png; sourceTree = "<group>"; };
+		9AE5DD2A8A9B548DE03F02CB /* icon_tools.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_tools.png; sourceTree = "<group>"; };
+		9C183DD19A7B5925311AFC15 /* me_report.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = me_report.png; sourceTree = "<group>"; };
+		A3BB625F0A4AC03A2BF52C8A /* FeatureHomeHub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureHomeHub.swift; sourceTree = "<group>"; };
+		B229ED925EC5A299A0DF0308 /* FeatureMe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureMe.swift; sourceTree = "<group>"; };
+		B460D1F51936389F59AAFBF7 /* FeatureVipStarsTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureVipStarsTools.swift; sourceTree = "<group>"; };
+		B856DCBB55DBDF3175B260D9 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		BD3F097326E2FA9C85060241 /* icon_parenting.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_parenting.png; sourceTree = "<group>"; };
+		BF38F68F91E9D6855C89D816 /* vip_art.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = vip_art.png; sourceTree = "<group>"; };
+		C82C3E796CD5F6433DE537FB /* icon_event.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_event.png; sourceTree = "<group>"; };
+		DFDA53FEA40A10D2D1E4B71C /* icon_org.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_org.png; sourceTree = "<group>"; };
+		E39493C1C81CE795504E2020 /* icon_school.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_school.png; sourceTree = "<group>"; };
+		E73EA05B98CA6F7B7BB1A8EE /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		EF30F2A4199315FA36B1C65D /* icon_gala.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_gala.png; sourceTree = "<group>"; };
+		F0900D12B4457B4886AE3776 /* bank_card_art.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = bank_card_art.png; sourceTree = "<group>"; };
+		F2E6FFF9B0C7A5503E57D9FE /* FeatureMatchesOrders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureMatchesOrders.swift; sourceTree = "<group>"; };
+		FC919C3BD75E9E06EB8B7213 /* RouterLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouterLogic.swift; sourceTree = "<group>"; };
+		FEAEA66573736F5A2DB0FA70 /* icon_wishes.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_wishes.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		03C0145BACE684B268778214 = {
+			isa = PBXGroup;
+			children = (
+				138BB4ABD38B31899AB118B1 /* Resources */,
+				775565E013BFB30971A918AF /* Shared */,
+				32DC1451EC91D7D011ACC2A4 /* SharedLogic */,
+				9FF5D31987D151D64399E102 /* Sources */,
+				34C88FD8B9149A1DF0100619 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		138BB4ABD38B31899AB118B1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F0900D12B4457B4886AE3776 /* bank_card_art.png */,
+				193FDBC084AD0F18E283A35E /* eee_fab.png */,
+				888CDCCF6A40B4FC67B77A58 /* icon_admissions.png */,
+				8B3059D73FE5FF4F8DD84F23 /* icon_contest.png */,
+				957340217846EEA5CE68D511 /* icon_course.png */,
+				2DF2B3963337BE5E175A98A2 /* icon_employment.png */,
+				C82C3E796CD5F6433DE537FB /* icon_event.png */,
+				50615CFD0FEAFE857B73C477 /* icon_expert.png */,
+				EF30F2A4199315FA36B1C65D /* icon_gala.png */,
+				0F4FDDA129D72A35CB119C06 /* icon_helper_schedule.png */,
+				DFDA53FEA40A10D2D1E4B71C /* icon_org.png */,
+				BD3F097326E2FA9C85060241 /* icon_parenting.png */,
+				E39493C1C81CE795504E2020 /* icon_school.png */,
+				2DB06566697FFDD6625F06B6 /* icon_test.png */,
+				9AE5DD2A8A9B548DE03F02CB /* icon_tools.png */,
+				65EDC4B58852F456E7E47C92 /* icon_travel.png */,
+				6647D62620505A4FEA73323D /* icon_video.png */,
+				FEAEA66573736F5A2DB0FA70 /* icon_wishes.png */,
+				85B98575C488DF0D604CC733 /* me_contact.png */,
+				8210BA8A339AB60E08CF2A1D /* me_hero.png */,
+				9C183DD19A7B5925311AFC15 /* me_report.png */,
+				345CE71452D98BDD5CB26699 /* reward_card_art.png */,
+				BF38F68F91E9D6855C89D816 /* vip_art.png */,
+				7DCEBD3EE1EF46127B0E8800 /* wishes_hero.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		32DC1451EC91D7D011ACC2A4 /* SharedLogic */ = {
+			isa = PBXGroup;
+			children = (
+				07A462073E35B23A78C7A81E /* PackWishLogic.swift */,
+				FC919C3BD75E9E06EB8B7213 /* RouterLogic.swift */,
+			);
+			path = SharedLogic;
+			sourceTree = "<group>";
+		};
+		34C88FD8B9149A1DF0100619 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				900514DB2B6CE25B1EB3FDC1 /* AimeeeReference.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		775565E013BFB30971A918AF /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				7F3F113B6958E2ABD2F6F830 /* FakeData.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9FF5D31987D151D64399E102 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				764FA96D1B6810D19CDB7632 /* AimeeeReferenceApp.swift */,
+				040F3220ECFD5FEBB57BF328 /* Components.swift */,
+				8FD3CDB917DC41169484063A /* FeatureChatCalendar.swift */,
+				06421078939C7A42EB86B7FC /* FeatureCoursesPlay.swift */,
+				92C9D4984F78465B5C282B5D /* FeatureFamily.swift */,
+				A3BB625F0A4AC03A2BF52C8A /* FeatureHomeHub.swift */,
+				F2E6FFF9B0C7A5503E57D9FE /* FeatureMatchesOrders.swift */,
+				B229ED925EC5A299A0DF0308 /* FeatureMe.swift */,
+				183526550A359F99BFF75E7D /* FeatureParenting.swift */,
+				7A979C14A3C293D0C5A252EA /* FeatureTasksRoles.swift */,
+				B460D1F51936389F59AAFBF7 /* FeatureVipStarsTools.swift */,
+				4A22637ADC84370796612761 /* FeatureWishes.swift */,
+				B856DCBB55DBDF3175B260D9 /* Store.swift */,
+				352D72E69CA16729A4EB11A7 /* Strings.swift */,
+				E73EA05B98CA6F7B7BB1A8EE /* Theme.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6358732CA51E07E098FF45A0 /* AimeeeReference */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE80A376D75CA5343F03BD23 /* Build configuration list for PBXNativeTarget "AimeeeReference" */;
+			buildPhases = (
+				06838CC4EFCC27A9D503E3CF /* Sources */,
+				D110F99959B7A4738E5FC1F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AimeeeReference;
+			packageProductDependencies = (
+			);
+			productName = AimeeeReference;
+			productReference = 900514DB2B6CE25B1EB3FDC1 /* AimeeeReference.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EC4FFC8152EF93D74459A466 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 41858880DEEF8368A9C8A80A /* Build configuration list for PBXProject "AimeeeReference" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 03C0145BACE684B268778214;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 34C88FD8B9149A1DF0100619 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6358732CA51E07E098FF45A0 /* AimeeeReference */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D110F99959B7A4738E5FC1F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DAE7CED6B6AB9D6F87B01254 /* bank_card_art.png in Resources */,
+				49E6847DE52E0EFD6DFD1065 /* eee_fab.png in Resources */,
+				548376935724A1FEC7019813 /* icon_admissions.png in Resources */,
+				EE1AB3E6BE208C6B4D5D6993 /* icon_contest.png in Resources */,
+				F2C292CD55523B787F6255DF /* icon_course.png in Resources */,
+				B705E17E5B0E83143FEA7CF4 /* icon_employment.png in Resources */,
+				0EBE30A630E2D5F3DFCCEB86 /* icon_event.png in Resources */,
+				2D2D6797A6423EFEB18F4F19 /* icon_expert.png in Resources */,
+				26DC86276C0532D8AFBFADE8 /* icon_gala.png in Resources */,
+				26F26B1E60D9DE22636F940A /* icon_helper_schedule.png in Resources */,
+				2BEC54AE4D537C558F50C613 /* icon_org.png in Resources */,
+				449697ECC57522853026B192 /* icon_parenting.png in Resources */,
+				E57EDBC36589E7787910BB6E /* icon_school.png in Resources */,
+				F1EC2DCB2C9A9DB3DC0607C2 /* icon_test.png in Resources */,
+				6B7B62C599ABF751F949F4D9 /* icon_tools.png in Resources */,
+				0F6221F91EE15E7013296EC4 /* icon_travel.png in Resources */,
+				9DECCB03EE46E988BE2604F8 /* icon_video.png in Resources */,
+				0EFD37665DC6866D748F20E4 /* icon_wishes.png in Resources */,
+				C9EA11E1F0D976E3BB411267 /* me_contact.png in Resources */,
+				BB683B65ABDC9783C1AD0D3E /* me_hero.png in Resources */,
+				C7DB5F54F7F8D1ABBE7464E7 /* me_report.png in Resources */,
+				BCD44A882A4378B53A459DC5 /* reward_card_art.png in Resources */,
+				72CD8A2FF506D4E64DBA8B90 /* vip_art.png in Resources */,
+				7AFAD7FD898E14E76C920E02 /* wishes_hero.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		06838CC4EFCC27A9D503E3CF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6764516D7C569C79374EDFFC /* AimeeeReferenceApp.swift in Sources */,
+				6CD50A0ADFA37917CB34F724 /* Components.swift in Sources */,
+				CDF0DF1E3328D68CD8C9DD89 /* FakeData.swift in Sources */,
+				1878428DAE74494090B10EAF /* FeatureChatCalendar.swift in Sources */,
+				542B6175B85123F536630370 /* FeatureCoursesPlay.swift in Sources */,
+				B0E7DCBC52116B8DF7B8EB88 /* FeatureFamily.swift in Sources */,
+				37E6A0C5F8C816BA2414FA70 /* FeatureHomeHub.swift in Sources */,
+				FDDC1498EDBEF29867459E6F /* FeatureMatchesOrders.swift in Sources */,
+				F9490EF42BB4A49730A19A81 /* FeatureMe.swift in Sources */,
+				42F52BD9E43D260739F47BC9 /* FeatureParenting.swift in Sources */,
+				52074BB1843BFC92F11E316D /* FeatureTasksRoles.swift in Sources */,
+				291BCC3EA0A0794960591221 /* FeatureVipStarsTools.swift in Sources */,
+				E93F4EDF3829A21E4DB6BC44 /* FeatureWishes.swift in Sources */,
+				64945F43DDD70CC452AE5750 /* PackWishLogic.swift in Sources */,
+				DCFFABACDB097472F6AF3446 /* RouterLogic.swift in Sources */,
+				5D663CA0AF90924BB257A3A2 /* Store.swift in Sources */,
+				7178A836A59157FBEA214BE2 /* Strings.swift in Sources */,
+				CFED87DCBDAC4B7E68CE68F3 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		29BFC22E206BB558BD9B6F86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Aimeee;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aimeee.refui;
+				PRODUCT_NAME = AimeeeReference;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8560CB253A752B9498779FDA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A2744D3DB643C06A48C1886B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C88AD4CBCD89F59C675F9EB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Aimeee;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aimeee.refui;
+				PRODUCT_NAME = AimeeeReference;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		41858880DEEF8368A9C8A80A /* Build configuration list for PBXProject "AimeeeReference" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2744D3DB643C06A48C1886B /* Debug */,
+				8560CB253A752B9498779FDA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE80A376D75CA5343F03BD23 /* Build configuration list for PBXNativeTarget "AimeeeReference" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29BFC22E206BB558BD9B6F86 /* Debug */,
+				C88AD4CBCD89F59C675F9EB1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EC4FFC8152EF93D74459A466 /* Project object */;
+}
